@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+data/team/
+data/cve/dataset_B.csv
+models/real/
+models/*/model.joblib
+.ipynb_checkpoints/
+outputs/

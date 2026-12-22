@@ -1,0 +1,33 @@
+{
+  "task": "EPSS percentile >= 0.90 classification; cross-sectional proxy",
+  "source_files": [
+    {
+      "url": "https://epss.empiricalsecurity.com/epss_scores-current.csv.gz",
+      "name": "epss.csv.gz",
+      "sha256": "54db4d450fefd4fa1441e2cfa7a868bbf1648413daa1957d243752a57c7ab560"
+    },
+    {
+      "url": "https://nvd.nist.gov/feeds/json/cve/2.0/nvdcve-2.0-2024.json.gz",
+      "name": "nvd-2024.json.gz",
+      "sha256": "811d161febf936b497520f05d3c83bffabfce85022bd104bf0d32991ebdcded5"
+    }
+  ],
+  "random_seed": 42,
+  "epss_header": "#model_version:v2026.06.15,score_date:2026-12-21T12:00:20Z",
+  "audit": {
+    "nvd_nonrejected": 38524,
+    "epss_population": 431519,
+    "joined_with_label": 38524,
+    "missing_or_invalid_label": 0,
+    "missing_or_invalid_cvss": 4,
+    "invalid_or_post_snapshot_dates": 0,
+    "eligible": 38520,
+    "positive": 1430,
+    "negative": 37090,
+    "positive_rate": 0.03712357217030114,
+    "snapshot": "2026-12-21T12:00:20+00:00"
+  },
+  "joined_sha256": "c20fa85adc903cfa760b77e3cdf8af12867a4d39cc8cae58dd5ab7f7d093915c",
+  "sklearn": "1.8.0",
+  "pandas": "2.2.3"
+}

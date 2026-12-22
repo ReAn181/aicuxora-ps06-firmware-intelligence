@@ -1,0 +1,39 @@
+{
+  "sample_id": "DEMO_V2",
+  "status": "complete",
+  "findings": [
+    {
+      "id": "DEMO-0031",
+      "cve_id": "DEMO-0031",
+      "component": "Example package 1",
+      "version": "2.0",
+      "severity": "Critical",
+      "confidence": "medium",
+      "evidence": "Invented component-match evidence for interface testing",
+      "source": "Synthetic fixture",
+      "cvss": 9.7
+    },
+    {
+      "id": "DEMO-0030",
+      "cve_id": "DEMO-0030",
+      "component": "Example package 2",
+      "version": "1.0",
+      "severity": "High",
+      "confidence": "medium",
+      "evidence": "Invented component-match evidence for interface testing",
+      "source": "Synthetic fixture",
+      "cvss": 7.7
+    },
+    {
+      "id": "DEMO-0031",
+      "cve_id": "DEMO-0031",
+      "component": "Example package 3",
+      "version": "1.0",
+      "severity": "Critical",
+      "confidence": "medium",
+      "evidence": "Invented component-match evidence for interface testing",
+      "source": "Synthetic fixture",
+      "cvss": 9.7
+    }
+  ]
+}

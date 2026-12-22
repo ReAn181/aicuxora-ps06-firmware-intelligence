@@ -1,0 +1,6 @@
+[
+ {"name":"Example package 1","version":"1.0","cve_id":"DEMO-0031","cvss":9.7,"severity":"Critical"},
+ {"name":"Example package 3","version":"1.0","cve_id":"DEMO-0002","cvss":8.7,"severity":"High"},
+ {"name":"Example package 99","version":"1.0","cve_id":"DEMO-NOT-IN-CATALOG","cvss":null,"severity":"Unknown"},
+ {"name":"Example package 2","version":"1.0","cve_id":"DEMO-0292","cvss":9.3,"severity":"Critical"}
+]

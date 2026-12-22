@@ -1,0 +1,10 @@
+{
+  "sample_id": "DEMO_V1",
+  "device": "Illustrative IoT gateway",
+  "hardware_revision": "DEMO",
+  "version": "Simulated 1.0",
+  "architecture": "ARM (illustrative)",
+  "source": "Synthetic fixture only",
+  "data_type": "synthetic",
+  "extraction_status": "simulated"
+}
