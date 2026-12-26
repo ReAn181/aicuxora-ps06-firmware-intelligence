@@ -1,0 +1,15 @@
+test_catalogue (test_drive_evidence.EvidenceTests.test_catalogue) ... ok
+test_kev_metrics (test_drive_evidence.EvidenceTests.test_kev_metrics) ... ok
+test_kev_splits (test_drive_evidence.EvidenceTests.test_kev_splits) ... ok
+test_sbom_components (test_drive_evidence.EvidenceTests.test_sbom_components) ... ok
+test_elf (test_pipeline_schemas.PipelineTests.test_elf) ... ok
+test_enrichment (test_pipeline_schemas.PipelineTests.test_enrichment) ... ok
+test_patterns (test_pipeline_schemas.PipelineTests.test_patterns) ... ok
+test_rules (test_pipeline_schemas.PipelineTests.test_rules) ... ok
+test_schema (test_pipeline_schemas.PipelineTests.test_schema) ... ok
+test_xgboost (test_pipeline_schemas.PipelineTests.test_xgboost) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 1.113s
+
+OK

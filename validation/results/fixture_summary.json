@@ -1,0 +1,20 @@
+{
+  "scope": "Synthetic controls only. No firmware execution or ground-truth malware labels.",
+  "python": "3.12.16",
+  "yara": "4.5.4",
+  "rule_sha256": {
+    "creds_and_keys.yar": "27b95938d8eb624ea4aaa8c631f756c8361f4e846c55179054e2979082fcb0cd",
+    "debug_and_persistence.yar": "05f47a33496647d0811380490f2be81b8e1141044ad457512370a333704a303e",
+    "network_and_obfuscation.yar": "9b96bd79d6a9146d764101e2935a92ab981625989c85208eadcf353c014ee363",
+    "privilege_anomalies.yar": "2fe1238db08039f54f1220a8ed84c5ac32301b618a17614de17f2592824d6d6d"
+  },
+  "rules": 7,
+  "positive_controls": 14,
+  "negative_controls": 14,
+  "native_pass": 28,
+  "fallback_pass": 28,
+  "elf_pass": 24,
+  "elf_total": 24,
+  "compile_and_pattern_ms": 18.027,
+  "fixture_total_ms": 18.675
+}
