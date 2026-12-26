@@ -26,3 +26,9 @@ The [archived prototype](dashboard_artifacts/legacy_graphite/PS06_Graphite) incl
 - [Original inputs and intermediate data](https://drive.google.com/drive/folders/1wWq7lArGf__zzXGv-MyPa7Aap-A3I9br)
 
 These are source references, not a claim that all files have been copied into this repository.
+
+## Submission links
+
+- [Public dashboard](https://aicuxora-ps06-firmware-intelligence.vercel.app)
+- Technical report: **ADD PUBLIC REPORT URL**
+- Presentation: **ADD PUBLIC PPT URL**
