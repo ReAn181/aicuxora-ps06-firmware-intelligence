@@ -1,0 +1,15 @@
+sample_id,firmware_release,component,component_version,cve_id,cvss_score,epss_score,epss_percentile,epss_snapshot_date,review_tier,applicability_status
+tplink_archer-c2-v3_v1,22.03.5,busybox,1.35.0,CVE-2022-48174,9.8,0.03158,0.88684,2026-12-22,Mandatory,candidate_pending_verification
+tplink_archer-c2-v3_v1,22.03.5,busybox,1.35.0,CVE-2022-28391,8.8,0.03521,0.89854,2026-12-22,Mandatory,candidate_pending_verification
+tplink_archer-c2-v3_v1,22.03.5,busybox,1.35.0,CVE-2022-30065,7.8,0.01244,0.70891,2026-12-22,Mandatory,candidate_pending_verification
+tplink_archer-c2-v3_v1,22.03.5,busybox,1.35.0,CVE-2025-60876,6.5,0.00312,0.25583,2026-12-22,Standard,candidate_pending_verification
+tplink_archer-c2-v3_v1,22.03.5,busybox,1.35.0,CVE-2025-46394,3.3,0.00186,0.08204,2026-12-22,Standard,candidate_pending_verification
+tplink_archer-c2-v3_v1,22.03.5,busybox,1.35.0,CVE-2024-58251,2.5,0.00181,0.07665,2026-12-22,Standard,candidate_pending_verification
+tplink_archer-c2-v3_v2,23.05.3,busybox,1.36.1,CVE-2022-48174,9.8,0.03158,0.88684,2026-12-22,Mandatory,candidate_pending_verification
+tplink_archer-c2-v3_v2,23.05.3,busybox,1.36.1,CVE-2023-42364,5.5,0.00463,0.4166,2026-12-22,Standard,candidate_pending_verification
+tplink_archer-c2-v3_v2,23.05.3,busybox,1.36.1,CVE-2023-42363,5.5,0.00454,0.40921,2026-12-22,Standard,candidate_pending_verification
+tplink_archer-c2-v3_v2,23.05.3,busybox,1.36.1,CVE-2023-42366,5.5,0.00424,0.38422,2026-12-22,Standard,candidate_pending_verification
+tplink_archer-c2-v3_v2,23.05.3,busybox,1.36.1,CVE-2023-42365,5.5,0.0042,0.38072,2026-12-22,Standard,candidate_pending_verification
+tplink_archer-c2-v3_v2,23.05.3,busybox,1.36.1,CVE-2025-60876,6.5,0.00312,0.25583,2026-12-22,Standard,candidate_pending_verification
+tplink_archer-c2-v3_v2,23.05.3,busybox,1.36.1,CVE-2025-46394,3.3,0.00186,0.08204,2026-12-22,Standard,candidate_pending_verification
+tplink_archer-c2-v3_v2,23.05.3,busybox,1.36.1,CVE-2024-58251,2.5,0.00181,0.07665,2026-12-22,Standard,candidate_pending_verification
