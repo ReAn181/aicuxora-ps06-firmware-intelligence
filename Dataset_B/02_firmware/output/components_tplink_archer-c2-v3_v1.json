@@ -1,0 +1,836 @@
+[
+  {
+    "name": "iwinfo",
+    "version": "2022-12-15-8d158096-1",
+    "ecosystem": "opkg",
+    "path": "usr/lib/opkg/status"
+  },
+  {
+    "name": "liblucihttp0",
+    "version": "2023-03-15-9b5b683f-1",
+    "ecosystem": "opkg",
+    "path": "usr/lib/opkg/status"
+  },
+  {
+    "name": "cgi-io",
+    "version": "2022-08-10-901b0f04-21",
+    "ecosystem": "opkg",
+    "path": "usr/lib/opkg/status"
+  },
+  {
+    "name": "luci-lib-base",
+    "version": "git-20.232.39649-1f6dc29",
+    "ecosystem": "opkg",
+    "path": "usr/lib/opkg/status"
+  },
+  {
+    "name": "libc",
+    "version": "1.2.3-4",
+    "ecosystem": "opkg",
+    "path": "usr/lib/opkg/status"
+  },
+  {
+    "name": "kmod-crypto-gf128",
+    "version": "5.10.176-1",
+    "ecosystem": "opkg",
+    "path": "usr/lib/opkg/status"
+  },
+  {
+    "name": "opkg",
+    "version": "2022-02-24-d038e5b6-1",
+    "ecosystem": "opkg",
+    "path": "usr/lib/opkg/status"
+  },
+  {
+    "name": "luci-app-opkg",
+    "version": "git-23.093.42303-e16f620",
+    "ecosystem": "opkg",
+    "path": "usr/lib/opkg/status"
+  },
+  {
+    "name": "libpthread",
+    "version": "1.2.3-4",
+    "ecosystem": "opkg",
+    "path": "usr/lib/opkg/status"
+  },
+  {
+    "name": "ubus",
+    "version": "2022-06-01-2bebf93c-1",
+    "ecosystem": "opkg",
+    "path": "usr/lib/opkg/status"
+  },
+  {
+    "name": "iw",
+    "version": "5.16-1",
+    "ecosystem": "opkg",
+    "path": "usr/lib/opkg/status"
+  },
+  {
+    "name": "kmod-crypto-manager",
+    "version": "5.10.176-1",
+    "ecosystem": "opkg",
+    "path": "usr/lib/opkg/status"
+  },
+  {
+    "name": "libuci20130104",
+    "version": "2021-10-22-f84f49f0-6",
+    "ecosystem": "opkg",
+    "path": "usr/lib/opkg/status"
+  },
+  {
+    "name": "rpcd",
+    "version": "2022-12-15-7de4820c-1",
+    "ecosystem": "opkg",
+    "path": "usr/lib/opkg/status"
+  },
+  {
+    "name": "busybox",
+    "version": "1.35.0-5",
+    "ecosystem": "opkg",
+    "path": "usr/lib/opkg/status"
+  },
+  {
+    "name": "kmod-crypto-ctr",
+    "version": "5.10.176-1",
+    "ecosystem": "opkg",
+    "path": "usr/lib/opkg/status"
+  },
+  {
+    "name": "luci-lib-ip",
+    "version": "git-20.250.76529-62505bd",
+    "ecosystem": "opkg",
+    "path": "usr/lib/opkg/status"
+  },
+  {
+    "name": "libwolfssl5.5.4.ee39414e",
+    "version": "5.5.4-stable-1",
+    "ecosystem": "opkg",
+    "path": "usr/lib/opkg/status"
+  },
+  {
+    "name": "kmod-nft-fib",
+    "version": "5.10.176-1",
+    "ecosystem": "opkg",
+    "path": "usr/lib/opkg/status"
+  },
+  {
+    "name": "kmod-nfnetlink",
+    "version": "5.10.176-1",
+    "ecosystem": "opkg",
+    "path": "usr/lib/opkg/status"
+  },
+  {
+    "name": "libubus-lua",
+    "version": "2022-06-01-2bebf93c-1",
+    "ecosystem": "opkg",
+    "path": "usr/lib/opkg/status"
+  },
+  {
+    "name": "kmod-crypto-hash",
+    "version": "5.10.176-1",
+    "ecosystem": "opkg",
+    "path": "usr/lib/opkg/status"
+  },
+  {
+    "name": "kmod-nf-reject6",
+    "version": "5.10.176-1",
+    "ecosystem": "opkg",
+    "path": "usr/lib/opkg/status"
+  },
+  {
+    "name": "kmod-crypto-aead",
+    "version": "5.10.176-1",
+    "ecosystem": "opkg",
+    "path": "usr/lib/opkg/status"
+  },
+  {
+    "name": "libiwinfo-lua",
+    "version": "2022-12-15-8d158096-1",
+    "ecosystem": "opkg",
+    "path": "usr/lib/opkg/status"
+  },
+  {
+    "name": "swconfig",
+    "version": "12",
+    "ecosystem": "opkg",
+    "path": "usr/lib/opkg/status"
+  },
+  {
+    "name": "luci-mod-system",
+    "version": "git-23.013.73113-588381e",
+    "ecosystem": "opkg",
+    "path": "usr/lib/opkg/status"
+  },
+  {
+    "name": "kmod-nf-flow",
+    "version": "5.10.176-1",
+    "ecosystem": "opkg",
+    "path": "usr/lib/opkg/status"
+  },
+  {
+    "name": "libnl-tiny1",
+    "version": "2021-11-21-8e0555fb-1",
+    "ecosystem": "opkg",
+    "path": "usr/lib/opkg/status"
+  },
+  {
+    "name": "libustream-wolfssl20201210",
+    "version": "2022-12-08-9217ab46-2",
+    "ecosystem": "opkg",
+    "path": "usr/lib/opkg/status"
+  },
+  {
+    "name": "kmod-lib-crc-ccitt",
+    "version": "5.10.176-1",
+    "ecosystem": "opkg",
+    "path": "usr/lib/opkg/status"
+  },
+  {
+    "name": "getrandom",
+    "version": "2021-08-03-205defb5-2",
+    "ecosystem": "opkg",
+    "path": "usr/lib/opkg/status"
+  },
+  {
+    "name": "ucode-mod-ubus",
+    "version": "2022-12-02-46d93c9c-1",
+    "ecosystem": "opkg",
+    "path": "usr/lib/opkg/status"
+  },
+  {
+    "name": "luci-theme-bootstrap",
+    "version": "git-23.093.42704-b47268a",
+    "ecosystem": "opkg",
+    "path": "usr/lib/opkg/status"
+  },
+  {
+    "name": "kmod-pppoe",
+    "version": "5.10.176-1",
+    "ecosystem": "opkg",
+    "path": "usr/lib/opkg/status"
+  },
+  {
+    "name": "kmod-pppox",
+    "version": "5.10.176-1",
+    "ecosystem": "opkg",
+    "path": "usr/lib/opkg/status"
+  },
+  {
+    "name": "wpad-basic-wolfssl",
+    "version": "2022-01-16-cff80b4f-16.2",
+    "ecosystem": "opkg",
+    "path": "usr/lib/opkg/status"
+  },
+  {
+    "name": "kmod-nf-reject",
+    "version": "5.10.176-1",
+    "ecosystem": "opkg",
+    "path": "usr/lib/opkg/status"
+  },
+  {
+    "name": "procd-ujail",
+    "version": "2022-06-01-7a009685-2",
+    "ecosystem": "opkg",
+    "path": "usr/lib/opkg/status"
+  },
+  {
+    "name": "base-files",
+    "version": "1502-r20134-5f15225c1e",
+    "ecosystem": "opkg",
+    "path": "usr/lib/opkg/status"
+  },
+  {
+    "name": "kmod-nf-nat",
+    "version": "5.10.176-1",
+    "ecosystem": "opkg",
+    "path": "usr/lib/opkg/status"
+  },
+  {
+    "name": "kmod-crypto-crc32c",
+    "version": "5.10.176-1",
+    "ecosystem": "opkg",
+    "path": "usr/lib/opkg/status"
+  },
+  {
+    "name": "ucode-mod-uci",
+    "version": "2022-12-02-46d93c9c-1",
+    "ecosystem": "opkg",
+    "path": "usr/lib/opkg/status"
+  },
+  {
+    "name": "netifd",
+    "version": "2022-08-25-76d2d41b-1",
+    "ecosystem": "opkg",
+    "path": "usr/lib/opkg/status"
+  },
+  {
+    "name": "libubus20220601",
+    "version": "2022-06-01-2bebf93c-1",
+    "ecosystem": "opkg",
+    "path": "usr/lib/opkg/status"
+  },
+  {
+    "name": "firewall4",
+    "version": "2022-10-18-7ae5e14b-1",
+    "ecosystem": "opkg",
+    "path": "usr/lib/opkg/status"
+  },
+  {
+    "name": "uboot-envtools",
+    "version": "2022.01-38",
+    "ecosystem": "opkg",
+    "path": "usr/lib/opkg/status"
+  },
+  {
+    "name": "dnsmasq",
+    "version": "2.86-16",
+    "ecosystem": "opkg",
+    "path": "usr/lib/opkg/status"
+  },
+  {
+    "name": "procd",
+    "version": "2022-06-01-7a009685-2",
+    "ecosystem": "opkg",
+    "path": "usr/lib/opkg/status"
+  },
+  {
+    "name": "kmod-crypto-hmac",
+    "version": "5.10.176-1",
+    "ecosystem": "opkg",
+    "path": "usr/lib/opkg/status"
+  },
+  {
+    "name": "kmod-crypto-sha256",
+    "version": "5.10.176-1",
+    "ecosystem": "opkg",
+    "path": "usr/lib/opkg/status"
+  },
+  {
+    "name": "ubusd",
+    "version": "2022-06-01-2bebf93c-1",
+    "ecosystem": "opkg",
+    "path": "usr/lib/opkg/status"
+  },
+  {
+    "name": "px5g-wolfssl",
+    "version": "6.2",
+    "ecosystem": "opkg",
+    "path": "usr/lib/opkg/status"
+  },
+  {
+    "name": "kmod-lib-crc32c",
+    "version": "5.10.176-1",
+    "ecosystem": "opkg",
+    "path": "usr/lib/opkg/status"
+  },
+  {
+    "name": "luci-mod-status",
+    "version": "git-23.093.42411-713f701",
+    "ecosystem": "opkg",
+    "path": "usr/lib/opkg/status"
+  },
+  {
+    "name": "ath10k-firmware-qca9887-ct",
+    "version": "2020-11-08-1",
+    "ecosystem": "opkg",
+    "path": "usr/lib/opkg/status"
+  },
+  {
+    "name": "libjson-script20220515",
+    "version": "2022-05-15-d2223ef9-1",
+    "ecosystem": "opkg",
+    "path": "usr/lib/opkg/status"
+  },
+  {
+    "name": "kmod-crypto-seqiv",
+    "version": "5.10.176-1",
+    "ecosystem": "opkg",
+    "path": "usr/lib/opkg/status"
+  },
+  {
+    "name": "kmod-nft-nat",
+    "version": "5.10.176-1",
+    "ecosystem": "opkg",
+    "path": "usr/lib/opkg/status"
+  },
+  {
+    "name": "kmod-ath10k-ct-smallbuffers",
+    "version": "5.10.176+2022-05-13-f808496f-1",
+    "ecosystem": "opkg",
+    "path": "usr/lib/opkg/status"
+  },
+  {
+    "name": "luci-app-firewall",
+    "version": "git-23.093.42704-1c01c64",
+    "ecosystem": "opkg",
+    "path": "usr/lib/opkg/status"
+  },
+  {
+    "name": "libmnl0",
+    "version": "1.0.5-1",
+    "ecosystem": "opkg",
+    "path": "usr/lib/opkg/status"
+  },
+  {
+    "name": "jansson4",
+    "version": "2.13.1-2",
+    "ecosystem": "opkg",
+    "path": "usr/lib/opkg/status"
+  },
+  {
+    "name": "odhcp6c",
+    "version": "2022-08-05-7d21e8d8-18",
+    "ecosystem": "opkg",
+    "path": "usr/lib/opkg/status"
+  },
+  {
+    "name": "fstools",
+    "version": "2022-06-02-93369be0-2",
+    "ecosystem": "opkg",
+    "path": "usr/lib/opkg/status"
+  },
+  {
+    "name": "uclient-fetch",
+    "version": "2023-04-13-007d9454-1",
+    "ecosystem": "opkg",
+    "path": "usr/lib/opkg/status"
+  },
+  {
+    "name": "kmod-crypto-ghash",
+    "version": "5.10.176-1",
+    "ecosystem": "opkg",
+    "path": "usr/lib/opkg/status"
+  },
+  {
+    "name": "kmod-ath9k",
+    "version": "5.10.176+5.15.92-1-1",
+    "ecosystem": "opkg",
+    "path": "usr/lib/opkg/status"
+  },
+  {
+    "name": "uci",
+    "version": "2021-10-22-f84f49f0-6",
+    "ecosystem": "opkg",
+    "path": "usr/lib/opkg/status"
+  },
+  {
+    "name": "lua",
+    "version": "5.1.5-10",
+    "ecosystem": "opkg",
+    "path": "usr/lib/opkg/status"
+  },
+  {
+    "name": "ucode-mod-fs",
+    "version": "2022-12-02-46d93c9c-1",
+    "ecosystem": "opkg",
+    "path": "usr/lib/opkg/status"
+  },
+  {
+    "name": "luci-ssl",
+    "version": "git-20.244.36115-e10f954",
+    "ecosystem": "opkg",
+    "path": "usr/lib/opkg/status"
+  },
+  {
+    "name": "dropbear",
+    "version": "2022.82-2",
+    "ecosystem": "opkg",
+    "path": "usr/lib/opkg/status"
+  },
+  {
+    "name": "kmod-hwmon-core",
+    "version": "5.10.176-1",
+    "ecosystem": "opkg",
+    "path": "usr/lib/opkg/status"
+  },
+  {
+    "name": "libnftnl11",
+    "version": "1.2.1-2",
+    "ecosystem": "opkg",
+    "path": "usr/lib/opkg/status"
+  },
+  {
+    "name": "rpcd-mod-file",
+    "version": "2022-12-15-7de4820c-1",
+    "ecosystem": "opkg",
+    "path": "usr/lib/opkg/status"
+  },
+  {
+    "name": "mtd",
+    "version": "26",
+    "ecosystem": "opkg",
+    "path": "usr/lib/opkg/status"
+  },
+  {
+    "name": "odhcpd-ipv6only",
+    "version": "2023-01-02-4a673e1c-2",
+    "ecosystem": "opkg",
+    "path": "usr/lib/opkg/status"
+  },
+  {
+    "name": "procd-seccomp",
+    "version": "2022-06-01-7a009685-2",
+    "ecosystem": "opkg",
+    "path": "usr/lib/opkg/status"
+  },
+  {
+    "name": "libiwinfo-data",
+    "version": "2022-12-15-8d158096-1",
+    "ecosystem": "opkg",
+    "path": "usr/lib/opkg/status"
+  },
+  {
+    "name": "ucode",
+    "version": "2022-12-02-46d93c9c-1",
+    "ecosystem": "opkg",
+    "path": "usr/lib/opkg/status"
+  },
+  {
+    "name": "rpcd-mod-luci",
+    "version": "20210614",
+    "ecosystem": "opkg",
+    "path": "usr/lib/opkg/status"
+  },
+  {
+    "name": "kmod-crypto-ccm",
+    "version": "5.10.176-1",
+    "ecosystem": "opkg",
+    "path": "usr/lib/opkg/status"
+  },
+  {
+    "name": "kmod-nf-log",
+    "version": "5.10.176-1",
+    "ecosystem": "opkg",
+    "path": "usr/lib/opkg/status"
+  },
+  {
+    "name": "urandom-seed",
+    "version": "3",
+    "ecosystem": "opkg",
+    "path": "usr/lib/opkg/status"
+  },
+  {
+    "name": "luci-proto-ppp",
+    "version": "git-21.158.38888-88b9d84",
+    "ecosystem": "opkg",
+    "path": "usr/lib/opkg/status"
+  },
+  {
+    "name": "luci-mod-admin-full",
+    "version": "git-19.253.48496-3f93650",
+    "ecosystem": "opkg",
+    "path": "usr/lib/opkg/status"
+  },
+  {
+    "name": "ppp",
+    "version": "2.4.9.git-2021-01-04-3",
+    "ecosystem": "opkg",
+    "path": "usr/lib/opkg/status"
+  },
+  {
+    "name": "luci-base",
+    "version": "git-23.093.57104-ce20b4a",
+    "ecosystem": "opkg",
+    "path": "usr/lib/opkg/status"
+  },
+  {
+    "name": "kmod-gpio-button-hotplug",
+    "version": "5.10.176-3",
+    "ecosystem": "opkg",
+    "path": "usr/lib/opkg/status"
+  },
+  {
+    "name": "logd",
+    "version": "2021-08-03-205defb5-2",
+    "ecosystem": "opkg",
+    "path": "usr/lib/opkg/status"
+  },
+  {
+    "name": "kmod-nf-log6",
+    "version": "5.10.176-1",
+    "ecosystem": "opkg",
+    "path": "usr/lib/opkg/status"
+  },
+  {
+    "name": "kmod-mac80211",
+    "version": "5.10.176+5.15.92-1-1",
+    "ecosystem": "opkg",
+    "path": "usr/lib/opkg/status"
+  },
+  {
+    "name": "libblobmsg-json20220515",
+    "version": "2022-05-15-d2223ef9-1",
+    "ecosystem": "opkg",
+    "path": "usr/lib/opkg/status"
+  },
+  {
+    "name": "luci-proto-ipv6",
+    "version": "git-21.148.48881-79947af",
+    "ecosystem": "opkg",
+    "path": "usr/lib/opkg/status"
+  },
+  {
+    "name": "openwrt-keyring",
+    "version": "2022-03-25-62471e69-3",
+    "ecosystem": "opkg",
+    "path": "usr/lib/opkg/status"
+  },
+  {
+    "name": "jshn",
+    "version": "2022-05-15-d2223ef9-1",
+    "ecosystem": "opkg",
+    "path": "usr/lib/opkg/status"
+  },
+  {
+    "name": "nftables-json",
+    "version": "1.0.2-2.1",
+    "ecosystem": "opkg",
+    "path": "usr/lib/opkg/status"
+  },
+  {
+    "name": "ath10k-board-qca9887",
+    "version": "20220411-1",
+    "ecosystem": "opkg",
+    "path": "usr/lib/opkg/status"
+  },
+  {
+    "name": "kmod-nft-offload",
+    "version": "5.10.176-1",
+    "ecosystem": "opkg",
+    "path": "usr/lib/opkg/status"
+  },
+  {
+    "name": "kmod-ppp",
+    "version": "5.10.176-1",
+    "ecosystem": "opkg",
+    "path": "usr/lib/opkg/status"
+  },
+  {
+    "name": "kmod-crypto-null",
+    "version": "5.10.176-1",
+    "ecosystem": "opkg",
+    "path": "usr/lib/opkg/status"
+  },
+  {
+    "name": "libiwinfo20210430",
+    "version": "2022-12-15-8d158096-1",
+    "ecosystem": "opkg",
+    "path": "usr/lib/opkg/status"
+  },
+  {
+    "name": "libjson-c5",
+    "version": "0.15-2",
+    "ecosystem": "opkg",
+    "path": "usr/lib/opkg/status"
+  },
+  {
+    "name": "uhttpd",
+    "version": "2022-10-31-23977554-1",
+    "ecosystem": "opkg",
+    "path": "usr/lib/opkg/status"
+  },
+  {
+    "name": "kmod-nf-conntrack",
+    "version": "5.10.176-1",
+    "ecosystem": "opkg",
+    "path": "usr/lib/opkg/status"
+  },
+  {
+    "name": "usign",
+    "version": "2020-05-23-f1f65026-1",
+    "ecosystem": "opkg",
+    "path": "usr/lib/opkg/status"
+  },
+  {
+    "name": "liblua5.1.5",
+    "version": "5.1.5-10",
+    "ecosystem": "opkg",
+    "path": "usr/lib/opkg/status"
+  },
+  {
+    "name": "kmod-crypto-gcm",
+    "version": "5.10.176-1",
+    "ecosystem": "opkg",
+    "path": "usr/lib/opkg/status"
+  },
+  {
+    "name": "luci-lib-nixio",
+    "version": "git-20.234.06894-c4a4e43",
+    "ecosystem": "opkg",
+    "path": "usr/lib/opkg/status"
+  },
+  {
+    "name": "libubox20220515",
+    "version": "2022-05-15-d2223ef9-1",
+    "ecosystem": "opkg",
+    "path": "usr/lib/opkg/status"
+  },
+  {
+    "name": "ca-bundle",
+    "version": "20211016-1",
+    "ecosystem": "opkg",
+    "path": "usr/lib/opkg/status"
+  },
+  {
+    "name": "libuclient20201210",
+    "version": "2023-04-13-007d9454-1",
+    "ecosystem": "opkg",
+    "path": "usr/lib/opkg/status"
+  },
+  {
+    "name": "liblucihttp-lua",
+    "version": "2023-03-15-9b5b683f-1",
+    "ecosystem": "opkg",
+    "path": "usr/lib/opkg/status"
+  },
+  {
+    "name": "kmod-crypto-cmac",
+    "version": "5.10.176-1",
+    "ecosystem": "opkg",
+    "path": "usr/lib/opkg/status"
+  },
+  {
+    "name": "luci-lib-jsonc",
+    "version": "git-22.097.61921-7513345",
+    "ecosystem": "opkg",
+    "path": "usr/lib/opkg/status"
+  },
+  {
+    "name": "kmod-crypto-rng",
+    "version": "5.10.176-1",
+    "ecosystem": "opkg",
+    "path": "usr/lib/opkg/status"
+  },
+  {
+    "name": "luci",
+    "version": "git-23.093.42303-d58cd69",
+    "ecosystem": "opkg",
+    "path": "usr/lib/opkg/status"
+  },
+  {
+    "name": "kmod-nf-conntrack6",
+    "version": "5.10.176-1",
+    "ecosystem": "opkg",
+    "path": "usr/lib/opkg/status"
+  },
+  {
+    "name": "libgcc1",
+    "version": "11.2.0-4",
+    "ecosystem": "opkg",
+    "path": "usr/lib/opkg/status"
+  },
+  {
+    "name": "libucode20220812",
+    "version": "2022-12-02-46d93c9c-1",
+    "ecosystem": "opkg",
+    "path": "usr/lib/opkg/status"
+  },
+  {
+    "name": "kmod-ath",
+    "version": "5.10.176+5.15.92-1-1",
+    "ecosystem": "opkg",
+    "path": "usr/lib/opkg/status"
+  },
+  {
+    "name": "ubox",
+    "version": "2021-08-03-205defb5-2",
+    "ecosystem": "opkg",
+    "path": "usr/lib/opkg/status"
+  },
+  {
+    "name": "kernel",
+    "version": "5.10.176-1-85703b998fa54b6f2c1131f83b0a7d11",
+    "ecosystem": "opkg",
+    "path": "usr/lib/opkg/status"
+  },
+  {
+    "name": "rpcd-mod-iwinfo",
+    "version": "2022-12-15-7de4820c-1",
+    "ecosystem": "opkg",
+    "path": "usr/lib/opkg/status"
+  },
+  {
+    "name": "luci-mod-network",
+    "version": "git-23.093.42704-52965f4",
+    "ecosystem": "opkg",
+    "path": "usr/lib/opkg/status"
+  },
+  {
+    "name": "kmod-nft-core",
+    "version": "5.10.176-1",
+    "ecosystem": "opkg",
+    "path": "usr/lib/opkg/status"
+  },
+  {
+    "name": "uhttpd-mod-ubus",
+    "version": "2022-10-31-23977554-1",
+    "ecosystem": "opkg",
+    "path": "usr/lib/opkg/status"
+  },
+  {
+    "name": "fwtool",
+    "version": "2019-11-12-8f7fe925-1",
+    "ecosystem": "opkg",
+    "path": "usr/lib/opkg/status"
+  },
+  {
+    "name": "jsonfilter",
+    "version": "2018-02-04-c7e938d6-1",
+    "ecosystem": "opkg",
+    "path": "usr/lib/opkg/status"
+  },
+  {
+    "name": "hostapd-common",
+    "version": "2022-01-16-cff80b4f-16.2",
+    "ecosystem": "opkg",
+    "path": "usr/lib/opkg/status"
+  },
+  {
+    "name": "kmod-ath9k-common",
+    "version": "5.10.176+5.15.92-1-1",
+    "ecosystem": "opkg",
+    "path": "usr/lib/opkg/status"
+  },
+  {
+    "name": "wireless-regdb",
+    "version": "2023.02.13-1",
+    "ecosystem": "opkg",
+    "path": "usr/lib/opkg/status"
+  },
+  {
+    "name": "urngd",
+    "version": "2020-01-21-c7f7b6b6-1",
+    "ecosystem": "opkg",
+    "path": "usr/lib/opkg/status"
+  },
+  {
+    "name": "kmod-slhc",
+    "version": "5.10.176-1",
+    "ecosystem": "opkg",
+    "path": "usr/lib/opkg/status"
+  },
+  {
+    "name": "kmod-cfg80211",
+    "version": "5.10.176+5.15.92-1-1",
+    "ecosystem": "opkg",
+    "path": "usr/lib/opkg/status"
+  },
+  {
+    "name": "rpcd-mod-rrdns",
+    "version": "20170710",
+    "ecosystem": "opkg",
+    "path": "usr/lib/opkg/status"
+  },
+  {
+    "name": "ppp-mod-pppoe",
+    "version": "2.4.9.git-2021-01-04-3",
+    "ecosystem": "opkg",
+    "path": "usr/lib/opkg/status"
+  },
+  {
+    "name": "busybox",
+    "version": "1.35.0",
+    "ecosystem": "embedded-binary",
+    "path": "squashfs-root/bin/ash"
+  }
+]

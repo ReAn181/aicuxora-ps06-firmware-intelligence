@@ -1,0 +1,8 @@
+{
+  "sample_id": "tplink_archer-c2-v3_v2",
+  "device": "tplink_archer-c2-v3",
+  "version": "23.05.3",
+  "arch": "mips",
+  "extraction_status": "full",
+  "extracted_root": "repro_test/run1/tplink_archer-c2-v3_v2/_openwrt-23.05.3-ath79-generic-tplink_archer-c2-v3-squashfs-sysupgrade.bin.extracted"
+}

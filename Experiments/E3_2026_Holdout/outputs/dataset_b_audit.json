@@ -1,0 +1,98 @@
+{
+  "input_files": {
+    "dataset_b_features.csv": {
+      "bytes": 151540800,
+      "sha256": "30d3ea3c39ae578a6f61fe41bf118f122fef93ac489385a7bb1b995639486fb0"
+    },
+    "dataset_b_cleaned.csv": {
+      "bytes": 199436662,
+      "sha256": "b766f3e4cea5caca227ac3f4ca176fdc747896e03527af0c130b0b386608a3e1"
+    },
+    "dataset_b_consolidated.csv": {
+      "bytes": 199767477,
+      "sha256": "8706cd5ca1b09de4fb18e516fa9bac298efa4b10e92795f1f06053bc37a3a6c5"
+    },
+    "dataset_b_summary.csv": {
+      "bytes": 393,
+      "sha256": "4cd93bfdda99b37f0ce380da7f8df70673a1ff99822501139a0dd414c0616382"
+    },
+    "train_ids.csv": {
+      "bytes": 3461974,
+      "sha256": "39db6f5702ef0cf6ca4944862b6cd9bc99b4badc2785ceb4222a2eb75dd1d488"
+    },
+    "test_ids.csv": {
+      "bytes": 865316,
+      "sha256": "7784b9e93b8d8c4c0f4872228eb4327e0ec787eec44edcd011823796865bfa7c"
+    },
+    "source_metadata.json": {
+      "bytes": 5961,
+      "sha256": "1a5cf80d98d86f9a5949f6f5fe62528f5cc25060780591e14830f58c5fee579b"
+    },
+    "processing.log": {
+      "bytes": 5566,
+      "sha256": "932a778c979d477fdd80a74a97450c4c8e8152ae4e3e611c70bda27ee94d0f94"
+    },
+    "preprocessor.joblib": {
+      "bytes": 658998,
+      "sha256": "ccd60b86b653aae2fc8dfd0307322db361b99243168ae7274659357fcf46f3b2"
+    },
+    "logistic_regression.joblib": {
+      "bytes": 20562,
+      "sha256": "b4c592db46fc9035f93e2b3eb7525093db38db50947ebc5e822a5462d1ab7865"
+    },
+    "random_forest.joblib": {
+      "bytes": 2231034,
+      "sha256": "c0716b5a27ee2f27fc3732f9709feae4e94ac11cfe1f597c9008a79f9f22450e"
+    },
+    "xgboost.joblib": {
+      "bytes": 232134,
+      "sha256": "f66620ce03ffcc6090f7e4f14590d7421d0c60a9a2da13b41c86d4589469b92a"
+    }
+  },
+  "feature_rows": 254602,
+  "cleaned_rows": 254602,
+  "consolidated_rows": 261032,
+  "removed_rows": 6430,
+  "removed_status_counts": {
+    "Rejected": 6430
+  },
+  "kev_positive": 941,
+  "epss_top_decile": 6892,
+  "epss_missing": 4,
+  "original_split": {
+    "train_rows": 203681,
+    "test_rows": 50921,
+    "overlap": 0,
+    "router_train_ids": [
+      "CVE-2022-28391",
+      "CVE-2022-30065",
+      "CVE-2022-48174",
+      "CVE-2023-42363",
+      "CVE-2023-42364",
+      "CVE-2023-42365",
+      "CVE-2024-58251",
+      "CVE-2025-46394",
+      "CVE-2025-60876"
+    ],
+    "router_test_ids": [
+      "CVE-2023-42366"
+    ]
+  },
+  "reserved_router_ids": [
+    "CVE-2022-28391",
+    "CVE-2022-30065",
+    "CVE-2022-48174",
+    "CVE-2023-42363",
+    "CVE-2023-42364",
+    "CVE-2023-42365",
+    "CVE-2023-42366",
+    "CVE-2024-58251",
+    "CVE-2025-46394",
+    "CVE-2025-60876"
+  ],
+  "new_split_sha256": "11afae15b81c04e2bc596cca7deb4aa069f1619397274477ea17110753cc6410",
+  "epss_snapshot": "2026-12-22",
+  "earliest_published": "2022-01-02",
+  "latest_published": "2026-12-22",
+  "scope": "Publication-year cohorts; current-snapshot data, not prospective forecasting. Raw external feed bytes not provided."
+}

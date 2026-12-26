@@ -6,7 +6,7 @@ for line in (root / "SHA256SUMS").read_text().splitlines():
     expected, name = line.split()
     if hashlib.sha256((root / name).read_bytes()).hexdigest() != expected:
         raise SystemExit("File mismatch: " + name)
-data = json.loads((root / "data.js").read_text().split("=",1)[1])
+data = json.loads((root / "data.js").read_text().split("=",1)[1].strip().rstrip(";"))
 for release in data["summary"]:
     rows = [r for r in data["findings"] if r["firmware_release"] == release["firmware_release"]]
     assert len(rows) == release["candidate_rows"]

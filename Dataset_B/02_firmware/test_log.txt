@@ -1,0 +1,10 @@
+[PASS] tplink_archer-c2-v3_v1: firmware file unchanged by extraction
+[PASS] tplink_archer-c2-v3_v1/run1: firmware_metadata.json has required keys
+[PASS] tplink_archer-c2-v3_v1/run2: firmware_metadata.json has required keys
+[PASS] tplink_archer-c2-v3_v1: SBOM reproducible across two runs
+[PASS] tplink_archer-c2-v3_v2: firmware file unchanged by extraction
+[PASS] tplink_archer-c2-v3_v2/run1: firmware_metadata.json has required keys
+[PASS] tplink_archer-c2-v3_v2/run2: firmware_metadata.json has required keys
+[PASS] tplink_archer-c2-v3_v2: SBOM reproducible across two runs
+
+8 passed, 0 failed, 0 skipped

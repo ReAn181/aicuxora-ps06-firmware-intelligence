@@ -1,0 +1,29 @@
+{
+  "epss_proxy": {
+    "winner": "LR_text_C0.15",
+    "representation": "text",
+    "validation_AP": 0.2559562411007736,
+    "threshold": 0.6843516236924789,
+    "train_rows": 85687,
+    "validation_rows": 47571,
+    "test_rows": 121330
+  },
+  "kev_nvd_only": {
+    "winner": "XGB_d4_n200_w13.7",
+    "representation": "structured",
+    "validation_AP": 0.1231430781162234,
+    "threshold": 0.6383680105209351,
+    "train_rows": 85687,
+    "validation_rows": 47571,
+    "test_rows": 121334
+  },
+  "kev_nvd_plus_epss": {
+    "winner": "LR_text_C1.0",
+    "representation": "text",
+    "validation_AP": 0.5286872277755204,
+    "threshold": 0.942780911039989,
+    "train_rows": 85687,
+    "validation_rows": 47571,
+    "test_rows": 121334
+  }
+}

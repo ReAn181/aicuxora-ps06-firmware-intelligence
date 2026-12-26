@@ -1,0 +1,41 @@
+{
+  "actual_source_feature_sha256": "30d3ea3c39ae578a6f61fe41bf118f122fef93ac489385a7bb1b995639486fb0",
+  "actual_dataset_a_sha256": "af961188a5f1e7487917df324b1e212926ccf2b501f4dace1c2e9efaf960da94",
+  "reserved_ids": [
+    "CVE-2022-28391",
+    "CVE-2022-30065",
+    "CVE-2022-48174",
+    "CVE-2023-42363",
+    "CVE-2023-42364",
+    "CVE-2023-42365",
+    "CVE-2023-42366",
+    "CVE-2024-58251",
+    "CVE-2025-46394",
+    "CVE-2025-60876"
+  ],
+  "model_sha256": {
+    "kev_nvd_plus_epss_selected.joblib": "c3a43e9dfb63f5e5b130a008912c074da3bdd67eca631f7ba1f045885b5caea5",
+    "kev_nvd_only_selected.joblib": "be077bc49e5534d7df4245dbdb462febfda7ece762c1d4db5a531d962fbabd86",
+    "epss_proxy_selected.joblib": "4ecaef3d264dad67e4984858d794f4c380b03a1204b176562638148fc938d74a"
+  },
+  "outputs_sha256": {
+    "dashboard_dataset_b.json": "5847d64e509e17ee98634dae59153a9fabf2d38ec27563c13d0cbade413e3b14",
+    "unique_cve_scores_B_verified.csv": "8d32fff4f2b10cb809124c49ccc6daa7e48505187135961435c77d334611c7fa",
+    "kev_nvd_plus_epss_PR_curve.png": "d3917c7e9f9c5eccbfd1e1a70e7a88630c17440e9d3c1a3696341c844fcab73e",
+    "kev_nvd_only_PR_curve.png": "c7020d0ba70e47ae8e08b9784bce99081b3afd4003f8ab10e4bb99d63be716e2",
+    "dataset_b_audit.json": "56367ac834beb6827167524577555a21bc877b1b90e1f10bdd185dc1c3118106",
+    "firmware_summary_B_verified.csv": "a5e60b4c24f8d312f75572bd1d57320602e8c486b54a6bc6434ea79cd4954cc2",
+    "validation_model_search.csv": "6e61ddf61c084923f0105dbfa6ef5adec5b33427d73d6792b8645178b01b82e0",
+    "integrated_findings_B_verified.csv": "95e3b8abe2bd4562d4b9118d9045f58604cc3e5ede5e433c68a93fc12484cda4",
+    "selected_models.json": "208106dc950534425a17d9e05682555a04942f29252025008490ae2ecd290026",
+    "epss_proxy_PR_curve.png": "137aa28ecbd7c20fcdad0ced381f1ac04f9fa5281e4194c1b6969c70b3a4e2ce",
+    "actual_router_dataset_b_features.csv": "718bde8f5995ea587ba2fcdff7efc25413bd2ff7d002ae17e9b8d0a1cabe8e80",
+    "cohort_summary.csv": "5f9335a7544c70ce5cc6bc09cb21ee45aa3ffcc882111e43ebc0680e6c3cd9ac",
+    "independent_split_assignments.csv": "11afae15b81c04e2bc596cca7deb4aa069f1619397274477ea17110753cc6410",
+    "original_models_reproduced.csv": "57c3275b1faf478c47901c938f59c553697cedf20a6ae347c6363439e6b96ecb",
+    "kev_nvd_plus_epss_holdout_predictions.csv": "58cd7965ac131e6fdb37b63ee82f1a51f72c4e0b70e96328eb26a5a40c49d874",
+    "independent_holdout_metrics.csv": "225d132654e36497d3a64d954a8c235ff6eff829cd10e44adfcccb434f121e9e",
+    "kev_nvd_only_holdout_predictions.csv": "1c2fd4d1cecf71abd8decc7c5bbbcb246feafdef30c138588e7661fa56588af9",
+    "epss_proxy_holdout_predictions.csv": "2a2a58af877eaa68973fb79491df5b1bb4b24e882f059f4cc60b54a39da016fb"
+  }
+}

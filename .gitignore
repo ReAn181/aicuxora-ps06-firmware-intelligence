@@ -1,4 +1,4 @@
 __pycache__/
 *.pyc
-tracks/a_inventory/data/raw/*
-!tracks/a_inventory/data/raw/.gitkeep
+data/raw/*
+!data/raw/.gitkeep

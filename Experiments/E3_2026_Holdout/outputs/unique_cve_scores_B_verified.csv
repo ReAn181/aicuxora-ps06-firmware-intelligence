@@ -1,0 +1,11 @@
+cve_id,dataset_b_cvss_base_score,dataset_b_epss_score,dataset_b_epss_percentile,dataset_b_is_kev,model_score,epss_proxy_score,kev_nvd_only_score,kev_nvd_plus_epss_score,epss_proxy_flag,kev_nvd_only_flag,kev_nvd_plus_epss_flag,mandatory_review_updated
+CVE-2022-48174,9.8,0.03158,0.88684,0,0.08888843,0.7997910523439035,0.27691984,0.5477968299447105,Above threshold,Below threshold,Below threshold,True
+CVE-2022-28391,8.8,0.03521,0.89854,0,0.2595455,0.7339101046851161,0.031228736,0.008985778118603465,Above threshold,Below threshold,Below threshold,True
+CVE-2022-30065,7.8,0.01244,0.70891,0,0.07405345,0.23567612827258932,0.11254535,0.001264072504397897,Below threshold,Below threshold,Below threshold,True
+CVE-2025-60876,6.5,0.00312,0.25583,0,0.009154926,0.2516008543297899,0.015539104,2.5739262013752457e-07,Below threshold,Below threshold,Below threshold,False
+CVE-2025-46394,3.3,0.00186,0.08204,0,0.0024354071,0.015856819274134796,0.004441452,6.986209398309933e-06,Below threshold,Below threshold,Below threshold,False
+CVE-2024-58251,2.5,0.00181,0.07665,0,0.003271732,0.011606592620308852,0.0012692666,3.144506355670721e-09,Below threshold,Below threshold,Below threshold,False
+CVE-2023-42364,5.5,0.00463,0.4166,0,0.009235813,0.042439112201784285,0.0032173481,1.2545480975649307e-05,Below threshold,Below threshold,Below threshold,False
+CVE-2023-42363,5.5,0.00454,0.40921,0,0.009235813,0.03751469690147189,0.002956411,2.1461222239825508e-05,Below threshold,Below threshold,Below threshold,False
+CVE-2023-42366,5.5,0.00424,0.38422,0,0.006809663,0.06876988928797467,0.0024683846,2.356513422907316e-05,Below threshold,Below threshold,Below threshold,False
+CVE-2023-42365,5.5,0.0042,0.38072,0,0.009235813,0.04325785530405106,0.002956411,7.497603471834768e-06,Below threshold,Below threshold,Below threshold,False

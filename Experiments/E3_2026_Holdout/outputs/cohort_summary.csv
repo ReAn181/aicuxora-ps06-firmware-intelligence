@@ -1,0 +1,5 @@
+split,rows,kev_positive,epss_positive,epss_labeled
+firmware_excluded,10,0,0.0,10
+test,121334,279,1088.0,121330
+train,85687,456,4480.0,85687
+validation,47571,206,1324.0,47571
