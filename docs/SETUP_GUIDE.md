@@ -10,7 +10,7 @@ python3 verify.py
 git status --short
 ```
 
-Expect six passing tests and no tracked changes. Node and FFmpeg add optional script and video checks. The tests use fixtures and recorded data. They do not retrain models or authenticate raw firmware.
+Expect ten passing tests and no tracked changes. Node and FFmpeg add optional script and video checks. The tests use fixtures and recorded data. They do not retrain models or authenticate raw firmware.
 
 For a local website preview, copy only the public assets into a temporary directory.
 

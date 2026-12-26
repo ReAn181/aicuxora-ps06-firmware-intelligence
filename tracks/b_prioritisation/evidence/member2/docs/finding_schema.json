@@ -1,0 +1,32 @@
+{
+  "vulnerabilities.json": [
+    "sample",
+    "component",
+    "version",
+    "package_type",
+    "cve_id",
+    "advisory_ids",
+    "severity",
+    "source",
+    "match_type",
+    "fix_versions",
+    "paths",
+    "scanner_status",
+    "applicability",
+    "in_dataset_b",
+    "cvss_score",
+    "cwe",
+    "epss",
+    "epss_percentile",
+    "high_epss",
+    "in_kev"
+  ],
+  "static_findings.json": [
+    "sample",
+    "path",
+    "rule",
+    "severity",
+    "evidence",
+    "uncertainty"
+  ]
+}

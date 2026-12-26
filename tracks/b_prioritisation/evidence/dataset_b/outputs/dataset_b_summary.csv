@@ -1,0 +1,16 @@
+metric,value
+total_unique_cves,254602
+cves_with_nvd,254602
+cves_with_epss,254598
+cves_in_kev,941
+cves_not_in_kev,253661
+kev_percent,0.3696
+epss_without_nvd_record,177513
+kev_without_nvd_record,920
+missing_cvss_percent,2.51
+missing_cwe_percent,7.39
+missing_cpe_percent,38.91
+earliest_published,2022-01-02
+latest_published,2026-12-22
+epss_date,2026-12-22
+generated_utc,2026-12-22T13:42:30+00:00

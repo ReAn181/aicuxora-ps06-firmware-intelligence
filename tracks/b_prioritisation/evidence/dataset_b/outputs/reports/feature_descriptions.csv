@@ -1,0 +1,30 @@
+column,dtype,role
+cve_id,string,identifier
+published_date,datetime64[ns],"reference only, not a model input"
+cvss_version,object,model input
+cvss_base_score,float64,model input
+epss_score,float64,model input
+epss_percentile,float64,model input
+attack_vector,string,model input
+attack_complexity,string,model input
+privileges_required,string,model input
+user_interaction,string,model input
+scope,string,model input
+confidentiality_impact,string,model input
+integrity_impact,string,model input
+availability_impact,string,model input
+cvss_severity,string,model input
+cpe_count,int64,model input
+description,string,model input
+cvss_base_score_missing,int8,model input
+cwe_id_missing,int8,model input
+cpe_missing,int8,model input
+has_epss,int8,model input
+is_kev,int8,"reference only, not a model input"
+vulnerability_age_days,int64,model input
+days_published_to_modified,int64,"reference only, not a model input"
+description_length,Int64,model input
+cwe_category,object,model input
+vendor_primary,object,model input
+product_primary,object,model input
+target,int8,target

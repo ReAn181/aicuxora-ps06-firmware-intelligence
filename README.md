@@ -12,6 +12,15 @@ The Vercel site displays recorded assessments of two OpenWrt releases for the TP
 
 The model missed 180 of 286 positives. Its target is a high EPSS percentile, so the classifier cannot establish exploitation or justify dropping a candidate. TempFirm v1.0 is excluded due to label shortcuts that could inflate evaluation results.
 
+## Review the evidence
+
+[Live demo](https://aicuxora-ps06-firmware-intelligence.vercel.app/) · [Evidence guide](docs/EVIDENCE.md) · [File register](docs/exports/drive_evidence.csv)
+
+- [Drive A · Release inventories and repeated SBOMs](tracks/a_inventory/evidence/firmware-pipeline)
+- [Drive B · KEV evaluation and plots](tracks/b_prioritisation/evidence/dataset_b/outputs)
+
+Drive B recovered 159 of 188 catalogue members on its held-out split. This is a different target from the EPSS benchmark above. The evidence guide details the splits, limitations and publication scope.
+
 ## Repository map
 
 Each track keeps its implementation beside the files it uses or produces.

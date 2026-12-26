@@ -1,0 +1,12 @@
+check,count
+rejected_records_removed,6430
+invalid_cvss_base_score_cleared,0
+invalid_cvss_v2_score_cleared,0
+invalid_cvss_v30_score_cleared,0
+invalid_cvss_v31_score_cleared,0
+invalid_cvss_v40_score_cleared,0
+invalid_epss_score_cleared,0
+invalid_epss_percentile_cleared,0
+invalid_severity_cleared,0
+records_without_description,0
+records_without_publish_date,0
