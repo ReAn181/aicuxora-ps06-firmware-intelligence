@@ -1,20 +1,33 @@
-# Evidence flow
+# FIRM-TRACE — Final architecture
+
+![Selected Model B architecture](../Dataset_B/01_architecture/Model_B_Architecture.png)
 
 ```mermaid
 flowchart TD
-  A[Recorded release findings in data.js] --> B[CVSS review policy and EPSS fields]
-  B --> C[Track A candidate CSV]
-  A --> D[Static Vercel assessment]
-  E[Archived real CVE metrics] --> F[Track B metrics summary]
-  F --> G[Recorded XGBoost comparison in Analysis]
-  H[Authorised local files] --> I[Bounded ELF and regex checks]
-  I --> J[Track C indicator CSV]
+ A[OpenWrt releases 22.03.5 and 23.05.3] --> B[Extraction and component inventory]
+ B --> C[SBOM and candidate CVE matching]
+ C --> D[CVSS review policy and recorded EPSS / KEV]
+ E[NVD 2022–2026 + EPSS + CISA KEV] --> F[Clean and join 254602 CVEs]
+ F --> G[Stratified 80:20 split seed 42]
+ G --> H[Training preprocessing and negative sampling]
+ H --> I[LR / RF / XGBoost comparison]
+ I --> J[Selected XGBoost]
+ J --> K[Held-out evaluation at threshold 0.50]
+ B --> L[Independent static indicator screening]
+ L --> M[Review findings and synthetic validation]
+ D --> N[Recorded dashboard]
+ K --> N
+ M --> N
 ```
 
-## Provenance
+## Dataset A
+The [firmware pipeline](../Dataset_A/) contains original firmware images, extraction scripts, inventories, SBOMs and release comparison. The [candidate register](../data/processed/dataset_a_cve_epss.csv) has 14 release-CVE pairs, ten unique CVEs and four mandatory CVSS ≥ 7 reviews. Applicability is pending.
 
-Track A preserves each release and CVE pair. The 22 December 2026 EPSS values come from the recorded assessment. Firmware digests can be checked separately against local originals. No new extraction or online EPSS request occurs.
+## Dataset B
+The [selected training source](../Dataset_B/03_model_b/) uses KEV membership as its target. The 203,681 training IDs include 753 positives; the fit uses those positives and 60,000 sampled negatives. Numerical imputation/scaling, one-hot encoding and TF-IDF produce the model features. XGBoost uses 300 trees, depth 6, learning rate 0.10, row/column sampling 0.8 and positive weight 60000/753. The held-out 50,921 CVEs include 188 positives. See [recorded metrics](../Dataset_B/04_results/outputs/reports/model_evaluation.csv) and [model guide](../Dataset_B/START_HERE.md). KEV classification is not a forecast of future exploitation; no new firmware-level model inference is claimed.
 
-Track B uses the 21 December 2026 snapshot in the archived metrics. The original split was 60/20/20 by unique CVE with seed 42. Inputs were CVSS, age and CWE. The expanded schema groups numeric fields, identity and weakness, and vector fields for future evaluation. CVE ID is metadata. The leakage guard rejects identifiers, EPSS fields, KEV status and targets. The website's text model uses a different holdout. Its scores cannot be compared directly with the tabular split.
+## Static screening
+The [backdoor notebook](../Backdoor_Analysis/code/Backdoor_Analysis.ipynb) records 33 review findings and a separate synthetic test detecting 8/9 planted changes. The [validation report](../Validation/Validation_Report.md) distinguishes the 24-check dashboard assessment, historical six-rule scan and current synthetic fixtures. These are separate evidence streams, not a single combined scan. No confirmed backdoor is established.
 
-Track C operates independently of recorded website counts. ELF01 checks the machine ID (default MIPS), ELF02 checks writable executable load segments, ELF03 flags executable GNU stacks and ELF04 marks missing stack declarations. The regex fallback and optional YARA rules cover credential markers, debug services, persistence, retrieval, obfuscation, destinations and privilege anomalies. Legitimate update scripts may trigger several indicators. Review context before escalation.
+## Deployment
+Vercel serves recorded evidence through the root HTML pages, app.js and data.js. It does not execute firmware or load the trained model. Historical experiments remain in [Experiments](../Experiments/) and are not active model results.
