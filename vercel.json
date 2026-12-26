@@ -1,0 +1,6 @@
+{
+  "framework": null,
+  "installCommand": "",
+  "buildCommand": "mkdir -p dist && cp index.html analysis.html evidence.html reports.html app.js data.js dark.jpg light.jpg dark.mp4 light.mp4 dist/",
+  "outputDirectory": "dist"
+}
