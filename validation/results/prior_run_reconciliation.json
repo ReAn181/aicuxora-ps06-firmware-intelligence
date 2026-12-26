@@ -1,0 +1,63 @@
+{
+  "archive_sha256": "9787bd08e36fa2be7c3e45135a9d240f0d2698289cded59c5f28a4be87dfad26",
+  "samples": [
+    {
+      "byte_verified_files": 1015,
+      "elf_candidates": 148,
+      "elf_parsed_success": 148,
+      "filesystem_entries": 1337,
+      "firmware_sha256": "f82ac12fbbad2434181de0694510ef138eb6dcf6bed48ca275710cdc892b0ce8",
+      "regular_files": 1015,
+      "release": "22.03.5",
+      "sample_id": "tplink_archer-c2-v3_v1",
+      "yara_scanned_success": 1015
+    },
+    {
+      "byte_verified_files": 1018,
+      "elf_candidates": 151,
+      "elf_parsed_success": 151,
+      "filesystem_entries": 1338,
+      "firmware_sha256": "5b9039e90b637379cedb81d05ffec25672af4b69c062ea5734366ac250d4f75b",
+      "regular_files": 1018,
+      "release": "23.05.3",
+      "sample_id": "tplink_archer-c2-v3_v2",
+      "yara_scanned_success": 1018
+    }
+  ],
+  "yara_rules": 6,
+  "yara_context_rows": 40,
+  "yara_review_rows": 0,
+  "scan_errors": 0,
+  "timing": [
+    {
+      "archive_byte_validation_seconds": 0.071862,
+      "elf_feature_seconds": 2.181721,
+      "extended_screen_wall_seconds": 2.413829,
+      "hash_read_seconds": 0.039255,
+      "release": "22.03.5",
+      "sample_id": "tplink_archer-c2-v3_v1",
+      "squashfs_decode_seconds": 0.211931,
+      "yara_match_seconds": 0.098151
+    },
+    {
+      "archive_byte_validation_seconds": 0.085443,
+      "elf_feature_seconds": 2.316429,
+      "extended_screen_wall_seconds": 2.504184,
+      "hash_read_seconds": 0.076043,
+      "release": "23.05.3",
+      "sample_id": "tplink_archer-c2-v3_v2",
+      "squashfs_decode_seconds": 0.286249,
+      "yara_match_seconds": 0.068104
+    }
+  ],
+  "scope": "Prior validation 07, six distinct rules. Records reconciled here, no new firmware run.",
+  "baseline_replay_sha256": {
+    "filesystem_inventory.csv": "88fdbb1319210f51e4957015b1233cc68a29738b7c33271432dd91fc5395600d",
+    "static_backdoor_evidence.csv": "d3bcd7ba4030bfedad82ea7fcdbd6e657498ff89e1897d65243339c619ca8614",
+    "static_backdoor_summary.json": "889d9af47feb740c379093e27ca3db3758fc7765114b0b5d48454c13cd246e8f",
+    "elf_metadata.csv": "e543ce3df9cffb09614905f3fcb9d61fbc335bd277dc78b19488322e73a2580c",
+    "rule_coverage.csv": "2210b28c5157b6f0927c3fcd9b7349d84dcdc21e84870defbbbf13a5abb87a63"
+  },
+  "earlier_yara_controls": 24,
+  "earlier_architecture_controls": 4
+}

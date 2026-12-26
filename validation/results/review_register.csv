@@ -1,0 +1,15 @@
+release,component,version,candidate,tier,applicability,review_evidence
+22.03.5,busybox,1.35.0,CVE-2022-48174,Mandatory,candidate_pending_verification,Vendor advisory and build confirmation pending
+22.03.5,busybox,1.35.0,CVE-2022-28391,Mandatory,candidate_pending_verification,Vendor advisory and build confirmation pending
+22.03.5,busybox,1.35.0,CVE-2022-30065,Mandatory,candidate_pending_verification,Vendor advisory and build confirmation pending
+22.03.5,busybox,1.35.0,CVE-2025-60876,Standard,candidate_pending_verification,Vendor advisory and build confirmation pending
+22.03.5,busybox,1.35.0,CVE-2025-46394,Standard,candidate_pending_verification,Vendor advisory and build confirmation pending
+22.03.5,busybox,1.35.0,CVE-2024-58251,Standard,candidate_pending_verification,Vendor advisory and build confirmation pending
+23.05.3,busybox,1.36.1,CVE-2022-48174,Mandatory,candidate_pending_verification,Vendor advisory and build confirmation pending
+23.05.3,busybox,1.36.1,CVE-2023-42364,Standard,candidate_pending_verification,Vendor advisory and build confirmation pending
+23.05.3,busybox,1.36.1,CVE-2023-42363,Standard,candidate_pending_verification,Vendor advisory and build confirmation pending
+23.05.3,busybox,1.36.1,CVE-2023-42366,Standard,candidate_pending_verification,Vendor advisory and build confirmation pending
+23.05.3,busybox,1.36.1,CVE-2023-42365,Standard,candidate_pending_verification,Vendor advisory and build confirmation pending
+23.05.3,busybox,1.36.1,CVE-2025-60876,Standard,candidate_pending_verification,Vendor advisory and build confirmation pending
+23.05.3,busybox,1.36.1,CVE-2025-46394,Standard,candidate_pending_verification,Vendor advisory and build confirmation pending
+23.05.3,busybox,1.36.1,CVE-2024-58251,Standard,candidate_pending_verification,Vendor advisory and build confirmation pending
