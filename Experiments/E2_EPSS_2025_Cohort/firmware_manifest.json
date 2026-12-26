@@ -1,0 +1,30 @@
+{
+  "images": [
+    {
+      "firmware": "22.03.5",
+      "url": "https://downloads.openwrt.org/releases/22.03.5/targets/ath79/generic/openwrt-22.03.5-ath79-generic-tplink_archer-c2-v3-squashfs-sysupgrade.bin",
+      "sha256": "f82ac12fbbad2434181de0694510ef138eb6dcf6bed48ca275710cdc892b0ce8",
+      "expected_sha256": "f82ac12fbbad2434181de0694510ef138eb6dcf6bed48ca275710cdc892b0ce8",
+      "verified": true,
+      "bytes": 6291769,
+      "squashfs_offset": 2256932,
+      "opkg_packages": 138
+    },
+    {
+      "firmware": "23.05.3",
+      "url": "https://downloads.openwrt.org/releases/23.05.3/targets/ath79/generic/openwrt-23.05.3-ath79-generic-tplink_archer-c2-v3-squashfs-sysupgrade.bin",
+      "sha256": "5b9039e90b637379cedb81d05ffec25672af4b69c062ea5734366ac250d4f75b",
+      "expected_sha256": "5b9039e90b637379cedb81d05ffec25672af4b69c062ea5734366ac250d4f75b",
+      "verified": true,
+      "bytes": 6291769,
+      "squashfs_offset": 2330913,
+      "opkg_packages": 140
+    }
+  ],
+  "opkg_comparison": {
+    "changed": 104,
+    "added": 22,
+    "removed": 20,
+    "unchanged": 14
+  }
+}

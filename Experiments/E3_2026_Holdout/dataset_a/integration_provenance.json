@@ -1,0 +1,33 @@
+{
+  "dataset_a_drive_folder": "https://drive.google.com/drive/folders/1TtEfCL395oH2cpRTi3cX-NV5hHjvk0b-",
+  "dataset_a_source": "Actual Drive vulnerability JSONs, SBOMs, manifest, comparison and reproducibility log",
+  "dataset_b_source": "FIRM_TRACE_Submission_2026-12-24.zip, saved reference feature table and model",
+  "source_sha256": {
+    "dataset_a/comparison.json": "1c77536028106aac22e8c2eb7bbfe7e0b9295c0aff8c684595036e41a94d2ef5",
+    "dataset_a/sample_manifest.csv": "6807596db491b4791e88f9bd6e6e467ccbf7699ace115cf510c2ad8f5cbfead1",
+    "dataset_a/sbom_tplink_archer-c2-v3_v1.json": "802f4f17c248b6e0625bc1221c123f3905fc8f415536dab9ee00396291ec542f",
+    "dataset_a/sbom_tplink_archer-c2-v3_v2.json": "9bddb64df91ea70d596a85b216c7d3249a0abc6be82b80129e854ce0064a15d8",
+    "dataset_a/test_log.txt": "fca8d114765cca37c30b7bab28e45bbcc85040f1694bd357ddbb2da892593fc2",
+    "dataset_a/vulnerabilities_tplink_archer-c2-v3_v1.json": "01e60250b1cc6e84c762b33413e80502046fc217ee864629757cb5ab97793731",
+    "dataset_a/vulnerabilities_tplink_archer-c2-v3_v2.json": "fc4e78209fc244a395c9ceccb0ee8d8e5d2a1e650069e278e854870796b61d1a",
+    "dataset_b/dataset_B_features.csv.gz": "a3de2cc5a08a8664919bd3540bcd745809f2d4e984fb61a49e3523eb23abe57f",
+    "dataset_b/firmware_findings.csv": "20e173e3cd0530880ca2629dc8a4bca60972aca23d053a650e742d16fcab2db4",
+    "dataset_b/integrated_findings_reference.csv": "7ce01ff5584cd1d7150d0ca75732ae5f50361564b4e74c07d88cec455bb816ed",
+    "dataset_b/metrics_reference.json": "3b5ff8748fc76c5396b2bd7bff1e0a61c1819c214afc6fd8036f95970901c7bd",
+    "dataset_b/router_feature_metadata.csv": "58f86491169835629bd4b39ff640c03ef9d9200ea0cc182de302c2af2286ce38",
+    "models/best_pipeline_reference.joblib": "1e742646dac69454085d2c5682c7eb489ec49f3e373f36d725c3e0a88f52b421"
+  },
+  "checks": {
+    "all_scanner_purls_in_sbom": true,
+    "training_overlap": 0,
+    "reproduced_reference_metrics": true,
+    "max_inference_score_delta": 9.020562075079397e-17,
+    "raw_firmware_rerun": false,
+    "new_dataset_b_254602_training": false
+  },
+  "limitations": [
+    "Reported firmware checksum agreement checked, binaries not rehashed; scanner not independently rerun.",
+    "CVE applicability not established; absence in KEV does not establish non-exploitation.",
+    "Reference model trained on earlier EPSS-top-decile dataset, not the newer KEV dataset."
+  ]
+}

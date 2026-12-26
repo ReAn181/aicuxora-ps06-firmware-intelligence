@@ -1,0 +1,5992 @@
+[
+  {
+    "path": "40.7z",
+    "size_bytes": 6291705,
+    "type": "other"
+  },
+  {
+    "path": "40",
+    "size_bytes": 7593899,
+    "type": "text"
+  },
+  {
+    "path": "227024.squashfs",
+    "size_bytes": 4025010,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/bin/ash",
+    "size_bytes": 323621,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/bin/board_detect",
+    "size_bytes": 205,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/bin/busybox",
+    "size_bytes": 323621,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/bin/cat",
+    "size_bytes": 323621,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/bin/chgrp",
+    "size_bytes": 323621,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/bin/chmod",
+    "size_bytes": 323621,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/bin/chown",
+    "size_bytes": 323621,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/bin/config_generate",
+    "size_bytes": 11819,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/bin/cp",
+    "size_bytes": 323621,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/bin/date",
+    "size_bytes": 323621,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/bin/dd",
+    "size_bytes": 323621,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/bin/df",
+    "size_bytes": 323621,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/bin/dmesg",
+    "size_bytes": 323621,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/bin/echo",
+    "size_bytes": 323621,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/bin/egrep",
+    "size_bytes": 323621,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/bin/false",
+    "size_bytes": 323621,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/bin/fgrep",
+    "size_bytes": 323621,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/bin/fsync",
+    "size_bytes": 323621,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/bin/grep",
+    "size_bytes": 323621,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/bin/gunzip",
+    "size_bytes": 323621,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/bin/gzip",
+    "size_bytes": 323621,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/bin/ipcalc.sh",
+    "size_bytes": 1550,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/bin/kill",
+    "size_bytes": 323621,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/bin/ln",
+    "size_bytes": 323621,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/bin/lock",
+    "size_bytes": 323621,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/bin/login",
+    "size_bytes": 323621,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/bin/ls",
+    "size_bytes": 323621,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/bin/mkdir",
+    "size_bytes": 323621,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/bin/mknod",
+    "size_bytes": 323621,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/bin/mktemp",
+    "size_bytes": 323621,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/bin/mount",
+    "size_bytes": 323621,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/bin/mv",
+    "size_bytes": 323621,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/bin/netmsg",
+    "size_bytes": 323621,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/bin/netstat",
+    "size_bytes": 323621,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/bin/nice",
+    "size_bytes": 323621,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/bin/opkg",
+    "size_bytes": 112405,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/bin/passwd",
+    "size_bytes": 323621,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/bin/pidof",
+    "size_bytes": 323621,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/bin/ping",
+    "size_bytes": 323621,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/bin/ping6",
+    "size_bytes": 323621,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/bin/ps",
+    "size_bytes": 323621,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/bin/pwd",
+    "size_bytes": 323621,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/bin/rm",
+    "size_bytes": 323621,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/bin/rmdir",
+    "size_bytes": 323621,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/bin/sed",
+    "size_bytes": 323621,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/bin/sh",
+    "size_bytes": 323621,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/bin/sleep",
+    "size_bytes": 323621,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/bin/sync",
+    "size_bytes": 323621,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/bin/tar",
+    "size_bytes": 323621,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/bin/touch",
+    "size_bytes": 323621,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/bin/traceroute",
+    "size_bytes": 323621,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/bin/traceroute6",
+    "size_bytes": 323621,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/bin/true",
+    "size_bytes": 323621,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/bin/ubus",
+    "size_bytes": 12560,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/bin/uclient-fetch",
+    "size_bytes": 16421,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/bin/umount",
+    "size_bytes": 323621,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/bin/uname",
+    "size_bytes": 323621,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/bin/vi",
+    "size_bytes": 323621,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/bin/zcat",
+    "size_bytes": 323621,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/etc/banner",
+    "size_bytes": 397,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/etc/banner.failsafe",
+    "size_bytes": 461,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/etc/device_info",
+    "size_bytes": 123,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/etc/diag.sh",
+    "size_bytes": 948,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/etc/dnsmasq.conf",
+    "size_bytes": 1368,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/etc/ethers",
+    "size_bytes": 130,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/etc/fstab",
+    "size_bytes": 61,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/etc/group",
+    "size_bytes": 211,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/etc/hosts",
+    "size_bytes": 110,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/etc/hotplug-preinit.json",
+    "size_bytes": 305,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/etc/hotplug.json",
+    "size_bytes": 1863,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/etc/inittab",
+    "size_bytes": 106,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/etc/odhcp6c.user",
+    "size_bytes": 75,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/etc/openwrt_release",
+    "size_bytes": 214,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/etc/openwrt_version",
+    "size_bytes": 18,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/etc/opkg.conf",
+    "size_bytes": 108,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/etc/os-release",
+    "size_bytes": 538,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/etc/passwd",
+    "size_bytes": 374,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/etc/preinit",
+    "size_bytes": 609,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/etc/profile",
+    "size_bytes": 1046,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/etc/protocols",
+    "size_bytes": 2541,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/etc/rc.common",
+    "size_bytes": 3552,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/etc/rc.local",
+    "size_bytes": 132,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/etc/services",
+    "size_bytes": 3073,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/etc/shadow",
+    "size_bytes": 204,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/etc/shells",
+    "size_bytes": 9,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/etc/shinit",
+    "size_bytes": 475,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/etc/sysctl.conf",
+    "size_bytes": 80,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/etc/syslog.conf",
+    "size_bytes": 0,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/etc/sysupgrade.conf",
+    "size_bytes": 128,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/etc/udhcpc.user",
+    "size_bytes": 70,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/lib/functions.sh",
+    "size_bytes": 9596,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/lib/ld-musl-mips-sf.so.1",
+    "size_bytes": 696584,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/lib/libblobmsg_json.so.20220515",
+    "size_bytes": 8352,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/lib/libc.so",
+    "size_bytes": 696584,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/lib/libfstools.so",
+    "size_bytes": 33420,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/lib/libgcc_s.so.1",
+    "size_bytes": 78100,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/lib/libjson_script.so.20220515",
+    "size_bytes": 8388,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/lib/libpreload-seccomp.so",
+    "size_bytes": 37012,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/lib/libpreload-trace.so",
+    "size_bytes": 4176,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/lib/libsetlbf.so",
+    "size_bytes": 4156,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/lib/libubox.so.20220515",
+    "size_bytes": 33356,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/lib/libubus.so.20220601",
+    "size_bytes": 16764,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/lib/libuci.so",
+    "size_bytes": 29200,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/lib/libustream-ssl.so",
+    "size_bytes": 12560,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/lib/libvalidate.so",
+    "size_bytes": 13052,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/lib/uboot-envtools.sh",
+    "size_bytes": 1087,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/rom/note",
+    "size_bytes": 116,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/sbin/askfirst",
+    "size_bytes": 4196,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/sbin/devstatus",
+    "size_bytes": 200,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/sbin/firstboot",
+    "size_bytes": 31,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/sbin/fw3",
+    "size_bytes": 3050,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/sbin/fw4",
+    "size_bytes": 3050,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/sbin/halt",
+    "size_bytes": 323621,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/sbin/hotplug-call",
+    "size_bytes": 359,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/sbin/hwclock",
+    "size_bytes": 323621,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/sbin/ifconfig",
+    "size_bytes": 323621,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/sbin/ifdown",
+    "size_bytes": 1286,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/sbin/ifstatus",
+    "size_bytes": 273,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/sbin/ifup",
+    "size_bytes": 1286,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/sbin/init",
+    "size_bytes": 12816,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/sbin/ip",
+    "size_bytes": 323621,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/sbin/jffs2mark",
+    "size_bytes": 8213,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/sbin/jffs2reset",
+    "size_bytes": 8213,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/sbin/kmodloader",
+    "size_bytes": 12325,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/sbin/led.sh",
+    "size_bytes": 496,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/sbin/logd",
+    "size_bytes": 12581,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/sbin/logread",
+    "size_bytes": 12325,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/sbin/luci-reload",
+    "size_bytes": 924,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/sbin/mkswap",
+    "size_bytes": 323621,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/sbin/mount_root",
+    "size_bytes": 4117,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/sbin/mtd",
+    "size_bytes": 24677,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/sbin/netifd",
+    "size_bytes": 124773,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/sbin/pivot_root",
+    "size_bytes": 323621,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/sbin/poweroff",
+    "size_bytes": 323621,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/sbin/procd",
+    "size_bytes": 76556,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/sbin/reboot",
+    "size_bytes": 323621,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/sbin/reload_config",
+    "size_bytes": 490,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/sbin/route",
+    "size_bytes": 323621,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/sbin/rpcd",
+    "size_bytes": 46096,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/sbin/seccomp-trace",
+    "size_bytes": 37123,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/sbin/service",
+    "size_bytes": 716,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/sbin/start-stop-daemon",
+    "size_bytes": 323621,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/sbin/swapoff",
+    "size_bytes": 323621,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/sbin/swapon",
+    "size_bytes": 323621,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/sbin/swconfig",
+    "size_bytes": 12565,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/sbin/switch_root",
+    "size_bytes": 323621,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/sbin/sysctl",
+    "size_bytes": 323621,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/sbin/sysupgrade",
+    "size_bytes": 10532,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/sbin/ubusd",
+    "size_bytes": 20940,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/sbin/uci",
+    "size_bytes": 12325,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/sbin/udevtrigger",
+    "size_bytes": 8352,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/sbin/udhcpc",
+    "size_bytes": 323621,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/sbin/ujail",
+    "size_bytes": 103872,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/sbin/upgraded",
+    "size_bytes": 8396,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/sbin/urandom_seed",
+    "size_bytes": 397,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/sbin/urngd",
+    "size_bytes": 12309,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/sbin/utrace",
+    "size_bytes": 37123,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/sbin/validate_data",
+    "size_bytes": 8213,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/sbin/wifi",
+    "size_bytes": 5046,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/www/index.html",
+    "size_bytes": 780,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/www/cgi-bin/cgi-backup",
+    "size_bytes": 16453,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/www/cgi-bin/cgi-download",
+    "size_bytes": 16453,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/www/cgi-bin/cgi-exec",
+    "size_bytes": 16453,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/www/cgi-bin/cgi-upload",
+    "size_bytes": 16453,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/www/cgi-bin/luci",
+    "size_bytes": 136,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/www/luci-static/bootstrap/cascade.css",
+    "size_bytes": 43281,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/www/luci-static/bootstrap/favicon.png",
+    "size_bytes": 592,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/www/luci-static/bootstrap/mobile.css",
+    "size_bytes": 7228,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/www/luci-static/resources/cbi.js",
+    "size_bytes": 14927,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/www/luci-static/resources/firewall.js",
+    "size_bytes": 10109,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/www/luci-static/resources/form.js",
+    "size_bytes": 57420,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/www/luci-static/resources/fs.js",
+    "size_bytes": 3721,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/www/luci-static/resources/luci.js",
+    "size_bytes": 31144,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/www/luci-static/resources/menu-bootstrap.js",
+    "size_bytes": 2234,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/www/luci-static/resources/network.js",
+    "size_bytes": 49089,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/www/luci-static/resources/promis.min.js",
+    "size_bytes": 1650,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/www/luci-static/resources/rpc.js",
+    "size_bytes": 4102,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/www/luci-static/resources/uci.js",
+    "size_bytes": 8299,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/www/luci-static/resources/ui.js",
+    "size_bytes": 77821,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/www/luci-static/resources/validation.js",
+    "size_bytes": 14542,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/www/luci-static/resources/xhr.js",
+    "size_bytes": 0,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/www/luci-static/resources/cbi/file.svg",
+    "size_bytes": 389,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/www/luci-static/resources/cbi/folder.svg",
+    "size_bytes": 415,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/www/luci-static/resources/cbi/link.svg",
+    "size_bytes": 444,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/www/luci-static/resources/icons/alias.png",
+    "size_bytes": 651,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/www/luci-static/resources/icons/alias_disabled.png",
+    "size_bytes": 371,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/www/luci-static/resources/icons/bridge.png",
+    "size_bytes": 646,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/www/luci-static/resources/icons/bridge_disabled.png",
+    "size_bytes": 385,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/www/luci-static/resources/icons/ethernet.png",
+    "size_bytes": 664,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/www/luci-static/resources/icons/ethernet_disabled.png",
+    "size_bytes": 384,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/www/luci-static/resources/icons/loading.gif",
+    "size_bytes": 1786,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/www/luci-static/resources/icons/port_down.png",
+    "size_bytes": 489,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/www/luci-static/resources/icons/port_up.png",
+    "size_bytes": 561,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/www/luci-static/resources/icons/signal-0-25.png",
+    "size_bytes": 451,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/www/luci-static/resources/icons/signal-0.png",
+    "size_bytes": 430,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/www/luci-static/resources/icons/signal-25-50.png",
+    "size_bytes": 454,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/www/luci-static/resources/icons/signal-50-75.png",
+    "size_bytes": 454,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/www/luci-static/resources/icons/signal-75-100.png",
+    "size_bytes": 440,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/www/luci-static/resources/icons/signal-none.png",
+    "size_bytes": 624,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/www/luci-static/resources/icons/switch.png",
+    "size_bytes": 656,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/www/luci-static/resources/icons/switch_disabled.png",
+    "size_bytes": 388,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/www/luci-static/resources/icons/tunnel.png",
+    "size_bytes": 339,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/www/luci-static/resources/icons/tunnel_disabled.png",
+    "size_bytes": 234,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/www/luci-static/resources/icons/vlan.png",
+    "size_bytes": 656,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/www/luci-static/resources/icons/vlan_disabled.png",
+    "size_bytes": 388,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/www/luci-static/resources/icons/wifi.png",
+    "size_bytes": 745,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/www/luci-static/resources/icons/wifi_disabled.png",
+    "size_bytes": 480,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/www/luci-static/resources/protocol/464xlat.js",
+    "size_bytes": 1001,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/www/luci-static/resources/protocol/6in4.js",
+    "size_bytes": 2738,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/www/luci-static/resources/protocol/6rd.js",
+    "size_bytes": 1844,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/www/luci-static/resources/protocol/6to4.js",
+    "size_bytes": 1140,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/www/luci-static/resources/protocol/dhcp.js",
+    "size_bytes": 1110,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/www/luci-static/resources/protocol/dhcpv6.js",
+    "size_bytes": 717,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/www/luci-static/resources/protocol/dslite.js",
+    "size_bytes": 1626,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/www/luci-static/resources/protocol/l2tp.js",
+    "size_bytes": 1243,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/www/luci-static/resources/protocol/map.js",
+    "size_bytes": 2455,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/www/luci-static/resources/protocol/none.js",
+    "size_bytes": 116,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/www/luci-static/resources/protocol/ppp.js",
+    "size_bytes": 3472,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/www/luci-static/resources/protocol/pppoa.js",
+    "size_bytes": 3170,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/www/luci-static/resources/protocol/pppoe.js",
+    "size_bytes": 2945,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/www/luci-static/resources/protocol/pptp.js",
+    "size_bytes": 2785,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/www/luci-static/resources/protocol/static.js",
+    "size_bytes": 5200,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/www/luci-static/resources/svg/bandwidth.svg",
+    "size_bytes": 1065,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/www/luci-static/resources/svg/channel_analysis.svg",
+    "size_bytes": 1305,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/www/luci-static/resources/svg/connections.svg",
+    "size_bytes": 1162,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/www/luci-static/resources/svg/load.svg",
+    "size_bytes": 1187,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/www/luci-static/resources/svg/wifirate.svg",
+    "size_bytes": 973,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/www/luci-static/resources/svg/wireless.svg",
+    "size_bytes": 1066,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/www/luci-static/resources/tools/firewall.js",
+    "size_bytes": 14387,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/www/luci-static/resources/tools/network.js",
+    "size_bytes": 28117,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/www/luci-static/resources/tools/prng.js",
+    "size_bytes": 1275,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/www/luci-static/resources/tools/widgets.js",
+    "size_bytes": 14293,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/www/luci-static/resources/view/opkg.js",
+    "size_bytes": 27690,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/www/luci-static/resources/view/bootstrap/sysauth.js",
+    "size_bytes": 643,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/www/luci-static/resources/view/firewall/custom.js",
+    "size_bytes": 1034,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/www/luci-static/resources/view/firewall/forwards.js",
+    "size_bytes": 11445,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/www/luci-static/resources/view/firewall/ipsets.js",
+    "size_bytes": 4941,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/www/luci-static/resources/view/firewall/rules.js",
+    "size_bytes": 16664,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/www/luci-static/resources/view/firewall/snats.js",
+    "size_bytes": 12187,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/www/luci-static/resources/view/firewall/zones.js",
+    "size_bytes": 13063,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/www/luci-static/resources/view/network/dhcp.js",
+    "size_bytes": 26238,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/www/luci-static/resources/view/network/diagnostics.js",
+    "size_bytes": 4308,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/www/luci-static/resources/view/network/interfaces.js",
+    "size_bytes": 49982,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/www/luci-static/resources/view/network/routes.js",
+    "size_bytes": 7558,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/www/luci-static/resources/view/network/switch.js",
+    "size_bytes": 9031,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/www/luci-static/resources/view/network/wireless.js",
+    "size_bytes": 71283,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/www/luci-static/resources/view/status/bandwidth.js",
+    "size_bytes": 6997,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/www/luci-static/resources/view/status/channel_analysis.js",
+    "size_bytes": 10133,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/www/luci-static/resources/view/status/connections.js",
+    "size_bytes": 9762,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/www/luci-static/resources/view/status/dmesg.js",
+    "size_bytes": 639,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/www/luci-static/resources/view/status/index.js",
+    "size_bytes": 2117,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/www/luci-static/resources/view/status/iptables.js",
+    "size_bytes": 9581,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/www/luci-static/resources/view/status/load.js",
+    "size_bytes": 7008,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/www/luci-static/resources/view/status/nftables.js",
+    "size_bytes": 18067,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/www/luci-static/resources/view/status/processes.js",
+    "size_bytes": 1840,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/www/luci-static/resources/view/status/routes.js",
+    "size_bytes": 6287,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/www/luci-static/resources/view/status/syslog.js",
+    "size_bytes": 785,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/www/luci-static/resources/view/status/wireless.js",
+    "size_bytes": 8564,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/www/luci-static/resources/view/system/crontab.js",
+    "size_bytes": 975,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/www/luci-static/resources/view/system/dropbear.js",
+    "size_bytes": 1269,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/www/luci-static/resources/view/system/flash.js",
+    "size_bytes": 14334,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/www/luci-static/resources/view/system/leds.js",
+    "size_bytes": 2897,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/www/luci-static/resources/view/system/mounts.js",
+    "size_bytes": 11603,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/www/luci-static/resources/view/system/password.js",
+    "size_bytes": 2671,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/www/luci-static/resources/view/system/reboot.js",
+    "size_bytes": 1301,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/www/luci-static/resources/view/system/sshkeys.js",
+    "size_bytes": 6529,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/www/luci-static/resources/view/system/startup.js",
+    "size_bytes": 3784,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/www/luci-static/resources/view/system/system.js",
+    "size_bytes": 7014,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/www/luci-static/resources/view/system/uhttpd.js",
+    "size_bytes": 693,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/www/luci-static/resources/view/system/led-trigger/default-on.js",
+    "size_bytes": 201,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/www/luci-static/resources/view/system/led-trigger/heartbeat.js",
+    "size_bytes": 291,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/www/luci-static/resources/view/system/led-trigger/netdev.js",
+    "size_bytes": 655,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/www/luci-static/resources/view/system/led-trigger/none.js",
+    "size_bytes": 460,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/www/luci-static/resources/view/system/led-trigger/timer.js",
+    "size_bytes": 549,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/www/luci-static/resources/view/status/include/10_system.js",
+    "size_bytes": 1762,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/www/luci-static/resources/view/status/include/20_memory.js",
+    "size_bytes": 1377,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/www/luci-static/resources/view/status/include/25_storage.js",
+    "size_bytes": 1104,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/www/luci-static/resources/view/status/include/30_network.js",
+    "size_bytes": 2625,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/www/luci-static/resources/view/status/include/40_dhcp.js",
+    "size_bytes": 4508,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/www/luci-static/resources/view/status/include/50_dsl.js",
+    "size_bytes": 2403,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/www/luci-static/resources/view/status/include/60_wifi.js",
+    "size_bytes": 8909,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/bin/[",
+    "size_bytes": 323621,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/usr/bin/[[",
+    "size_bytes": 323621,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/usr/bin/awk",
+    "size_bytes": 323621,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/usr/bin/basename",
+    "size_bytes": 323621,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/usr/bin/clear",
+    "size_bytes": 323621,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/usr/bin/cmp",
+    "size_bytes": 323621,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/usr/bin/crontab",
+    "size_bytes": 323621,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/usr/bin/cut",
+    "size_bytes": 323621,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/usr/bin/dbclient",
+    "size_bytes": 219228,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/usr/bin/dirname",
+    "size_bytes": 323621,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/usr/bin/dropbearkey",
+    "size_bytes": 219228,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/usr/bin/du",
+    "size_bytes": 323621,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/usr/bin/env",
+    "size_bytes": 323621,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/usr/bin/expr",
+    "size_bytes": 323621,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/usr/bin/find",
+    "size_bytes": 323621,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/usr/bin/flock",
+    "size_bytes": 323621,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/usr/bin/free",
+    "size_bytes": 323621,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/usr/bin/fwtool",
+    "size_bytes": 8229,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/usr/bin/getrandom",
+    "size_bytes": 4117,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/usr/bin/head",
+    "size_bytes": 323621,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/usr/bin/hexdump",
+    "size_bytes": 323621,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/usr/bin/id",
+    "size_bytes": 323621,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/usr/bin/iwinfo",
+    "size_bytes": 12504,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/usr/bin/jshn",
+    "size_bytes": 12325,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/usr/bin/jsonfilter",
+    "size_bytes": 16517,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/usr/bin/killall",
+    "size_bytes": 323621,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/usr/bin/ldd",
+    "size_bytes": 696584,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/usr/bin/less",
+    "size_bytes": 323621,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/usr/bin/logger",
+    "size_bytes": 323621,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/usr/bin/lua",
+    "size_bytes": 12540,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/usr/bin/lua5.1",
+    "size_bytes": 12540,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/usr/bin/luci-bwc",
+    "size_bytes": 12560,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/usr/bin/md5sum",
+    "size_bytes": 323621,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/usr/bin/mkfifo",
+    "size_bytes": 323621,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/usr/bin/nc",
+    "size_bytes": 323621,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/usr/bin/nslookup",
+    "size_bytes": 323621,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/usr/bin/pgrep",
+    "size_bytes": 323621,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/usr/bin/printf",
+    "size_bytes": 323621,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/usr/bin/readlink",
+    "size_bytes": 323621,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/usr/bin/reset",
+    "size_bytes": 323621,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/usr/bin/seq",
+    "size_bytes": 323621,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/usr/bin/sha256sum",
+    "size_bytes": 323621,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/usr/bin/signify",
+    "size_bytes": 20501,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/usr/bin/sort",
+    "size_bytes": 323621,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/usr/bin/strings",
+    "size_bytes": 323621,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/usr/bin/tail",
+    "size_bytes": 323621,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/usr/bin/tee",
+    "size_bytes": 323621,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/usr/bin/test",
+    "size_bytes": 323621,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/usr/bin/time",
+    "size_bytes": 323621,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/usr/bin/top",
+    "size_bytes": 323621,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/usr/bin/tr",
+    "size_bytes": 323621,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/usr/bin/ucc",
+    "size_bytes": 12309,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/usr/bin/ucode",
+    "size_bytes": 12309,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/usr/bin/uniq",
+    "size_bytes": 323621,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/usr/bin/uptime",
+    "size_bytes": 323621,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/usr/bin/usign",
+    "size_bytes": 20501,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/usr/bin/utpl",
+    "size_bytes": 12309,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/usr/bin/wc",
+    "size_bytes": 323621,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/usr/bin/which",
+    "size_bytes": 323621,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/usr/bin/xargs",
+    "size_bytes": 323621,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/usr/bin/yes",
+    "size_bytes": 323621,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/usr/lib/libiwinfo.so.20210430",
+    "size_bytes": 47124,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/usr/lib/libjansson.so",
+    "size_bytes": 37424,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/usr/lib/libjansson.so.4",
+    "size_bytes": 37424,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/usr/lib/libjansson.so.4.13.0",
+    "size_bytes": 37424,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/usr/lib/libjson-c.so.5",
+    "size_bytes": 45860,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/usr/lib/libjson-c.so.5.1.0",
+    "size_bytes": 45860,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/usr/lib/liblua.so.5.1.5",
+    "size_bytes": 128484,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/usr/lib/liblucihttp.so.0",
+    "size_bytes": 12420,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/usr/lib/liblucihttp.so.0.1",
+    "size_bytes": 12420,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/usr/lib/libmnl.so.0",
+    "size_bytes": 12472,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/usr/lib/libmnl.so.0.2.0",
+    "size_bytes": 12472,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/usr/lib/libnftables.so",
+    "size_bytes": 624572,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/usr/lib/libnftables.so.1",
+    "size_bytes": 624572,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/usr/lib/libnftables.so.1.1.0",
+    "size_bytes": 624572,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/usr/lib/libnftnl.so.11",
+    "size_bytes": 133816,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/usr/lib/libnftnl.so.11.6.0",
+    "size_bytes": 133816,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/usr/lib/libnl-tiny.so",
+    "size_bytes": 25472,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/usr/lib/libuclient.so",
+    "size_bytes": 16676,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/usr/lib/libucode.so.20220812",
+    "size_bytes": 132324,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/usr/lib/libwolfssl.so.5.5.4.ee39414e",
+    "size_bytes": 1150656,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/usr/lib/os-release",
+    "size_bytes": 538,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/usr/lib/uhttpd_ubus.so",
+    "size_bytes": 16676,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/usr/libexec/cgi-io",
+    "size_bytes": 16453,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/usr/libexec/login.sh",
+    "size_bytes": 104,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/usr/libexec/luci-peeraddr",
+    "size_bytes": 1365,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/usr/libexec/opkg-call",
+    "size_bytes": 1240,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/usr/libexec/validate_firmware_image",
+    "size_bytes": 1565,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/usr/sbin/brctl",
+    "size_bytes": 323621,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/usr/sbin/chroot",
+    "size_bytes": 323621,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/usr/sbin/crond",
+    "size_bytes": 323621,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/usr/sbin/dnsmasq",
+    "size_bytes": 202408,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/usr/sbin/dropbear",
+    "size_bytes": 219228,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/usr/sbin/fw_printenv",
+    "size_bytes": 20805,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/usr/sbin/fw_printsys",
+    "size_bytes": 93,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/usr/sbin/fw_setenv",
+    "size_bytes": 20805,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/usr/sbin/fw_setsys",
+    "size_bytes": 91,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/usr/sbin/hostapd",
+    "size_bytes": 717532,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/usr/sbin/iw",
+    "size_bytes": 87845,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/usr/sbin/nft",
+    "size_bytes": 8213,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/usr/sbin/ntpd",
+    "size_bytes": 323621,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/usr/sbin/ntpd-hotplug",
+    "size_bytes": 265,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/usr/sbin/odhcp6c",
+    "size_bytes": 33877,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/usr/sbin/odhcpd",
+    "size_bytes": 71136,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/usr/sbin/odhcpd-update",
+    "size_bytes": 120,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/usr/sbin/opkg-key",
+    "size_bytes": 1079,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/usr/sbin/pppd",
+    "size_bytes": 218296,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/usr/sbin/px5g",
+    "size_bytes": 12309,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/usr/sbin/uhttpd",
+    "size_bytes": 46228,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/usr/sbin/wpa_supplicant",
+    "size_bytes": 717532,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/usr/sbin/wpad",
+    "size_bytes": 717532,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/usr/share/acl.d/dnsmasq_acl.json",
+    "size_bytes": 217,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/usr/share/acl.d/luci-base.json",
+    "size_bytes": 91,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/usr/share/acl.d/ntpd.json",
+    "size_bytes": 84,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/usr/share/acl.d/wpad_acl.json",
+    "size_bytes": 204,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/usr/share/dnsmasq/dhcpbogushostname.conf",
+    "size_bytes": 340,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/usr/share/dnsmasq/rfc6761.conf",
+    "size_bytes": 311,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/usr/share/firewall4/helpers",
+    "size_bytes": 2195,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/usr/share/firewall4/main.uc",
+    "size_bytes": 3016,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/share/libiwinfo/devices.txt",
+    "size_bytes": 14179,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/share/libubox/jshn.sh",
+    "size_bytes": 5457,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/usr/share/nftables.d/README",
+    "size_bytes": 991,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/usr/share/ucode/fw4.uc",
+    "size_bytes": 77547,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/share/udhcpc/default.script",
+    "size_bytes": 1348,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/share/rpcd/acl.d/luci-app-firewall.json",
+    "size_bytes": 411,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/usr/share/rpcd/acl.d/luci-app-opkg.json",
+    "size_bytes": 774,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/usr/share/rpcd/acl.d/luci-base.json",
+    "size_bytes": 946,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/usr/share/rpcd/acl.d/luci-mod-network.json",
+    "size_bytes": 1870,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/usr/share/rpcd/acl.d/luci-mod-status-index.json",
+    "size_bytes": 1073,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/usr/share/rpcd/acl.d/luci-mod-status.json",
+    "size_bytes": 2064,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/usr/share/rpcd/acl.d/luci-mod-system.json",
+    "size_bytes": 4441,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/usr/share/rpcd/acl.d/unauthenticated.json",
+    "size_bytes": 179,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/usr/share/luci/menu.d/luci-app-firewall.json",
+    "size_bytes": 1241,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/usr/share/luci/menu.d/luci-app-opkg.json",
+    "size_bytes": 174,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/usr/share/luci/menu.d/luci-base.json",
+    "size_bytes": 2524,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/usr/share/luci/menu.d/luci-mod-network.json",
+    "size_bytes": 1566,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/usr/share/luci/menu.d/luci-mod-status.json",
+    "size_bytes": 2922,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/usr/share/luci/menu.d/luci-mod-system.json",
+    "size_bytes": 2605,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/usr/share/firewall4/templates/redirect.uc",
+    "size_bytes": 4198,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/share/firewall4/templates/rule.uc",
+    "size_bytes": 4874,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/share/firewall4/templates/ruleset.uc",
+    "size_bytes": 14178,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/share/firewall4/templates/zone-jump.uc",
+    "size_bytes": 360,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/share/firewall4/templates/zone-masq.uc",
+    "size_bytes": 933,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/share/firewall4/templates/zone-match.uc",
+    "size_bytes": 856,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/share/firewall4/templates/zone-mssfix.uc",
+    "size_bytes": 390,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/share/firewall4/templates/zone-notrack.uc",
+    "size_bytes": 864,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/share/firewall4/templates/zone-verdict.uc",
+    "size_bytes": 594,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/libexec/rpcd/luci",
+    "size_bytes": 15631,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/usr/lib/dnsmasq/dhcp-script.sh",
+    "size_bytes": 1003,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/usr/lib/lua/iwinfo.so",
+    "size_bytes": 16548,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/usr/lib/lua/lucihttp.so",
+    "size_bytes": 8396,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/usr/lib/lua/nixio.so",
+    "size_bytes": 66484,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/usr/lib/lua/ubus.so",
+    "size_bytes": 16724,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/status",
+    "size_bytes": 32349,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/usr/lib/rpcd/file.so",
+    "size_bytes": 12676,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/usr/lib/rpcd/iwinfo.so",
+    "size_bytes": 16688,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/usr/lib/rpcd/luci.so",
+    "size_bytes": 25091,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/usr/lib/rpcd/rrdns.so",
+    "size_bytes": 8504,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/usr/lib/ucode/fs.so",
+    "size_bytes": 20888,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/usr/lib/ucode/ubus.so",
+    "size_bytes": 29080,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/usr/lib/ucode/uci.so",
+    "size_bytes": 12588,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/usr/lib/pppd/2.4.9/pppoe.so",
+    "size_bytes": 21512,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/ath10k-board-qca9887.control",
+    "size_bytes": 312,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/ath10k-board-qca9887.list",
+    "size_bytes": 45,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/ath10k-board-qca9887.prerm",
+    "size_bytes": 117,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/ath10k-firmware-qca9887-ct.control",
+    "size_bytes": 583,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/ath10k-firmware-qca9887-ct.list",
+    "size_bytes": 50,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/ath10k-firmware-qca9887-ct.prerm",
+    "size_bytes": 117,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/base-files.conffiles",
+    "size_bytes": 237,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/base-files.control",
+    "size_bytes": 368,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/base-files.list",
+    "size_bytes": 2529,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/base-files.prerm",
+    "size_bytes": 117,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/busybox.conffiles",
+    "size_bytes": 17,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/busybox.control",
+    "size_bytes": 501,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/busybox.list",
+    "size_bytes": 1645,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/busybox.prerm",
+    "size_bytes": 117,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/ca-bundle.control",
+    "size_bytes": 265,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/ca-bundle.list",
+    "size_bytes": 53,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/ca-bundle.prerm",
+    "size_bytes": 117,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/cgi-io.control",
+    "size_bytes": 398,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/cgi-io.list",
+    "size_bytes": 116,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/cgi-io.prerm",
+    "size_bytes": 117,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/dnsmasq.conffiles",
+    "size_bytes": 35,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/dnsmasq.control",
+    "size_bytes": 404,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/dnsmasq.list",
+    "size_bytes": 331,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/dnsmasq.prerm",
+    "size_bytes": 117,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/dropbear.conffiles",
+    "size_bytes": 97,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/dropbear.control",
+    "size_bytes": 493,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/dropbear.list",
+    "size_bytes": 213,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/dropbear.prerm",
+    "size_bytes": 117,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/firewall4.conffiles",
+    "size_bytes": 88,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/firewall4.control",
+    "size_bytes": 571,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/firewall4.list",
+    "size_bytes": 700,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/firewall4.prerm",
+    "size_bytes": 117,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/fstools.control",
+    "size_bytes": 307,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/fstools.list",
+    "size_bytes": 69,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/fstools.prerm",
+    "size_bytes": 117,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/fwtool.control",
+    "size_bytes": 340,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/fwtool.list",
+    "size_bytes": 16,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/fwtool.prerm",
+    "size_bytes": 117,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/getrandom.control",
+    "size_bytes": 308,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/getrandom.list",
+    "size_bytes": 19,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/getrandom.prerm",
+    "size_bytes": 117,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/hostapd-common.control",
+    "size_bytes": 377,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/hostapd-common.list",
+    "size_bytes": 149,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/hostapd-common.prerm",
+    "size_bytes": 117,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/iw.control",
+    "size_bytes": 303,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/iw.list",
+    "size_bytes": 13,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/iw.prerm",
+    "size_bytes": 117,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/iwinfo.control",
+    "size_bytes": 356,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/iwinfo.list",
+    "size_bytes": 16,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/iwinfo.prerm",
+    "size_bytes": 117,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/jansson4.control",
+    "size_bytes": 341,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/jansson4.list",
+    "size_bytes": 78,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/jansson4.prerm",
+    "size_bytes": 117,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/jshn.control",
+    "size_bytes": 374,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/jshn.list",
+    "size_bytes": 41,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/jshn.prerm",
+    "size_bytes": 117,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/jsonfilter.control",
+    "size_bytes": 333,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/jsonfilter.list",
+    "size_bytes": 20,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/jsonfilter.prerm",
+    "size_bytes": 117,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/kernel.control",
+    "size_bytes": 270,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/kernel.list",
+    "size_bytes": 0,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/kernel.prerm",
+    "size_bytes": 117,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/kmod-ath.control",
+    "size_bytes": 399,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/kmod-ath.list",
+    "size_bytes": 29,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/kmod-ath.prerm",
+    "size_bytes": 117,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/kmod-ath10k-ct-smallbuffers.control",
+    "size_bytes": 532,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/kmod-ath10k-ct-smallbuffers.list",
+    "size_bytes": 111,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/kmod-ath10k-ct-smallbuffers.prerm",
+    "size_bytes": 117,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/kmod-ath9k-common.control",
+    "size_bytes": 409,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/kmod-ath9k-common.list",
+    "size_bytes": 72,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/kmod-ath9k-common.prerm",
+    "size_bytes": 117,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/kmod-ath9k.control",
+    "size_bytes": 448,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/kmod-ath9k.list",
+    "size_bytes": 52,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/kmod-ath9k.prerm",
+    "size_bytes": 117,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/kmod-cfg80211.control",
+    "size_bytes": 411,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/kmod-cfg80211.list",
+    "size_bytes": 161,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/kmod-cfg80211.prerm",
+    "size_bytes": 117,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/kmod-crypto-aead.control",
+    "size_bytes": 327,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/kmod-crypto-aead.list",
+    "size_bytes": 65,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/kmod-crypto-aead.prerm",
+    "size_bytes": 117,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/kmod-crypto-ccm.control",
+    "size_bytes": 358,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/kmod-crypto-ccm.list",
+    "size_bytes": 29,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/kmod-crypto-ccm.prerm",
+    "size_bytes": 117,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/kmod-crypto-cmac.control",
+    "size_bytes": 365,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/kmod-crypto-cmac.list",
+    "size_bytes": 60,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/kmod-crypto-cmac.prerm",
+    "size_bytes": 117,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/kmod-crypto-crc32c.control",
+    "size_bytes": 327,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/kmod-crypto-crc32c.list",
+    "size_bytes": 109,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/kmod-crypto-crc32c.prerm",
+    "size_bytes": 117,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/kmod-crypto-ctr.control",
+    "size_bytes": 354,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/kmod-crypto-ctr.list",
+    "size_bytes": 29,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/kmod-crypto-ctr.prerm",
+    "size_bytes": 117,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/kmod-crypto-gcm.control",
+    "size_bytes": 364,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/kmod-crypto-gcm.list",
+    "size_bytes": 29,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/kmod-crypto-gcm.prerm",
+    "size_bytes": 117,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/kmod-crypto-gf128.control",
+    "size_bytes": 340,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/kmod-crypto-gf128.list",
+    "size_bytes": 31,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/kmod-crypto-gf128.prerm",
+    "size_bytes": 117,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/kmod-crypto-ghash.control",
+    "size_bytes": 355,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/kmod-crypto-ghash.list",
+    "size_bytes": 31,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/kmod-crypto-ghash.prerm",
+    "size_bytes": 117,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/kmod-crypto-hash.control",
+    "size_bytes": 309,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/kmod-crypto-hash.list",
+    "size_bytes": 65,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/kmod-crypto-hash.prerm",
+    "size_bytes": 117,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/kmod-crypto-hmac.control",
+    "size_bytes": 355,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/kmod-crypto-hmac.list",
+    "size_bytes": 60,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/kmod-crypto-hmac.prerm",
+    "size_bytes": 117,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/kmod-crypto-manager.control",
+    "size_bytes": 356,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/kmod-crypto-manager.list",
+    "size_bytes": 71,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/kmod-crypto-manager.prerm",
+    "size_bytes": 117,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/kmod-crypto-null.control",
+    "size_bytes": 326,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/kmod-crypto-null.list",
+    "size_bytes": 30,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/kmod-crypto-null.prerm",
+    "size_bytes": 117,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/kmod-crypto-rng.control",
+    "size_bytes": 376,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/kmod-crypto-rng.list",
+    "size_bytes": 102,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/kmod-crypto-rng.prerm",
+    "size_bytes": 117,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/kmod-crypto-seqiv.control",
+    "size_bytes": 363,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/kmod-crypto-seqiv.list",
+    "size_bytes": 62,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/kmod-crypto-seqiv.prerm",
+    "size_bytes": 117,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/kmod-crypto-sha256.control",
+    "size_bytes": 347,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/kmod-crypto-sha256.list",
+    "size_bytes": 107,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/kmod-crypto-sha256.prerm",
+    "size_bytes": 117,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/kmod-gpio-button-hotplug.control",
+    "size_bytes": 646,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/kmod-gpio-button-hotplug.list",
+    "size_bytes": 126,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/kmod-gpio-button-hotplug.prerm",
+    "size_bytes": 117,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/kmod-hwmon-core.control",
+    "size_bytes": 324,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/kmod-hwmon-core.list",
+    "size_bytes": 31,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/kmod-hwmon-core.prerm",
+    "size_bytes": 117,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/kmod-lib-crc-ccitt.control",
+    "size_bytes": 327,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/kmod-lib-crc-ccitt.list",
+    "size_bytes": 64,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/kmod-lib-crc-ccitt.prerm",
+    "size_bytes": 117,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/kmod-lib-crc32c.control",
+    "size_bytes": 337,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/kmod-lib-crc32c.list",
+    "size_bytes": 61,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/kmod-lib-crc32c.prerm",
+    "size_bytes": 117,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/kmod-mac80211.control",
+    "size_bytes": 451,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/kmod-mac80211.list",
+    "size_bytes": 34,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/kmod-mac80211.prerm",
+    "size_bytes": 117,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/kmod-nf-conntrack.control",
+    "size_bytes": 320,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/kmod-nf-conntrack.list",
+    "size_bytes": 181,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/kmod-nf-conntrack.prerm",
+    "size_bytes": 117,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/kmod-nf-conntrack6.control",
+    "size_bytes": 344,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/kmod-nf-conntrack6.list",
+    "size_bytes": 0,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/kmod-nf-conntrack6.prerm",
+    "size_bytes": 117,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/kmod-nf-flow.control",
+    "size_bytes": 327,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/kmod-nf-flow.list",
+    "size_bytes": 62,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/kmod-nf-flow.prerm",
+    "size_bytes": 117,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/kmod-nf-log.control",
+    "size_bytes": 295,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/kmod-nf-log.list",
+    "size_bytes": 98,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/kmod-nf-log.prerm",
+    "size_bytes": 117,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/kmod-nf-log6.control",
+    "size_bytes": 315,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/kmod-nf-log6.list",
+    "size_bytes": 60,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/kmod-nf-log6.prerm",
+    "size_bytes": 117,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/kmod-nf-nat.control",
+    "size_bytes": 311,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/kmod-nf-nat.list",
+    "size_bytes": 54,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/kmod-nf-nat.prerm",
+    "size_bytes": 117,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/kmod-nf-reject.control",
+    "size_bytes": 313,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/kmod-nf-reject.list",
+    "size_bytes": 65,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/kmod-nf-reject.prerm",
+    "size_bytes": 117,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/kmod-nf-reject6.control",
+    "size_bytes": 315,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/kmod-nf-reject6.list",
+    "size_bytes": 66,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/kmod-nf-reject6.prerm",
+    "size_bytes": 117,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/kmod-nfnetlink.control",
+    "size_bytes": 346,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/kmod-nfnetlink.list",
+    "size_bytes": 60,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/kmod-nfnetlink.prerm",
+    "size_bytes": 117,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/kmod-nft-core.control",
+    "size_bytes": 444,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/kmod-nft-core.list",
+    "size_bytes": 531,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/kmod-nft-core.prerm",
+    "size_bytes": 117,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/kmod-nft-fib.control",
+    "size_bytes": 326,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/kmod-nft-fib.list",
+    "size_bytes": 170,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/kmod-nft-fib.prerm",
+    "size_bytes": 117,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/kmod-nft-nat.control",
+    "size_bytes": 339,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/kmod-nft-nat.list",
+    "size_bytes": 129,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/kmod-nft-nat.prerm",
+    "size_bytes": 117,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/kmod-nft-offload.control",
+    "size_bytes": 363,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/kmod-nft-offload.list",
+    "size_bytes": 201,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/kmod-nft-offload.prerm",
+    "size_bytes": 117,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/kmod-ppp.control",
+    "size_bytes": 334,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/kmod-ppp.list",
+    "size_bytes": 91,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/kmod-ppp.prerm",
+    "size_bytes": 117,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/kmod-pppoe.control",
+    "size_bytes": 349,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/kmod-pppoe.list",
+    "size_bytes": 52,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/kmod-pppoe.prerm",
+    "size_bytes": 117,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/kmod-pppox.control",
+    "size_bytes": 333,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/kmod-pppox.list",
+    "size_bytes": 31,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/kmod-pppox.prerm",
+    "size_bytes": 117,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/kmod-slhc.control",
+    "size_bytes": 324,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/kmod-slhc.list",
+    "size_bytes": 30,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/kmod-slhc.prerm",
+    "size_bytes": 117,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/libblobmsg-json20220515.control",
+    "size_bytes": 402,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/libblobmsg-json20220515.list",
+    "size_bytes": 33,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/libblobmsg-json20220515.prerm",
+    "size_bytes": 117,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/libc.control",
+    "size_bytes": 335,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/libc.list",
+    "size_bytes": 52,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/libc.prerm",
+    "size_bytes": 117,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/libgcc1.control",
+    "size_bytes": 365,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/libgcc1.list",
+    "size_bytes": 19,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/libgcc1.prerm",
+    "size_bytes": 117,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/libiwinfo-data.control",
+    "size_bytes": 313,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/libiwinfo-data.list",
+    "size_bytes": 33,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/libiwinfo-data.prerm",
+    "size_bytes": 117,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/libiwinfo-lua.control",
+    "size_bytes": 415,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/libiwinfo-lua.list",
+    "size_bytes": 23,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/libiwinfo-lua.prerm",
+    "size_bytes": 117,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/libiwinfo20210430.control",
+    "size_bytes": 484,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/libiwinfo20210430.list",
+    "size_bytes": 31,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/libiwinfo20210430.prerm",
+    "size_bytes": 117,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/libjson-c5.control",
+    "size_bytes": 425,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/libjson-c5.list",
+    "size_bytes": 52,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/libjson-c5.prerm",
+    "size_bytes": 117,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/libjson-script20220515.control",
+    "size_bytes": 393,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/libjson-script20220515.list",
+    "size_bytes": 32,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/libjson-script20220515.prerm",
+    "size_bytes": 117,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/liblua5.1.5.control",
+    "size_bytes": 575,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/liblua5.1.5.list",
+    "size_bytes": 25,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/liblua5.1.5.prerm",
+    "size_bytes": 117,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/liblucihttp-lua.control",
+    "size_bytes": 392,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/liblucihttp-lua.list",
+    "size_bytes": 25,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/liblucihttp-lua.prerm",
+    "size_bytes": 117,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/liblucihttp0.control",
+    "size_bytes": 374,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/liblucihttp0.list",
+    "size_bytes": 54,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/liblucihttp0.prerm",
+    "size_bytes": 117,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/libmnl0.control",
+    "size_bytes": 1342,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/libmnl0.list",
+    "size_bytes": 46,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/libmnl0.prerm",
+    "size_bytes": 117,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/libnftnl11.control",
+    "size_bytes": 504,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/libnftnl11.list",
+    "size_bytes": 52,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/libnftnl11.prerm",
+    "size_bytes": 117,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/libnl-tiny1.control",
+    "size_bytes": 372,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/libnl-tiny1.list",
+    "size_bytes": 23,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/libnl-tiny1.prerm",
+    "size_bytes": 117,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/libpthread.control",
+    "size_bytes": 356,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/libpthread.list",
+    "size_bytes": 0,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/libpthread.prerm",
+    "size_bytes": 117,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/libubox20220515.control",
+    "size_bytes": 336,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/libubox20220515.list",
+    "size_bytes": 25,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/libubox20220515.prerm",
+    "size_bytes": 117,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/libubus-lua.control",
+    "size_bytes": 347,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/libubus-lua.list",
+    "size_bytes": 21,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/libubus-lua.prerm",
+    "size_bytes": 117,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/libubus20220601.control",
+    "size_bytes": 361,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/libubus20220601.list",
+    "size_bytes": 25,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/libubus20220601.prerm",
+    "size_bytes": 117,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/libuci20130104.control",
+    "size_bytes": 387,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/libuci20130104.list",
+    "size_bytes": 15,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/libuci20130104.prerm",
+    "size_bytes": 117,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/libuclient20201210.control",
+    "size_bytes": 363,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/libuclient20201210.list",
+    "size_bytes": 23,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/libuclient20201210.prerm",
+    "size_bytes": 117,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/libucode20220812.control",
+    "size_bytes": 413,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/libucode20220812.list",
+    "size_bytes": 30,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/libucode20220812.prerm",
+    "size_bytes": 117,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/libustream-wolfssl20201210.control",
+    "size_bytes": 453,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/libustream-wolfssl20201210.list",
+    "size_bytes": 23,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/libustream-wolfssl20201210.prerm",
+    "size_bytes": 117,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/libwolfssl5.5.4.ee39414e.control",
+    "size_bytes": 564,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/libwolfssl5.5.4.ee39414e.list",
+    "size_bytes": 38,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/libwolfssl5.5.4.ee39414e.prerm",
+    "size_bytes": 117,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/logd.control",
+    "size_bytes": 391,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/logd.list",
+    "size_bytes": 41,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/logd.prerm",
+    "size_bytes": 117,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/lua.control",
+    "size_bytes": 519,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/lua.list",
+    "size_bytes": 29,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/lua.prerm",
+    "size_bytes": 117,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/luci-app-firewall.control",
+    "size_bytes": 360,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/luci-app-firewall.list",
+    "size_bytes": 441,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/luci-app-firewall.prerm",
+    "size_bytes": 117,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/luci-app-opkg.control",
+    "size_bytes": 315,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/luci-app-opkg.list",
+    "size_bytes": 146,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/luci-app-opkg.prerm",
+    "size_bytes": 117,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/luci-base.conffiles",
+    "size_bytes": 69,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/luci-base.control",
+    "size_bytes": 436,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/luci-base.list",
+    "size_bytes": 3142,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/luci-base.prerm",
+    "size_bytes": 117,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/luci-lib-base.control",
+    "size_bytes": 358,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/luci-lib-base.list",
+    "size_bytes": 110,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/luci-lib-base.prerm",
+    "size_bytes": 117,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/luci-lib-ip.control",
+    "size_bytes": 367,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/luci-lib-ip.list",
+    "size_bytes": 24,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/luci-lib-ip.prerm",
+    "size_bytes": 117,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/luci-lib-jsonc.control",
+    "size_bytes": 322,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/luci-lib-jsonc.list",
+    "size_bytes": 27,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/luci-lib-jsonc.prerm",
+    "size_bytes": 117,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/luci-lib-nixio.control",
+    "size_bytes": 328,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/luci-lib-nixio.list",
+    "size_bytes": 111,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/luci-lib-nixio.prerm",
+    "size_bytes": 117,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/luci-mod-admin-full.control",
+    "size_bytes": 421,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/luci-mod-admin-full.list",
+    "size_bytes": 0,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/luci-mod-admin-full.prerm",
+    "size_bytes": 117,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/luci-mod-network.control",
+    "size_bytes": 369,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/luci-mod-network.list",
+    "size_bytes": 510,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/luci-mod-network.prerm",
+    "size_bytes": 117,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/luci-mod-status.control",
+    "size_bytes": 364,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/luci-mod-status.list",
+    "size_bytes": 1498,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/luci-mod-status.prerm",
+    "size_bytes": 117,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/luci-mod-system.control",
+    "size_bytes": 351,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/luci-mod-system.list",
+    "size_bytes": 996,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/luci-mod-system.prerm",
+    "size_bytes": 117,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/luci-proto-ipv6.control",
+    "size_bytes": 337,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/luci-proto-ipv6.list",
+    "size_bytes": 313,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/luci-proto-ipv6.prerm",
+    "size_bytes": 117,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/luci-proto-ppp.control",
+    "size_bytes": 326,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/luci-proto-ppp.list",
+    "size_bytes": 221,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/luci-proto-ppp.prerm",
+    "size_bytes": 117,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/luci-ssl.control",
+    "size_bytes": 373,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/luci-ssl.list",
+    "size_bytes": 0,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/luci-ssl.prerm",
+    "size_bytes": 117,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/luci-theme-bootstrap.control",
+    "size_bytes": 335,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/luci-theme-bootstrap.list",
+    "size_bytes": 566,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/luci-theme-bootstrap.postrm",
+    "size_bytes": 180,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/luci-theme-bootstrap.prerm",
+    "size_bytes": 117,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/luci.control",
+    "size_bytes": 521,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/luci.list",
+    "size_bytes": 0,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/luci.prerm",
+    "size_bytes": 117,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/mtd.control",
+    "size_bytes": 320,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/mtd.list",
+    "size_bytes": 10,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/mtd.prerm",
+    "size_bytes": 117,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/netifd.conffiles",
+    "size_bytes": 17,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/netifd.control",
+    "size_bytes": 407,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/netifd.list",
+    "size_bytes": 435,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/netifd.prerm",
+    "size_bytes": 117,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/nftables-json.control",
+    "size_bytes": 341,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/nftables-json.list",
+    "size_bytes": 94,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/nftables-json.prerm",
+    "size_bytes": 117,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/odhcp6c.conffiles",
+    "size_bytes": 18,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/odhcp6c.control",
+    "size_bytes": 337,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/odhcp6c.list",
+    "size_bytes": 118,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/odhcp6c.prerm",
+    "size_bytes": 117,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/odhcpd-ipv6only.control",
+    "size_bytes": 785,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/odhcpd-ipv6only.list",
+    "size_bytes": 88,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/odhcpd-ipv6only.prerm",
+    "size_bytes": 117,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/openwrt-keyring.control",
+    "size_bytes": 382,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/openwrt-keyring.list",
+    "size_bytes": 32,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/openwrt-keyring.prerm",
+    "size_bytes": 117,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/opkg.conffiles",
+    "size_bytes": 42,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/opkg.control",
+    "size_bytes": 660,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/opkg.list",
+    "size_bytes": 131,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/opkg.prerm",
+    "size_bytes": 117,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/ppp-mod-pppoe.control",
+    "size_bytes": 398,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/ppp-mod-pppoe.list",
+    "size_bytes": 29,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/ppp-mod-pppoe.prerm",
+    "size_bytes": 117,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/ppp.conffiles",
+    "size_bytes": 55,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/ppp.control",
+    "size_bytes": 376,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/ppp.list",
+    "size_bytes": 200,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/ppp.prerm",
+    "size_bytes": 117,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/procd-seccomp.control",
+    "size_bytes": 368,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/procd-seccomp.list",
+    "size_bytes": 85,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/procd-seccomp.prerm",
+    "size_bytes": 117,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/procd-ujail.control",
+    "size_bytes": 385,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/procd-ujail.list",
+    "size_bytes": 12,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/procd-ujail.prerm",
+    "size_bytes": 117,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/procd.control",
+    "size_bytes": 482,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/procd.list",
+    "size_bytes": 191,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/procd.prerm",
+    "size_bytes": 117,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/px5g-wolfssl.control",
+    "size_bytes": 480,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/px5g-wolfssl.list",
+    "size_bytes": 15,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/px5g-wolfssl.prerm",
+    "size_bytes": 117,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/rpcd-mod-file.control",
+    "size_bytes": 373,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/rpcd-mod-file.list",
+    "size_bytes": 22,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/rpcd-mod-file.prerm",
+    "size_bytes": 117,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/rpcd-mod-iwinfo.control",
+    "size_bytes": 415,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/rpcd-mod-iwinfo.list",
+    "size_bytes": 24,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/rpcd-mod-iwinfo.prerm",
+    "size_bytes": 117,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/rpcd-mod-luci.control",
+    "size_bytes": 378,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/rpcd-mod-luci.list",
+    "size_bytes": 22,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/rpcd-mod-luci.prerm",
+    "size_bytes": 117,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/rpcd-mod-rrdns.control",
+    "size_bytes": 378,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/rpcd-mod-rrdns.list",
+    "size_bytes": 23,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/rpcd-mod-rrdns.prerm",
+    "size_bytes": 117,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/rpcd.conffiles",
+    "size_bytes": 17,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/rpcd.control",
+    "size_bytes": 466,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/rpcd.list",
+    "size_bytes": 135,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/rpcd.prerm",
+    "size_bytes": 117,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/swconfig.control",
+    "size_bytes": 322,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/swconfig.list",
+    "size_bytes": 38,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/swconfig.prerm",
+    "size_bytes": 117,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/uboot-envtools.control",
+    "size_bytes": 358,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/uboot-envtools.list",
+    "size_bytes": 178,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/uboot-envtools.prerm",
+    "size_bytes": 117,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/ubox.control",
+    "size_bytes": 549,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/ubox.list",
+    "size_bytes": 57,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/ubox.prerm",
+    "size_bytes": 117,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/ubus.control",
+    "size_bytes": 340,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/ubus.list",
+    "size_bytes": 10,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/ubus.prerm",
+    "size_bytes": 117,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/ubusd.control",
+    "size_bytes": 358,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/ubusd.list",
+    "size_bytes": 12,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/ubusd.prerm",
+    "size_bytes": 117,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/uci.control",
+    "size_bytes": 331,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/uci.list",
+    "size_bytes": 29,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/uci.prerm",
+    "size_bytes": 117,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/uclient-fetch.control",
+    "size_bytes": 402,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/uclient-fetch.list",
+    "size_bytes": 19,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/uclient-fetch.prerm",
+    "size_bytes": 117,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/ucode-mod-fs.control",
+    "size_bytes": 359,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/ucode-mod-fs.list",
+    "size_bytes": 21,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/ucode-mod-fs.prerm",
+    "size_bytes": 117,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/ucode-mod-ubus.control",
+    "size_bytes": 418,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/ucode-mod-ubus.list",
+    "size_bytes": 23,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/ucode-mod-ubus.prerm",
+    "size_bytes": 117,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/ucode-mod-uci.control",
+    "size_bytes": 371,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/ucode-mod-uci.list",
+    "size_bytes": 22,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/ucode-mod-uci.prerm",
+    "size_bytes": 117,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/ucode.control",
+    "size_bytes": 396,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/ucode.list",
+    "size_bytes": 42,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/ucode.prerm",
+    "size_bytes": 117,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/uhttpd-mod-ubus.control",
+    "size_bytes": 449,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/uhttpd-mod-ubus.list",
+    "size_bytes": 57,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/uhttpd-mod-ubus.prerm",
+    "size_bytes": 117,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/uhttpd.conffiles",
+    "size_bytes": 19,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/uhttpd.control",
+    "size_bytes": 500,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/uhttpd.list",
+    "size_bytes": 82,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/uhttpd.prerm",
+    "size_bytes": 117,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/urandom-seed.control",
+    "size_bytes": 280,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/urandom-seed.list",
+    "size_bytes": 73,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/urandom-seed.prerm",
+    "size_bytes": 117,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/urngd.control",
+    "size_bytes": 797,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/urngd.list",
+    "size_bytes": 30,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/urngd.prerm",
+    "size_bytes": 117,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/usign.control",
+    "size_bytes": 319,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/usign.list",
+    "size_bytes": 32,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/usign.prerm",
+    "size_bytes": 117,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/wireless-regdb.control",
+    "size_bytes": 296,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/wireless-regdb.list",
+    "size_bytes": 28,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/wireless-regdb.prerm",
+    "size_bytes": 117,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/wpad-basic-wolfssl.control",
+    "size_bytes": 949,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/wpad-basic-wolfssl.list",
+    "size_bytes": 58,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/opkg/info/wpad-basic-wolfssl.prerm",
+    "size_bytes": 117,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/lua/luci/cacheloader.lua",
+    "size_bytes": 346,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/lua/luci/ccache.lua",
+    "size_bytes": 1649,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/lua/luci/config.lua",
+    "size_bytes": 477,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/lua/luci/debug.lua",
+    "size_bytes": 874,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/lua/luci/dispatcher.lua",
+    "size_bytes": 35715,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/lua/luci/http.lua",
+    "size_bytes": 13484,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/lua/luci/i18n.lua",
+    "size_bytes": 1252,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/lua/luci/ip.so",
+    "size_bytes": 24892,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/usr/lib/lua/luci/jsonc.so",
+    "size_bytes": 12596,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/usr/lib/lua/luci/ltn12.lua",
+    "size_bytes": 8954,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/lua/luci/store.lua",
+    "size_bytes": 233,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/lua/luci/sys.lua",
+    "size_bytes": 13476,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/lua/luci/template.lua",
+    "size_bytes": 2822,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/lua/luci/util.lua",
+    "size_bytes": 17921,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/lua/luci/version.lua",
+    "size_bytes": 534,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/lua/luci/xml.lua",
+    "size_bytes": 582,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/lua/nixio/fs.lua",
+    "size_bytes": 3723,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/lua/nixio/util.lua",
+    "size_bytes": 5824,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/lua/luci/model/uci.lua",
+    "size_bytes": 10393,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/lua/luci/sgi/cgi.lua",
+    "size_bytes": 1686,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/lua/luci/sgi/uhttpd.lua",
+    "size_bytes": 2325,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/lua/luci/sys/zoneinfo.lua",
+    "size_bytes": 500,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/lua/luci/template/parser.so",
+    "size_bytes": 16820,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/usr/lib/lua/luci/view/csrftoken.htm",
+    "size_bytes": 562,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/lua/luci/view/empty_node_placeholder.htm",
+    "size_bytes": 229,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/lua/luci/view/error404.htm",
+    "size_bytes": 393,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/lua/luci/view/error500.htm",
+    "size_bytes": 346,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/lua/luci/view/footer.htm",
+    "size_bytes": 798,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/lua/luci/view/header.htm",
+    "size_bytes": 1559,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/lua/luci/view/indexer.htm",
+    "size_bytes": 210,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/lua/luci/view/sysauth.htm",
+    "size_bytes": 2429,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/lua/luci/view/view.htm",
+    "size_bytes": 223,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/lua/luci/view/admin_status/index.htm",
+    "size_bytes": 1925,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/lua/luci/view/themes/bootstrap/footer.htm",
+    "size_bytes": 651,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/lua/luci/view/themes/bootstrap/header.htm",
+    "size_bytes": 3864,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/lua/luci/view/themes/bootstrap/sysauth.htm",
+    "size_bytes": 1345,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/lua/luci/sys/zoneinfo/tzdata.lua",
+    "size_bytes": 17799,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/lua/luci/sys/zoneinfo/tzoffset.lua",
+    "size_bytes": 1079,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/lua/luci/model/cbi/admin_system/backupfiles.lua",
+    "size_bytes": 2593,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/lua/luci/controller/admin/index.lua",
+    "size_bytes": 4972,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/usr/lib/lua/luci/controller/admin/uci.lua",
+    "size_bytes": 1650,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/lib/config/uci.sh",
+    "size_bytes": 4282,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/lib/firmware/regulatory.db",
+    "size_bytes": 4660,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/lib/functions/caldata.sh",
+    "size_bytes": 4217,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/lib/functions/k2t.sh",
+    "size_bytes": 981,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/lib/functions/leds.sh",
+    "size_bytes": 1832,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/lib/functions/migrations.sh",
+    "size_bytes": 1456,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/lib/functions/network.sh",
+    "size_bytes": 8040,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/lib/functions/preinit.sh",
+    "size_bytes": 1812,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/lib/functions/procd.sh",
+    "size_bytes": 13878,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/lib/functions/service.sh",
+    "size_bytes": 2748,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/lib/functions/system.sh",
+    "size_bytes": 5519,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/lib/functions/uci-defaults.sh",
+    "size_bytes": 12890,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/lib/netifd/dhcp-get-server.sh",
+    "size_bytes": 47,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/lib/netifd/dhcp.script",
+    "size_bytes": 3145,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/lib/netifd/dhcpv6.script",
+    "size_bytes": 7133,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/lib/netifd/hostapd.sh",
+    "size_bytes": 49181,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/lib/netifd/netifd-proto.sh",
+    "size_bytes": 9760,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/lib/netifd/netifd-wireless.sh",
+    "size_bytes": 8031,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/lib/netifd/ppp-down",
+    "size_bytes": 238,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/lib/netifd/ppp-up",
+    "size_bytes": 551,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/lib/netifd/ppp6-up",
+    "size_bytes": 833,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/lib/netifd/utils.sh",
+    "size_bytes": 761,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/lib/network/config.sh",
+    "size_bytes": 1480,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/lib/network/switch.sh",
+    "size_bytes": 303,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/lib/preinit/00_preinit.conf",
+    "size_bytes": 338,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/lib/preinit/02_default_set_state",
+    "size_bytes": 100,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/lib/preinit/02_sysinfo",
+    "size_bytes": 378,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/lib/preinit/10_fix_eth_mac.sh",
+    "size_bytes": 858,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/lib/preinit/10_indicate_failsafe",
+    "size_bytes": 389,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/lib/preinit/10_indicate_preinit",
+    "size_bytes": 3085,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/lib/preinit/30_failsafe_wait",
+    "size_bytes": 2508,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/lib/preinit/40_run_failsafe_hook",
+    "size_bytes": 370,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/lib/preinit/50_indicate_regular_preinit",
+    "size_bytes": 244,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/lib/preinit/70_initramfs_test",
+    "size_bytes": 233,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/lib/preinit/80_mount_root",
+    "size_bytes": 920,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/lib/preinit/81_urandom_seed",
+    "size_bytes": 691,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/lib/preinit/99_10_failsafe_dropbear",
+    "size_bytes": 204,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/lib/preinit/99_10_failsafe_login",
+    "size_bytes": 437,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/lib/preinit/99_10_run_init",
+    "size_bytes": 152,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/lib/upgrade/common.sh",
+    "size_bytes": 6860,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/lib/upgrade/do_stage2",
+    "size_bytes": 451,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/lib/upgrade/dualboot_datachk.sh",
+    "size_bytes": 4286,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/lib/upgrade/failsafe_datachk.sh",
+    "size_bytes": 2444,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/lib/upgrade/fwtool.sh",
+    "size_bytes": 2706,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/lib/upgrade/luci-add-conffiles.sh",
+    "size_bytes": 360,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/lib/upgrade/openmesh.sh",
+    "size_bytes": 4710,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/lib/upgrade/platform.sh",
+    "size_bytes": 1807,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/lib/upgrade/redboot-fis.sh",
+    "size_bytes": 842,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/lib/upgrade/stage2",
+    "size_bytes": 4148,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/lib/wifi/mac80211.sh",
+    "size_bytes": 3683,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/lib/upgrade/keep.d/base-files",
+    "size_bytes": 82,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/lib/upgrade/keep.d/base-files-essential",
+    "size_bytes": 170,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/lib/upgrade/keep.d/busybox",
+    "size_bytes": 15,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/lib/upgrade/keep.d/dnsmasq",
+    "size_bytes": 16,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/lib/upgrade/keep.d/firewall4",
+    "size_bytes": 17,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/lib/upgrade/keep.d/luci-base",
+    "size_bytes": 18,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/lib/upgrade/keep.d/netifd",
+    "size_bytes": 20,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/lib/upgrade/keep.d/odhcp6c",
+    "size_bytes": 21,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/lib/upgrade/keep.d/opkg",
+    "size_bytes": 16,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/lib/upgrade/keep.d/ppp",
+    "size_bytes": 68,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/lib/upgrade/keep.d/uboot-envtools",
+    "size_bytes": 59,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/lib/upgrade/keep.d/uhttpd",
+    "size_bytes": 32,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/lib/netifd/proto/dhcp.sh",
+    "size_bytes": 2875,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/lib/netifd/proto/dhcpv6.sh",
+    "size_bytes": 4902,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/lib/netifd/proto/ppp.sh",
+    "size_bytes": 7827,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/lib/netifd/wireless/mac80211.sh",
+    "size_bytes": 32072,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/lib/modules/5.10.176/ath.ko",
+    "size_bytes": 25908,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/lib/modules/5.10.176/ath10k_core.ko",
+    "size_bytes": 582512,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/lib/modules/5.10.176/ath10k_pci.ko",
+    "size_bytes": 56776,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/lib/modules/5.10.176/ath9k.ko",
+    "size_bytes": 147352,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/lib/modules/5.10.176/ath9k_common.ko",
+    "size_bytes": 18436,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/lib/modules/5.10.176/ath9k_hw.ko",
+    "size_bytes": 384684,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/lib/modules/5.10.176/cfg80211.ko",
+    "size_bytes": 357048,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/lib/modules/5.10.176/cmac.ko",
+    "size_bytes": 4436,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/lib/modules/5.10.176/compat.ko",
+    "size_bytes": 2884,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/lib/modules/5.10.176/crc-ccitt.ko",
+    "size_bytes": 2828,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/lib/modules/5.10.176/crc32c_generic.ko",
+    "size_bytes": 2824,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/lib/modules/5.10.176/drbg.ko",
+    "size_bytes": 10328,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/lib/modules/5.10.176/gpio-button-hotplug.ko",
+    "size_bytes": 12368,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/lib/modules/5.10.176/hmac.ko",
+    "size_bytes": 4812,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/lib/modules/5.10.176/hwmon.ko",
+    "size_bytes": 14032,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/lib/modules/5.10.176/jitterentropy_rng.ko",
+    "size_bytes": 9732,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/lib/modules/5.10.176/libcrc32c.ko",
+    "size_bytes": 2328,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/lib/modules/5.10.176/libsha256.ko",
+    "size_bytes": 10104,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/lib/modules/5.10.176/mac80211.ko",
+    "size_bytes": 674032,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/lib/modules/5.10.176/nf_conntrack.ko",
+    "size_bytes": 98928,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/lib/modules/5.10.176/nf_defrag_ipv4.ko",
+    "size_bytes": 3128,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/lib/modules/5.10.176/nf_defrag_ipv6.ko",
+    "size_bytes": 9728,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/lib/modules/5.10.176/nf_flow_table.ko",
+    "size_bytes": 30976,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/lib/modules/5.10.176/nf_flow_table_inet.ko",
+    "size_bytes": 2244,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/lib/modules/5.10.176/nf_flow_table_ipv4.ko",
+    "size_bytes": 1936,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/lib/modules/5.10.176/nf_flow_table_ipv6.ko",
+    "size_bytes": 1968,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/lib/modules/5.10.176/nf_log_common.ko",
+    "size_bytes": 6188,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/lib/modules/5.10.176/nf_log_ipv4.ko",
+    "size_bytes": 7892,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/lib/modules/5.10.176/nf_log_ipv6.ko",
+    "size_bytes": 8532,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/lib/modules/5.10.176/nf_nat.ko",
+    "size_bytes": 32068,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/lib/modules/5.10.176/nf_reject_ipv4.ko",
+    "size_bytes": 4348,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/lib/modules/5.10.176/nf_reject_ipv6.ko",
+    "size_bytes": 4992,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/lib/modules/5.10.176/nf_tables.ko",
+    "size_bytes": 184472,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/lib/modules/5.10.176/nfnetlink.ko",
+    "size_bytes": 9084,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/lib/modules/5.10.176/nft_chain_nat.ko",
+    "size_bytes": 3012,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/lib/modules/5.10.176/nft_counter.ko",
+    "size_bytes": 4144,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/lib/modules/5.10.176/nft_ct.ko",
+    "size_bytes": 12840,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/lib/modules/5.10.176/nft_fib.ko",
+    "size_bytes": 3148,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/lib/modules/5.10.176/nft_fib_inet.ko",
+    "size_bytes": 2556,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/lib/modules/5.10.176/nft_fib_ipv4.ko",
+    "size_bytes": 4496,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/lib/modules/5.10.176/nft_fib_ipv6.ko",
+    "size_bytes": 5584,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/lib/modules/5.10.176/nft_flow_offload.ko",
+    "size_bytes": 6104,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/lib/modules/5.10.176/nft_hash.ko",
+    "size_bytes": 4440,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/lib/modules/5.10.176/nft_limit.ko",
+    "size_bytes": 6032,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/lib/modules/5.10.176/nft_log.ko",
+    "size_bytes": 3684,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/lib/modules/5.10.176/nft_masq.ko",
+    "size_bytes": 4788,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/lib/modules/5.10.176/nft_nat.ko",
+    "size_bytes": 4912,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/lib/modules/5.10.176/nft_numgen.ko",
+    "size_bytes": 3268,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/lib/modules/5.10.176/nft_objref.ko",
+    "size_bytes": 3736,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/lib/modules/5.10.176/nft_quota.ko",
+    "size_bytes": 4208,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/lib/modules/5.10.176/nft_redir.ko",
+    "size_bytes": 4520,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/lib/modules/5.10.176/nft_reject.ko",
+    "size_bytes": 2756,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/lib/modules/5.10.176/nft_reject_inet.ko",
+    "size_bytes": 3128,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/lib/modules/5.10.176/nft_reject_ipv4.ko",
+    "size_bytes": 2484,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/lib/modules/5.10.176/nft_reject_ipv6.ko",
+    "size_bytes": 2488,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/lib/modules/5.10.176/ppp_async.ko",
+    "size_bytes": 11368,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/lib/modules/5.10.176/ppp_generic.ko",
+    "size_bytes": 38232,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/lib/modules/5.10.176/pppoe.ko",
+    "size_bytes": 15448,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/lib/modules/5.10.176/pppox.ko",
+    "size_bytes": 3576,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/lib/modules/5.10.176/seqiv.ko",
+    "size_bytes": 3572,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/lib/modules/5.10.176/sha256_generic.ko",
+    "size_bytes": 4564,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/lib/modules/5.10.176/slhc.ko",
+    "size_bytes": 7100,
+    "type": "elf"
+  },
+  {
+    "path": "squashfs-root/lib/firmware/ath10k/QCA9887/hw1.0/board.bin",
+    "size_bytes": 1024,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/lib/firmware/ath10k/QCA9887/hw1.0/firmware-2.bin",
+    "size_bytes": 212464,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/etc/board.d/01_leds",
+    "size_bytes": 20268,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/etc/board.d/02_network",
+    "size_bytes": 18411,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/etc/board.d/03_gpio_switches",
+    "size_bytes": 3425,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/etc/board.d/99-default_network",
+    "size_bytes": 256,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/etc/capabilities/ntpd.json",
+    "size_bytes": 317,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/etc/capabilities/wpad.json",
+    "size_bytes": 277,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/etc/config/dhcp",
+    "size_bytes": 1042,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/etc/config/dropbear",
+    "size_bytes": 134,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/etc/config/firewall",
+    "size_bytes": 4066,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/etc/config/luci",
+    "size_bytes": 687,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/etc/config/rpcd",
+    "size_bytes": 167,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/etc/config/ucitrack",
+    "size_bytes": 788,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/etc/config/uhttpd",
+    "size_bytes": 4497,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/etc/dropbear/dropbear_ed25519_host_key",
+    "size_bytes": 0,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/etc/dropbear/dropbear_rsa_host_key",
+    "size_bytes": 0,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/etc/init.d/boot",
+    "size_bytes": 1333,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/etc/init.d/bootcount",
+    "size_bytes": 296,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/etc/init.d/cron",
+    "size_bytes": 846,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/etc/init.d/dnsmasq",
+    "size_bytes": 33735,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/etc/init.d/done",
+    "size_bytes": 263,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/etc/init.d/dropbear",
+    "size_bytes": 5935,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/etc/init.d/firewall",
+    "size_bytes": 378,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/etc/init.d/gpio_switch",
+    "size_bytes": 1379,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/etc/init.d/led",
+    "size_bytes": 3555,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/etc/init.d/log",
+    "size_bytes": 2665,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/etc/init.d/network",
+    "size_bytes": 2706,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/etc/init.d/odhcpd",
+    "size_bytes": 292,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/etc/init.d/rpcd",
+    "size_bytes": 393,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/etc/init.d/sysctl",
+    "size_bytes": 1212,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/etc/init.d/sysfixtime",
+    "size_bytes": 662,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/etc/init.d/sysntpd",
+    "size_bytes": 3226,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/etc/init.d/system",
+    "size_bytes": 1007,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/etc/init.d/ucitrack",
+    "size_bytes": 1339,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/etc/init.d/uhttpd",
+    "size_bytes": 5991,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/etc/init.d/umount",
+    "size_bytes": 125,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/etc/init.d/urandom_seed",
+    "size_bytes": 239,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/etc/init.d/urngd",
+    "size_bytes": 220,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/etc/init.d/wpad",
+    "size_bytes": 1178,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/etc/iproute2/ematch_map",
+    "size_bytes": 81,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/etc/iproute2/rt_protos",
+    "size_bytes": 152,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/etc/iproute2/rt_tables",
+    "size_bytes": 100,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/etc/luci-uploads/.placeholder",
+    "size_bytes": 0,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/etc/modules-boot.d/02-crypto-hash",
+    "size_bytes": 12,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/etc/modules-boot.d/04-crypto-crc32c",
+    "size_bytes": 15,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/etc/modules-boot.d/09-crypto-aead",
+    "size_bytes": 5,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/etc/modules-boot.d/09-crypto-manager",
+    "size_bytes": 10,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/etc/modules-boot.d/30-gpio-button-hotplug",
+    "size_bytes": 20,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/etc/modules.d/02-crypto-hash",
+    "size_bytes": 12,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/etc/modules.d/04-crypto-crc32c",
+    "size_bytes": 15,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/etc/modules.d/09-crypto-aead",
+    "size_bytes": 5,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/etc/modules.d/09-crypto-ccm",
+    "size_bytes": 4,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/etc/modules.d/09-crypto-cmac",
+    "size_bytes": 5,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/etc/modules.d/09-crypto-ctr",
+    "size_bytes": 4,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/etc/modules.d/09-crypto-gcm",
+    "size_bytes": 4,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/etc/modules.d/09-crypto-gf128",
+    "size_bytes": 9,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/etc/modules.d/09-crypto-ghash",
+    "size_bytes": 14,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/etc/modules.d/09-crypto-hmac",
+    "size_bytes": 5,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/etc/modules.d/09-crypto-manager",
+    "size_bytes": 10,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/etc/modules.d/09-crypto-null",
+    "size_bytes": 12,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/etc/modules.d/09-crypto-rng",
+    "size_bytes": 27,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/etc/modules.d/09-crypto-seqiv",
+    "size_bytes": 6,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/etc/modules.d/09-crypto-sha256",
+    "size_bytes": 15,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/etc/modules.d/30-gpio-button-hotplug",
+    "size_bytes": 20,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/etc/modules.d/ath10k-ct-smallbuffers",
+    "size_bytes": 11,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/etc/modules.d/ath9k",
+    "size_bytes": 6,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/etc/modules.d/lib-crc-ccitt",
+    "size_bytes": 10,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/etc/modules.d/lib-crc32c",
+    "size_bytes": 10,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/etc/modules.d/nf-conntrack",
+    "size_bytes": 43,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/etc/modules.d/nf-flow",
+    "size_bytes": 31,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/etc/modules.d/nf-log",
+    "size_bytes": 26,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/etc/modules.d/nf-log6",
+    "size_bytes": 12,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/etc/modules.d/nf-nat",
+    "size_bytes": 7,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/etc/modules.d/nf-reject",
+    "size_bytes": 15,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/etc/modules.d/nf-reject6",
+    "size_bytes": 15,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/etc/modules.d/nfnetlink",
+    "size_bytes": 10,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/etc/modules.d/nft-core",
+    "size_bytes": 157,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/etc/modules.d/nft-fib",
+    "size_bytes": 47,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/etc/modules.d/nft-nat",
+    "size_bytes": 31,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/etc/modules.d/nft-offload",
+    "size_bytes": 74,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/etc/modules.d/ppp",
+    "size_bytes": 10,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/etc/modules.d/pppoe",
+    "size_bytes": 6,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/etc/nftables.d/10-custom-filter-chains.nft",
+    "size_bytes": 1139,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/etc/nftables.d/README",
+    "size_bytes": 197,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/etc/opkg/customfeeds.conf",
+    "size_bytes": 103,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/etc/opkg/distfeeds.conf",
+    "size_bytes": 577,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/etc/ppp/chap-secrets",
+    "size_bytes": 41,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/etc/ppp/filter",
+    "size_bytes": 260,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/etc/ppp/options",
+    "size_bytes": 79,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/etc/rc.button/failsafe",
+    "size_bytes": 87,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/etc/rc.button/power",
+    "size_bytes": 81,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/etc/rc.button/reboot",
+    "size_bytes": 134,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/etc/rc.button/reset",
+    "size_bytes": 419,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/etc/rc.button/rfkill",
+    "size_bytes": 526,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/etc/rc.button/wps",
+    "size_bytes": 2101,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/etc/rc.d/K10gpio_switch",
+    "size_bytes": 1379,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/etc/rc.d/K21wpad",
+    "size_bytes": 1178,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/etc/rc.d/K50dropbear",
+    "size_bytes": 5935,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/etc/rc.d/K85odhcpd",
+    "size_bytes": 292,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/etc/rc.d/K89log",
+    "size_bytes": 2665,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/etc/rc.d/K90boot",
+    "size_bytes": 1333,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/etc/rc.d/K90network",
+    "size_bytes": 2706,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/etc/rc.d/K90sysfixtime",
+    "size_bytes": 662,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/etc/rc.d/K90umount",
+    "size_bytes": 125,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/etc/rc.d/S00sysfixtime",
+    "size_bytes": 662,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/etc/rc.d/S00urngd",
+    "size_bytes": 220,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/etc/rc.d/S10boot",
+    "size_bytes": 1333,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/etc/rc.d/S10system",
+    "size_bytes": 1007,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/etc/rc.d/S11sysctl",
+    "size_bytes": 1212,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/etc/rc.d/S12log",
+    "size_bytes": 2665,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/etc/rc.d/S12rpcd",
+    "size_bytes": 393,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/etc/rc.d/S19dnsmasq",
+    "size_bytes": 33735,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/etc/rc.d/S19dropbear",
+    "size_bytes": 5935,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/etc/rc.d/S19firewall",
+    "size_bytes": 378,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/etc/rc.d/S19wpad",
+    "size_bytes": 1178,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/etc/rc.d/S20network",
+    "size_bytes": 2706,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/etc/rc.d/S35odhcpd",
+    "size_bytes": 292,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/etc/rc.d/S50cron",
+    "size_bytes": 846,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/etc/rc.d/S50uhttpd",
+    "size_bytes": 5991,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/etc/rc.d/S80ucitrack",
+    "size_bytes": 1339,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/etc/rc.d/S94gpio_switch",
+    "size_bytes": 1379,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/etc/rc.d/S95done",
+    "size_bytes": 263,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/etc/rc.d/S96led",
+    "size_bytes": 3555,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/etc/rc.d/S98sysntpd",
+    "size_bytes": 3226,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/etc/rc.d/S99bootcount",
+    "size_bytes": 296,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/etc/rc.d/S99urandom_seed",
+    "size_bytes": 239,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/etc/sysctl.d/10-default.conf",
+    "size_bytes": 702,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/etc/sysctl.d/11-nf-conntrack.conf",
+    "size_bytes": 342,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/etc/uci-defaults/00_uhttpd_ubus",
+    "size_bytes": 350,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/etc/uci-defaults/04_led_migration",
+    "size_bytes": 1525,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/etc/uci-defaults/05_fix-compat-version",
+    "size_bytes": 227,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/etc/uci-defaults/09_fix-checksum",
+    "size_bytes": 564,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/etc/uci-defaults/10_migrate-shadow",
+    "size_bytes": 395,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/etc/uci-defaults/12_network-generate-ula",
+    "size_bytes": 369,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/etc/uci-defaults/13_fix-group-user",
+    "size_bytes": 179,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/etc/uci-defaults/14_migrate-dhcp-release",
+    "size_bytes": 425,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/etc/uci-defaults/15_odhcpd",
+    "size_bytes": 1092,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/etc/uci-defaults/20_migrate-feeds",
+    "size_bytes": 299,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/etc/uci-defaults/30_luci-theme-bootstrap",
+    "size_bytes": 483,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/etc/uci-defaults/30_uboot-envtools",
+    "size_bytes": 3282,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/etc/uci-defaults/50-dnsmasq-migrate-resolv-conf-auto.sh",
+    "size_bytes": 189,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/etc/uci-defaults/50-migrate-rpcd-ubus-sock.sh",
+    "size_bytes": 162,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/etc/uci-defaults/50_luci-mod-admin-full",
+    "size_bytes": 461,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/etc/ssl/certs/ca-certificates.crt",
+    "size_bytes": 195453,
+    "type": "other"
+  },
+  {
+    "path": "squashfs-root/etc/opkg/keys/4d017e6f1ed5d616",
+    "size_bytes": 118,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/etc/hotplug.d/firmware/10-ath9k-eeprom",
+    "size_bytes": 4287,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/etc/hotplug.d/firmware/11-ath10k-caldata",
+    "size_bytes": 8399,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/etc/hotplug.d/ieee80211/00-wifi-migration",
+    "size_bytes": 1065,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/etc/hotplug.d/ieee80211/10-wifi-detect",
+    "size_bytes": 61,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/etc/hotplug.d/ieee80211/10_fix_wifi_mac",
+    "size_bytes": 2014,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/etc/hotplug.d/iface/00-netstate",
+    "size_bytes": 155,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/etc/hotplug.d/iface/20-firewall",
+    "size_bytes": 498,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/etc/hotplug.d/net/00-sysctl",
+    "size_bytes": 236,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/etc/hotplug.d/net/20-smp-packet-steering",
+    "size_bytes": 1381,
+    "type": "text"
+  },
+  {
+    "path": "squashfs-root/etc/hotplug.d/ntp/25-dnsmasqsec",
+    "size_bytes": 277,
+    "type": "text"
+  }
+]

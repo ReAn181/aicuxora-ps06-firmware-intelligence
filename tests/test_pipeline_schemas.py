@@ -13,7 +13,7 @@ ROOT = a.ROOT
 
 class PipelineTests(unittest.TestCase):
     def test_enrichment(self):
-        rows = json.loads((ROOT / 'data.js').read_text().split('=', 1)[1])['findings']
+        rows = json.loads((ROOT / 'data.js').read_text().split('=', 1)[1].strip().rstrip(';'))['findings']
         with tempfile.TemporaryDirectory() as tmp:
             path = Path(tmp) / 'rows.csv'
             a.write_csv(rows, path)
@@ -32,13 +32,13 @@ class PipelineTests(unittest.TestCase):
                 b.assert_no_leakage([name])
 
     def test_xgboost(self):
-        summary = json.loads((ROOT / 'models/metrics/metrics_summary.json').read_text())
-        m = model.compute_binary_metrics([0]*7418 + [1]*286, [0]*6992 + [1]*426 + [0]*180 + [1]*106)
-        self.assertEqual(m['confusion_matrix'], [[6992, 426], [180, 106]])
-        for key in ('precision', 'recall', 'F1', 'accuracy', 'confusion_matrix'):
-            self.assertAlmostEqual(m[key], summary['test']['XGBoost'][key])
-        self.assertEqual(m['F2'], 530/1676)
-        self.assertEqual(m['positive_prevalence'], 286/7704)
+        with (ROOT / 'Dataset_B/04_results/outputs/reports/model_evaluation.csv').open() as f:
+            summary = next(r for r in csv.DictReader(f) if r['model'] == 'xgboost')
+        m = model.compute_binary_metrics([0]*50733 + [1]*188, [0]*50359 + [1]*374 + [0]*29 + [1]*159)
+        self.assertEqual(m['confusion_matrix'], [[50359, 374], [29, 159]])
+        for key in ('precision', 'recall', 'accuracy'):
+            self.assertAlmostEqual(m[key], float(summary[key]))
+        self.assertAlmostEqual(m['F1'], float(summary['f1']))
         self.assertEqual(model.recall_at_k([1, 0], [.8, .2], 1), 1)
         self.assertEqual(model.threshold_sweep([1], [.5], [.5])[0]['recall'], 1)
 

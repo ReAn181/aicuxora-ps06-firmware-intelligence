@@ -1,0 +1,109 @@
+13:31:06 INFO Folders ready under /content/drive/MyDrive/AICUXORA_PS06/dataset_b
+13:31:06 INFO Downloaded nvdcve-2.0-2002.json.gz
+13:31:13 INFO Downloaded nvdcve-2.0-2003.json.gz
+13:31:19 INFO Downloaded nvdcve-2.0-2004.json.gz
+13:31:25 INFO Downloaded nvdcve-2.0-2005.json.gz
+13:31:32 INFO Downloaded nvdcve-2.0-2006.json.gz
+13:31:39 INFO Downloaded nvdcve-2.0-2007.json.gz
+13:31:45 INFO Downloaded nvdcve-2.0-2008.json.gz
+13:31:52 INFO Downloaded nvdcve-2.0-2009.json.gz
+13:31:59 INFO Downloaded nvdcve-2.0-2010.json.gz
+13:32:05 INFO Downloaded nvdcve-2.0-2011.json.gz
+13:32:12 INFO Downloaded nvdcve-2.0-2012.json.gz
+13:32:19 INFO Downloaded nvdcve-2.0-2013.json.gz
+13:32:26 INFO Downloaded nvdcve-2.0-2014.json.gz
+13:32:33 INFO Downloaded nvdcve-2.0-2015.json.gz
+13:32:40 INFO Downloaded nvdcve-2.0-2016.json.gz
+13:32:47 INFO Downloaded nvdcve-2.0-2017.json.gz
+13:32:54 INFO Downloaded nvdcve-2.0-2018.json.gz
+13:33:02 INFO Downloaded nvdcve-2.0-2019.json.gz
+13:33:10 INFO Downloaded nvdcve-2.0-2020.json.gz
+13:33:18 INFO Downloaded nvdcve-2.0-2021.json.gz
+13:33:26 INFO Downloaded nvdcve-2.0-2022.json.gz
+13:33:35 INFO Downloaded nvdcve-2.0-2023.json.gz
+13:33:43 INFO Downloaded nvdcve-2.0-2024.json.gz
+13:33:52 INFO Downloaded nvdcve-2.0-2025.json.gz
+13:34:05 INFO Downloaded nvdcve-2.0-2026.json.gz
+13:34:11 INFO NVD: 25 yearly files ready
+13:34:12 INFO Downloaded epss_scores-current.csv.gz
+13:34:13 INFO EPSS: 432,111 scores, date 2026-12-22
+13:34:13 INFO Downloaded known_exploited_vulnerabilities.csv
+13:34:13 INFO KEV: 1,861 entries, latest added 2026-12-18
+13:34:14 INFO Parsed nvdcve-2.0-2002.json.gz: 6,771
+13:34:14 INFO Parsed nvdcve-2.0-2003.json.gz: 1,556
+13:34:15 INFO Parsed nvdcve-2.0-2004.json.gz: 2,707
+13:34:16 INFO Parsed nvdcve-2.0-2005.json.gz: 4,770
+13:34:18 INFO Parsed nvdcve-2.0-2006.json.gz: 7,145
+13:34:19 INFO Parsed nvdcve-2.0-2007.json.gz: 6,580
+13:34:20 INFO Parsed nvdcve-2.0-2008.json.gz: 7,179
+13:34:22 INFO Parsed nvdcve-2.0-2009.json.gz: 5,054
+13:34:23 INFO Parsed nvdcve-2.0-2010.json.gz: 5,251
+13:34:25 INFO Parsed nvdcve-2.0-2011.json.gz: 4,900
+13:34:27 INFO Parsed nvdcve-2.0-2012.json.gz: 5,946
+13:34:28 INFO Parsed nvdcve-2.0-2013.json.gz: 6,836
+13:34:31 INFO Parsed nvdcve-2.0-2014.json.gz: 9,011
+13:34:34 INFO Parsed nvdcve-2.0-2015.json.gz: 8,788
+13:34:36 INFO Parsed nvdcve-2.0-2016.json.gz: 10,658
+13:34:39 INFO Parsed nvdcve-2.0-2017.json.gz: 17,115
+13:34:46 INFO Parsed nvdcve-2.0-2002.json.gz: 6,771
+13:34:47 INFO Parsed nvdcve-2.0-2003.json.gz: 1,556
+13:34:48 INFO Parsed nvdcve-2.0-2004.json.gz: 2,707
+13:34:49 INFO Parsed nvdcve-2.0-2005.json.gz: 4,770
+13:34:51 INFO Parsed nvdcve-2.0-2006.json.gz: 7,145
+13:34:54 INFO Parsed nvdcve-2.0-2007.json.gz: 6,580
+13:34:56 INFO Parsed nvdcve-2.0-2008.json.gz: 7,179
+13:34:58 INFO Parsed nvdcve-2.0-2009.json.gz: 5,054
+13:34:59 INFO Parsed nvdcve-2.0-2010.json.gz: 5,251
+13:35:02 INFO Parsed nvdcve-2.0-2011.json.gz: 4,900
+13:35:06 INFO Parsed nvdcve-2.0-2012.json.gz: 5,946
+13:35:08 INFO Parsed nvdcve-2.0-2013.json.gz: 6,836
+13:35:09 INFO Parsed nvdcve-2.0-2014.json.gz: 9,011
+13:35:12 INFO Parsed nvdcve-2.0-2015.json.gz: 8,788
+13:35:14 INFO Parsed nvdcve-2.0-2016.json.gz: 10,658
+13:35:25 INFO Parsed nvdcve-2.0-2017.json.gz: 17,115
+13:35:33 INFO Parsed nvdcve-2.0-2018.json.gz: 17,822
+13:35:39 INFO Parsed nvdcve-2.0-2019.json.gz: 17,689
+13:35:45 INFO Parsed nvdcve-2.0-2020.json.gz: 21,142
+13:36:50 INFO NVD: 5 yearly files ready
+13:37:04 INFO EPSS: 432,111 scores, date 2026-12-22
+13:37:19 INFO Parsed nvdcve-2.0-2022.json.gz: 27,645
+13:37:28 INFO Parsed nvdcve-2.0-2023.json.gz: 31,522
+13:37:36 INFO Parsed nvdcve-2.0-2024.json.gz: 39,393
+13:37:48 INFO Parsed nvdcve-2.0-2025.json.gz: 45,776
+13:38:10 INFO Parsed nvdcve-2.0-2026.json.gz: 116,696
+13:38:11 INFO Saved nvd_file_validation.csv: 5 rows
+13:38:14 INFO EPSS: 432,111 scores, date 2026-12-22
+13:38:14 INFO KEV: 1,861 entries, latest added 2026-12-18
+13:38:35 INFO Saved cve_id_report.csv: 3 rows
+13:38:48 INFO Saved unmatched_records.csv: 178,433 rows
+13:39:09 INFO Saved dataset_b_consolidated.csv: 261,032 rows
+13:39:40 INFO Saved missing_value_analysis.csv: 45 rows
+13:39:40 INFO Saved data_quality_report.csv: 11 rows
+13:39:58 INFO Saved dataset_b_cleaned.csv: 254,602 rows
+13:41:45 INFO Saved feature_descriptions.csv: 29 rows
+13:41:59 INFO Saved dataset_b_features.csv: 254,602 rows
+13:41:59 INFO Target 'is_kev': 941 positive of 254,602
+13:42:30 INFO Saved dataset_b_summary.csv: 15 rows
+13:45:07 INFO Saved train_ids.csv: 203,681 rows
+13:45:07 INFO Saved test_ids.csv: 50,921 rows
+13:45:39 INFO Train matrix (60753, 2618), test matrix (50921, 2618)
+13:45:40 INFO Training logistic_regression
+13:45:44 INFO Training random_forest
+13:46:10 INFO Training xgboost
+13:48:48 INFO Saved model_evaluation.csv: 4 rows
+13:48:49 INFO dataset_b_consolidated.csv: 199.8 MB
+13:48:49 INFO dataset_b_cleaned.csv: 199.4 MB
+13:48:49 INFO dataset_b_features.csv: 151.5 MB
+13:48:49 INFO dataset_b_summary.csv: 0.0 MB
+13:48:52 INFO PASS: one row per CVE ID
+13:48:52 INFO PASS: all KEV matches kept
+13:48:52 INFO PASS: no KEV field among model inputs
+13:48:52 INFO PASS: train and test do not overlap
+13:48:52 INFO FAIL: all main files and ZIP exist
+13:51:16 INFO ZIP saved: 126.7 MB
+13:51:22 INFO PASS: one row per CVE ID
+13:51:22 INFO PASS: all KEV matches kept
+13:51:22 INFO PASS: no KEV field among model inputs
+13:51:22 INFO PASS: train and test do not overlap
+13:51:22 INFO PASS: all main files and ZIP exist
+13:51:22 INFO Dataset B complete. All files are in /content/drive/MyDrive/AICUXORA_PS06/dataset_b

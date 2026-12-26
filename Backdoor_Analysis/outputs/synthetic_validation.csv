@@ -1,0 +1,10 @@
+row_index,case,path,planted,detected
+0,extra_uid0_account,etc/passwd,True,True
+1,preinstalled_ssh_key,etc/dropbear/authorized_keys,True,True
+2,rc_local_command,etc/rc.local,True,True
+3,wan_inbound_opening,etc/config/firewall,True,True
+4,unexplained_startup_script,etc/init.d/zz_fttest,True,True
+5,FT_Reverse_Shell,root/fttest_shell.txt,True,True
+6,FT_Encoded_Script,root/fttest_encoded.txt,True,True
+7,FT_Persistence_Command,root/fttest_fetch.txt,True,True
+8,altered_packaged_file,etc/config/dhcp,True,False

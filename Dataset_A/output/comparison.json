@@ -1,0 +1,4383 @@
+{
+  "sample_id_a": "tplink_archer-c2-v3_v1",
+  "sample_id_b": "tplink_archer-c2-v3_v2",
+  "added": [
+    {
+      "name": "/squashfs-root/lib/modules/5.15.150/ath.ko",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/lib/modules/5.15.150/ath10k_core.ko",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/lib/modules/5.15.150/ath10k_pci.ko",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/lib/modules/5.15.150/ath9k.ko",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/lib/modules/5.15.150/ath9k_common.ko",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/lib/modules/5.15.150/ath9k_hw.ko",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/lib/modules/5.15.150/cfg80211.ko",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/lib/modules/5.15.150/cmac.ko",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/lib/modules/5.15.150/compat.ko",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/lib/modules/5.15.150/crc-ccitt.ko",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/lib/modules/5.15.150/crc32c_generic.ko",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/lib/modules/5.15.150/crypto_acompress.ko",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/lib/modules/5.15.150/drbg.ko",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/lib/modules/5.15.150/gpio-button-hotplug.ko",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/lib/modules/5.15.150/hmac.ko",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/lib/modules/5.15.150/hwmon.ko",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/lib/modules/5.15.150/jitterentropy_rng.ko",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/lib/modules/5.15.150/libcrc32c.ko",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/lib/modules/5.15.150/lzo-rle.ko",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/lib/modules/5.15.150/lzo.ko",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/lib/modules/5.15.150/lzo_compress.ko",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/lib/modules/5.15.150/lzo_decompress.ko",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/lib/modules/5.15.150/mac80211.ko",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/lib/modules/5.15.150/nf_conntrack.ko",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/lib/modules/5.15.150/nf_defrag_ipv4.ko",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/lib/modules/5.15.150/nf_defrag_ipv6.ko",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/lib/modules/5.15.150/nf_flow_table.ko",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/lib/modules/5.15.150/nf_flow_table_inet.ko",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/lib/modules/5.15.150/nf_flow_table_ipv4.ko",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/lib/modules/5.15.150/nf_flow_table_ipv6.ko",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/lib/modules/5.15.150/nf_log_syslog.ko",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/lib/modules/5.15.150/nf_nat.ko",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/lib/modules/5.15.150/nf_reject_ipv4.ko",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/lib/modules/5.15.150/nf_reject_ipv6.ko",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/lib/modules/5.15.150/nf_tables.ko",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/lib/modules/5.15.150/nfnetlink.ko",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/lib/modules/5.15.150/nft_chain_nat.ko",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/lib/modules/5.15.150/nft_counter.ko",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/lib/modules/5.15.150/nft_ct.ko",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/lib/modules/5.15.150/nft_fib.ko",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/lib/modules/5.15.150/nft_fib_inet.ko",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/lib/modules/5.15.150/nft_fib_ipv4.ko",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/lib/modules/5.15.150/nft_fib_ipv6.ko",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/lib/modules/5.15.150/nft_flow_offload.ko",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/lib/modules/5.15.150/nft_hash.ko",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/lib/modules/5.15.150/nft_limit.ko",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/lib/modules/5.15.150/nft_log.ko",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/lib/modules/5.15.150/nft_masq.ko",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/lib/modules/5.15.150/nft_nat.ko",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/lib/modules/5.15.150/nft_numgen.ko",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/lib/modules/5.15.150/nft_objref.ko",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/lib/modules/5.15.150/nft_quota.ko",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/lib/modules/5.15.150/nft_redir.ko",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/lib/modules/5.15.150/nft_reject.ko",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/lib/modules/5.15.150/nft_reject_inet.ko",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/lib/modules/5.15.150/nft_reject_ipv4.ko",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/lib/modules/5.15.150/nft_reject_ipv6.ko",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/lib/modules/5.15.150/ppp_async.ko",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/lib/modules/5.15.150/ppp_generic.ko",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/lib/modules/5.15.150/pppoe.ko",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/lib/modules/5.15.150/pppox.ko",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/lib/modules/5.15.150/seqiv.ko",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/lib/modules/5.15.150/sha512_generic.ko",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/lib/modules/5.15.150/slhc.ko",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/kmod-crypto-acompress.control",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/kmod-crypto-acompress.list",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/kmod-crypto-acompress.prerm",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/kmod-crypto-sha512.control",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/kmod-crypto-sha512.list",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/kmod-crypto-sha512.prerm",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/kmod-lib-lzo.control",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/kmod-lib-lzo.list",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/kmod-lib-lzo.prerm",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/kmod-random-core.control",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/kmod-random-core.list",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/kmod-random-core.prerm",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/libblobmsg-json20230523.control",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/libblobmsg-json20230523.list",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/libblobmsg-json20230523.prerm",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/libiwinfo20230701.control",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/libiwinfo20230701.list",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/libiwinfo20230701.prerm",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/libjson-script20230523.control",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/libjson-script20230523.list",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/libjson-script20230523.prerm",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/liblucihttp-ucode.control",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/liblucihttp-ucode.list",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/liblucihttp-ucode.prerm",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/libmbedtls12.control",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/libmbedtls12.list",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/libmbedtls12.prerm",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/libubox20230523.control",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/libubox20230523.list",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/libubox20230523.prerm",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/libubus20230605.control",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/libubus20230605.list",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/libubus20230605.prerm",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/libucode20230711.control",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/libucode20230711.list",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/libucode20230711.prerm",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/libustream-mbedtls20201210.control",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/libustream-mbedtls20201210.list",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/libustream-mbedtls20201210.prerm",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/luci-light.control",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/luci-light.list",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/luci-light.prerm",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/px5g-mbedtls.control",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/px5g-mbedtls.list",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/px5g-mbedtls.prerm",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/rpcd-mod-ucode.control",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/rpcd-mod-ucode.list",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/rpcd-mod-ucode.prerm",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/ubox.conffiles",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/ucode-mod-html.control",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/ucode-mod-html.list",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/ucode-mod-html.prerm",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/ucode-mod-math.control",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/ucode-mod-math.list",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/ucode-mod-math.prerm",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/ucode-mod-nl80211.control",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/ucode-mod-nl80211.list",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/ucode-mod-nl80211.prerm",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/ucode-mod-rtnl.control",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/ucode-mod-rtnl.list",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/ucode-mod-rtnl.prerm",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/ucode-mod-uloop.control",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/ucode-mod-uloop.list",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/ucode-mod-uloop.prerm",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/wpad-basic-mbedtls.control",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/wpad-basic-mbedtls.list",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/wpad-basic-mbedtls.prerm",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "crypto_acompress",
+      "ecosystem": "generic",
+      "version": "UNKNOWN"
+    },
+    {
+      "name": "kmod-crypto-acompress",
+      "ecosystem": "library",
+      "version": "5.15.150-1"
+    },
+    {
+      "name": "kmod-crypto-sha512",
+      "ecosystem": "library",
+      "version": "5.15.150-1"
+    },
+    {
+      "name": "kmod-lib-lzo",
+      "ecosystem": "library",
+      "version": "5.15.150-1"
+    },
+    {
+      "name": "kmod-random-core",
+      "ecosystem": "library",
+      "version": "5.15.150-1"
+    },
+    {
+      "name": "libblobmsg-json20230523",
+      "ecosystem": "library",
+      "version": "2023-05-23-75a3b870-1"
+    },
+    {
+      "name": "libiwinfo20230701",
+      "ecosystem": "library",
+      "version": "2023-07-01-ca79f641-1"
+    },
+    {
+      "name": "libjson-script20230523",
+      "ecosystem": "library",
+      "version": "2023-05-23-75a3b870-1"
+    },
+    {
+      "name": "liblucihttp-ucode",
+      "ecosystem": "library",
+      "version": "2023-03-15-9b5b683f-1"
+    },
+    {
+      "name": "libmbedtls12",
+      "ecosystem": "library",
+      "version": "2.28.7-2"
+    },
+    {
+      "name": "libubox20230523",
+      "ecosystem": "library",
+      "version": "2023-05-23-75a3b870-1"
+    },
+    {
+      "name": "libubus20230605",
+      "ecosystem": "library",
+      "version": "2023-06-05-f787c97b-1"
+    },
+    {
+      "name": "libucode20230711",
+      "ecosystem": "library",
+      "version": "2023-11-07-a6e75e02-1"
+    },
+    {
+      "name": "libustream-mbedtls20201210",
+      "ecosystem": "library",
+      "version": "2023-02-25-498f6e26-1"
+    },
+    {
+      "name": "luci-light",
+      "ecosystem": "library",
+      "version": "git-23.024.33244-34dee82"
+    },
+    {
+      "name": "lzo",
+      "ecosystem": "generic",
+      "version": "UNKNOWN"
+    },
+    {
+      "name": "lzo_compress",
+      "ecosystem": "generic",
+      "version": "UNKNOWN"
+    },
+    {
+      "name": "lzo_decompress",
+      "ecosystem": "generic",
+      "version": "UNKNOWN"
+    },
+    {
+      "name": "lzo_rle",
+      "ecosystem": "generic",
+      "version": "UNKNOWN"
+    },
+    {
+      "name": "nf_log_syslog",
+      "ecosystem": "generic",
+      "version": "UNKNOWN"
+    },
+    {
+      "name": "px5g-mbedtls",
+      "ecosystem": "library",
+      "version": "10"
+    },
+    {
+      "name": "rpcd-mod-ucode",
+      "ecosystem": "library",
+      "version": "2023-07-01-c07ab2f9-1"
+    },
+    {
+      "name": "sha512_generic",
+      "ecosystem": "generic",
+      "version": "UNKNOWN"
+    },
+    {
+      "name": "ucode-mod-html",
+      "ecosystem": "library",
+      "version": "1"
+    },
+    {
+      "name": "ucode-mod-math",
+      "ecosystem": "library",
+      "version": "2023-11-07-a6e75e02-1"
+    },
+    {
+      "name": "ucode-mod-nl80211",
+      "ecosystem": "library",
+      "version": "2023-11-07-a6e75e02-1"
+    },
+    {
+      "name": "ucode-mod-rtnl",
+      "ecosystem": "library",
+      "version": "2023-11-07-a6e75e02-1"
+    },
+    {
+      "name": "ucode-mod-uloop",
+      "ecosystem": "library",
+      "version": "2023-11-07-a6e75e02-1"
+    },
+    {
+      "name": "wpad-basic-mbedtls",
+      "ecosystem": "library",
+      "version": "2023-09-08-e5ccbfc6-6"
+    }
+  ],
+  "removed": [
+    {
+      "name": "/squashfs-root/lib/modules/5.10.176/ath.ko",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/lib/modules/5.10.176/ath10k_core.ko",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/lib/modules/5.10.176/ath10k_pci.ko",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/lib/modules/5.10.176/ath9k.ko",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/lib/modules/5.10.176/ath9k_common.ko",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/lib/modules/5.10.176/ath9k_hw.ko",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/lib/modules/5.10.176/cfg80211.ko",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/lib/modules/5.10.176/cmac.ko",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/lib/modules/5.10.176/compat.ko",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/lib/modules/5.10.176/crc-ccitt.ko",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/lib/modules/5.10.176/crc32c_generic.ko",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/lib/modules/5.10.176/drbg.ko",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/lib/modules/5.10.176/gpio-button-hotplug.ko",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/lib/modules/5.10.176/hmac.ko",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/lib/modules/5.10.176/hwmon.ko",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/lib/modules/5.10.176/jitterentropy_rng.ko",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/lib/modules/5.10.176/libcrc32c.ko",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/lib/modules/5.10.176/libsha256.ko",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/lib/modules/5.10.176/mac80211.ko",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/lib/modules/5.10.176/nf_conntrack.ko",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/lib/modules/5.10.176/nf_defrag_ipv4.ko",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/lib/modules/5.10.176/nf_defrag_ipv6.ko",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/lib/modules/5.10.176/nf_flow_table.ko",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/lib/modules/5.10.176/nf_flow_table_inet.ko",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/lib/modules/5.10.176/nf_flow_table_ipv4.ko",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/lib/modules/5.10.176/nf_flow_table_ipv6.ko",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/lib/modules/5.10.176/nf_log_common.ko",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/lib/modules/5.10.176/nf_log_ipv4.ko",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/lib/modules/5.10.176/nf_log_ipv6.ko",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/lib/modules/5.10.176/nf_nat.ko",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/lib/modules/5.10.176/nf_reject_ipv4.ko",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/lib/modules/5.10.176/nf_reject_ipv6.ko",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/lib/modules/5.10.176/nf_tables.ko",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/lib/modules/5.10.176/nfnetlink.ko",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/lib/modules/5.10.176/nft_chain_nat.ko",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/lib/modules/5.10.176/nft_counter.ko",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/lib/modules/5.10.176/nft_ct.ko",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/lib/modules/5.10.176/nft_fib.ko",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/lib/modules/5.10.176/nft_fib_inet.ko",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/lib/modules/5.10.176/nft_fib_ipv4.ko",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/lib/modules/5.10.176/nft_fib_ipv6.ko",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/lib/modules/5.10.176/nft_flow_offload.ko",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/lib/modules/5.10.176/nft_hash.ko",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/lib/modules/5.10.176/nft_limit.ko",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/lib/modules/5.10.176/nft_log.ko",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/lib/modules/5.10.176/nft_masq.ko",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/lib/modules/5.10.176/nft_nat.ko",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/lib/modules/5.10.176/nft_numgen.ko",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/lib/modules/5.10.176/nft_objref.ko",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/lib/modules/5.10.176/nft_quota.ko",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/lib/modules/5.10.176/nft_redir.ko",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/lib/modules/5.10.176/nft_reject.ko",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/lib/modules/5.10.176/nft_reject_inet.ko",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/lib/modules/5.10.176/nft_reject_ipv4.ko",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/lib/modules/5.10.176/nft_reject_ipv6.ko",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/lib/modules/5.10.176/ppp_async.ko",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/lib/modules/5.10.176/ppp_generic.ko",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/lib/modules/5.10.176/pppoe.ko",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/lib/modules/5.10.176/pppox.ko",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/lib/modules/5.10.176/seqiv.ko",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/lib/modules/5.10.176/sha256_generic.ko",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/lib/modules/5.10.176/slhc.ko",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/kmod-crypto-sha256.control",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/kmod-crypto-sha256.list",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/kmod-crypto-sha256.prerm",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/libblobmsg-json20220515.control",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/libblobmsg-json20220515.list",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/libblobmsg-json20220515.prerm",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/libiwinfo-lua.control",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/libiwinfo-lua.list",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/libiwinfo-lua.prerm",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/libiwinfo20210430.control",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/libiwinfo20210430.list",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/libiwinfo20210430.prerm",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/libjson-script20220515.control",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/libjson-script20220515.list",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/libjson-script20220515.prerm",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/liblua5.1.5.control",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/liblua5.1.5.list",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/liblua5.1.5.prerm",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/liblucihttp-lua.control",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/liblucihttp-lua.list",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/liblucihttp-lua.prerm",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/libubox20220515.control",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/libubox20220515.list",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/libubox20220515.prerm",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/libubus-lua.control",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/libubus-lua.list",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/libubus-lua.prerm",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/libubus20220601.control",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/libubus20220601.list",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/libubus20220601.prerm",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/libucode20220812.control",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/libucode20220812.list",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/libucode20220812.prerm",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/libustream-wolfssl20201210.control",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/libustream-wolfssl20201210.list",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/libustream-wolfssl20201210.prerm",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/libwolfssl5.5.4.ee39414e.control",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/libwolfssl5.5.4.ee39414e.list",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/libwolfssl5.5.4.ee39414e.prerm",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/lua.control",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/lua.list",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/lua.prerm",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/luci-lib-base.control",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/luci-lib-base.list",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/luci-lib-base.prerm",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/luci-lib-ip.control",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/luci-lib-ip.list",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/luci-lib-ip.prerm",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/luci-lib-jsonc.control",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/luci-lib-jsonc.list",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/luci-lib-jsonc.prerm",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/luci-lib-nixio.control",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/luci-lib-nixio.list",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/luci-lib-nixio.prerm",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/px5g-wolfssl.control",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/px5g-wolfssl.list",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/px5g-wolfssl.prerm",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/wpad-basic-wolfssl.control",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/wpad-basic-wolfssl.list",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/wpad-basic-wolfssl.prerm",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "kmod-crypto-sha256",
+      "ecosystem": "library",
+      "version": "5.10.176-1"
+    },
+    {
+      "name": "libblobmsg-json20220515",
+      "ecosystem": "library",
+      "version": "2022-05-15-d2223ef9-1"
+    },
+    {
+      "name": "libiwinfo-lua",
+      "ecosystem": "library",
+      "version": "2022-12-15-8d158096-1"
+    },
+    {
+      "name": "libiwinfo20210430",
+      "ecosystem": "library",
+      "version": "2022-12-15-8d158096-1"
+    },
+    {
+      "name": "libjson-script20220515",
+      "ecosystem": "library",
+      "version": "2022-05-15-d2223ef9-1"
+    },
+    {
+      "name": "liblua5.1.5",
+      "ecosystem": "library",
+      "version": "5.1.5-10"
+    },
+    {
+      "name": "liblucihttp-lua",
+      "ecosystem": "library",
+      "version": "2023-03-15-9b5b683f-1"
+    },
+    {
+      "name": "libsha256",
+      "ecosystem": "generic",
+      "version": "UNKNOWN"
+    },
+    {
+      "name": "libubox20220515",
+      "ecosystem": "library",
+      "version": "2022-05-15-d2223ef9-1"
+    },
+    {
+      "name": "libubus-lua",
+      "ecosystem": "library",
+      "version": "2022-06-01-2bebf93c-1"
+    },
+    {
+      "name": "libubus20220601",
+      "ecosystem": "library",
+      "version": "2022-06-01-2bebf93c-1"
+    },
+    {
+      "name": "libucode20220812",
+      "ecosystem": "library",
+      "version": "2022-12-02-46d93c9c-1"
+    },
+    {
+      "name": "libustream-wolfssl20201210",
+      "ecosystem": "library",
+      "version": "2022-12-08-9217ab46-2"
+    },
+    {
+      "name": "libwolfssl5.5.4.ee39414e",
+      "ecosystem": "library",
+      "version": "5.5.4-stable-1"
+    },
+    {
+      "name": "lua",
+      "ecosystem": "library",
+      "version": "5.1.5-10"
+    },
+    {
+      "name": "luci-lib-base",
+      "ecosystem": "library",
+      "version": "git-20.232.39649-1f6dc29"
+    },
+    {
+      "name": "luci-lib-ip",
+      "ecosystem": "library",
+      "version": "git-20.250.76529-62505bd"
+    },
+    {
+      "name": "luci-lib-jsonc",
+      "ecosystem": "library",
+      "version": "git-22.097.61921-7513345"
+    },
+    {
+      "name": "luci-lib-nixio",
+      "ecosystem": "library",
+      "version": "git-20.234.06894-c4a4e43"
+    },
+    {
+      "name": "nf_log_common",
+      "ecosystem": "generic",
+      "version": "UNKNOWN"
+    },
+    {
+      "name": "nf_log_ipv4",
+      "ecosystem": "generic",
+      "version": "UNKNOWN"
+    },
+    {
+      "name": "nf_log_ipv6",
+      "ecosystem": "generic",
+      "version": "UNKNOWN"
+    },
+    {
+      "name": "px5g-wolfssl",
+      "ecosystem": "library",
+      "version": "6.2"
+    },
+    {
+      "name": "sha256_generic",
+      "ecosystem": "generic",
+      "version": "UNKNOWN"
+    },
+    {
+      "name": "wpad-basic-wolfssl",
+      "ecosystem": "library",
+      "version": "2022-01-16-cff80b4f-16.2"
+    }
+  ],
+  "changed": [
+    {
+      "name": "ath10k-board-qca9887",
+      "ecosystem": "library",
+      "version_a": "20220411-1",
+      "version_b": "20230804-1"
+    },
+    {
+      "name": "base-files",
+      "ecosystem": "library",
+      "version_a": "1502-r20134-5f15225c1e",
+      "version_b": "1554-r23809-234f1a2efa"
+    },
+    {
+      "name": "busybox",
+      "ecosystem": "generic",
+      "version_a": "1.35.0",
+      "version_b": "1.36.1"
+    },
+    {
+      "name": "busybox",
+      "ecosystem": "library",
+      "version_a": "1.35.0-5",
+      "version_b": "1.36.1-1"
+    },
+    {
+      "name": "ca-bundle",
+      "ecosystem": "library",
+      "version_a": "20211016-1",
+      "version_b": "20230311-1"
+    },
+    {
+      "name": "dnsmasq",
+      "ecosystem": "library",
+      "version_a": "2.86-16",
+      "version_b": "2.90-2"
+    },
+    {
+      "name": "dropbear",
+      "ecosystem": "library",
+      "version_a": "2022.82-2",
+      "version_b": "2022.82-6"
+    },
+    {
+      "name": "firewall4",
+      "ecosystem": "library",
+      "version_a": "2022-10-18-7ae5e14b-1",
+      "version_b": "2023-09-01-598d9fbb-1"
+    },
+    {
+      "name": "fstools",
+      "ecosystem": "library",
+      "version_a": "2022-06-02-93369be0-2",
+      "version_b": "2023-02-28-bfe882d5-1"
+    },
+    {
+      "name": "getrandom",
+      "ecosystem": "library",
+      "version_a": "2021-08-03-205defb5-2",
+      "version_b": "2022-08-13-4c7b720b-2"
+    },
+    {
+      "name": "hostapd-common",
+      "ecosystem": "library",
+      "version_a": "2022-01-16-cff80b4f-16.2",
+      "version_b": "2023-09-08-e5ccbfc6-6"
+    },
+    {
+      "name": "iw",
+      "ecosystem": "library",
+      "version_a": "5.16-1",
+      "version_b": "5.19-1"
+    },
+    {
+      "name": "iwinfo",
+      "ecosystem": "library",
+      "version_a": "2022-12-15-8d158096-1",
+      "version_b": "2023-07-01-ca79f641-1"
+    },
+    {
+      "name": "jansson4",
+      "ecosystem": "library",
+      "version_a": "2.13.1-2",
+      "version_b": "2.14-3"
+    },
+    {
+      "name": "jshn",
+      "ecosystem": "library",
+      "version_a": "2022-05-15-d2223ef9-1",
+      "version_b": "2023-05-23-75a3b870-1"
+    },
+    {
+      "name": "jsonfilter",
+      "ecosystem": "library",
+      "version_a": "2018-02-04-c7e938d6-1",
+      "version_b": "2024-01-23-594cfa86-1"
+    },
+    {
+      "name": "kernel",
+      "ecosystem": "library",
+      "version_a": "5.10.176-1-85703b998fa54b6f2c1131f83b0a7d11",
+      "version_b": "5.15.150-1-34a8cffa541c94af8232fe9af7a1f5ba"
+    },
+    {
+      "name": "kmod-ath",
+      "ecosystem": "library",
+      "version_a": "5.10.176+5.15.92-1-1",
+      "version_b": "5.15.150+6.1.24-3"
+    },
+    {
+      "name": "kmod-ath10k-ct-smallbuffers",
+      "ecosystem": "library",
+      "version_a": "5.10.176+2022-05-13-f808496f-1",
+      "version_b": "5.15.150+2022-05-13-f808496f-5"
+    },
+    {
+      "name": "kmod-ath9k",
+      "ecosystem": "library",
+      "version_a": "5.10.176+5.15.92-1-1",
+      "version_b": "5.15.150+6.1.24-3"
+    },
+    {
+      "name": "kmod-ath9k-common",
+      "ecosystem": "library",
+      "version_a": "5.10.176+5.15.92-1-1",
+      "version_b": "5.15.150+6.1.24-3"
+    },
+    {
+      "name": "kmod-cfg80211",
+      "ecosystem": "library",
+      "version_a": "5.10.176+5.15.92-1-1",
+      "version_b": "5.15.150+6.1.24-3"
+    },
+    {
+      "name": "kmod-crypto-aead",
+      "ecosystem": "library",
+      "version_a": "5.10.176-1",
+      "version_b": "5.15.150-1"
+    },
+    {
+      "name": "kmod-crypto-ccm",
+      "ecosystem": "library",
+      "version_a": "5.10.176-1",
+      "version_b": "5.15.150-1"
+    },
+    {
+      "name": "kmod-crypto-cmac",
+      "ecosystem": "library",
+      "version_a": "5.10.176-1",
+      "version_b": "5.15.150-1"
+    },
+    {
+      "name": "kmod-crypto-crc32c",
+      "ecosystem": "library",
+      "version_a": "5.10.176-1",
+      "version_b": "5.15.150-1"
+    },
+    {
+      "name": "kmod-crypto-ctr",
+      "ecosystem": "library",
+      "version_a": "5.10.176-1",
+      "version_b": "5.15.150-1"
+    },
+    {
+      "name": "kmod-crypto-gcm",
+      "ecosystem": "library",
+      "version_a": "5.10.176-1",
+      "version_b": "5.15.150-1"
+    },
+    {
+      "name": "kmod-crypto-gf128",
+      "ecosystem": "library",
+      "version_a": "5.10.176-1",
+      "version_b": "5.15.150-1"
+    },
+    {
+      "name": "kmod-crypto-ghash",
+      "ecosystem": "library",
+      "version_a": "5.10.176-1",
+      "version_b": "5.15.150-1"
+    },
+    {
+      "name": "kmod-crypto-hash",
+      "ecosystem": "library",
+      "version_a": "5.10.176-1",
+      "version_b": "5.15.150-1"
+    },
+    {
+      "name": "kmod-crypto-hmac",
+      "ecosystem": "library",
+      "version_a": "5.10.176-1",
+      "version_b": "5.15.150-1"
+    },
+    {
+      "name": "kmod-crypto-manager",
+      "ecosystem": "library",
+      "version_a": "5.10.176-1",
+      "version_b": "5.15.150-1"
+    },
+    {
+      "name": "kmod-crypto-null",
+      "ecosystem": "library",
+      "version_a": "5.10.176-1",
+      "version_b": "5.15.150-1"
+    },
+    {
+      "name": "kmod-crypto-rng",
+      "ecosystem": "library",
+      "version_a": "5.10.176-1",
+      "version_b": "5.15.150-1"
+    },
+    {
+      "name": "kmod-crypto-seqiv",
+      "ecosystem": "library",
+      "version_a": "5.10.176-1",
+      "version_b": "5.15.150-1"
+    },
+    {
+      "name": "kmod-gpio-button-hotplug",
+      "ecosystem": "library",
+      "version_a": "5.10.176-3",
+      "version_b": "5.15.150-3"
+    },
+    {
+      "name": "kmod-hwmon-core",
+      "ecosystem": "library",
+      "version_a": "5.10.176-1",
+      "version_b": "5.15.150-1"
+    },
+    {
+      "name": "kmod-lib-crc-ccitt",
+      "ecosystem": "library",
+      "version_a": "5.10.176-1",
+      "version_b": "5.15.150-1"
+    },
+    {
+      "name": "kmod-lib-crc32c",
+      "ecosystem": "library",
+      "version_a": "5.10.176-1",
+      "version_b": "5.15.150-1"
+    },
+    {
+      "name": "kmod-mac80211",
+      "ecosystem": "library",
+      "version_a": "5.10.176+5.15.92-1-1",
+      "version_b": "5.15.150+6.1.24-3"
+    },
+    {
+      "name": "kmod-nf-conntrack",
+      "ecosystem": "library",
+      "version_a": "5.10.176-1",
+      "version_b": "5.15.150-1"
+    },
+    {
+      "name": "kmod-nf-conntrack6",
+      "ecosystem": "library",
+      "version_a": "5.10.176-1",
+      "version_b": "5.15.150-1"
+    },
+    {
+      "name": "kmod-nf-flow",
+      "ecosystem": "library",
+      "version_a": "5.10.176-1",
+      "version_b": "5.15.150-1"
+    },
+    {
+      "name": "kmod-nf-log",
+      "ecosystem": "library",
+      "version_a": "5.10.176-1",
+      "version_b": "5.15.150-1"
+    },
+    {
+      "name": "kmod-nf-log6",
+      "ecosystem": "library",
+      "version_a": "5.10.176-1",
+      "version_b": "5.15.150-1"
+    },
+    {
+      "name": "kmod-nf-nat",
+      "ecosystem": "library",
+      "version_a": "5.10.176-1",
+      "version_b": "5.15.150-1"
+    },
+    {
+      "name": "kmod-nf-reject",
+      "ecosystem": "library",
+      "version_a": "5.10.176-1",
+      "version_b": "5.15.150-1"
+    },
+    {
+      "name": "kmod-nf-reject6",
+      "ecosystem": "library",
+      "version_a": "5.10.176-1",
+      "version_b": "5.15.150-1"
+    },
+    {
+      "name": "kmod-nfnetlink",
+      "ecosystem": "library",
+      "version_a": "5.10.176-1",
+      "version_b": "5.15.150-1"
+    },
+    {
+      "name": "kmod-nft-core",
+      "ecosystem": "library",
+      "version_a": "5.10.176-1",
+      "version_b": "5.15.150-1"
+    },
+    {
+      "name": "kmod-nft-fib",
+      "ecosystem": "library",
+      "version_a": "5.10.176-1",
+      "version_b": "5.15.150-1"
+    },
+    {
+      "name": "kmod-nft-nat",
+      "ecosystem": "library",
+      "version_a": "5.10.176-1",
+      "version_b": "5.15.150-1"
+    },
+    {
+      "name": "kmod-nft-offload",
+      "ecosystem": "library",
+      "version_a": "5.10.176-1",
+      "version_b": "5.15.150-1"
+    },
+    {
+      "name": "kmod-ppp",
+      "ecosystem": "library",
+      "version_a": "5.10.176-1",
+      "version_b": "5.15.150-1"
+    },
+    {
+      "name": "kmod-pppoe",
+      "ecosystem": "library",
+      "version_a": "5.10.176-1",
+      "version_b": "5.15.150-1"
+    },
+    {
+      "name": "kmod-pppox",
+      "ecosystem": "library",
+      "version_a": "5.10.176-1",
+      "version_b": "5.15.150-1"
+    },
+    {
+      "name": "kmod-slhc",
+      "ecosystem": "library",
+      "version_a": "5.10.176-1",
+      "version_b": "5.15.150-1"
+    },
+    {
+      "name": "libc",
+      "ecosystem": "library",
+      "version_a": "1.2.3-4",
+      "version_b": "1.2.4-4"
+    },
+    {
+      "name": "libgcc1",
+      "ecosystem": "library",
+      "version_a": "11.2.0-4",
+      "version_b": "12.3.0-4"
+    },
+    {
+      "name": "libiwinfo-data",
+      "ecosystem": "library",
+      "version_a": "2022-12-15-8d158096-1",
+      "version_b": "2023-07-01-ca79f641-1"
+    },
+    {
+      "name": "libjson-c5",
+      "ecosystem": "library",
+      "version_a": "0.15-2",
+      "version_b": "0.16-3"
+    },
+    {
+      "name": "libnftnl11",
+      "ecosystem": "library",
+      "version_a": "1.2.1-2",
+      "version_b": "1.2.6-1"
+    },
+    {
+      "name": "libnl-tiny1",
+      "ecosystem": "library",
+      "version_a": "2021-11-21-8e0555fb-1",
+      "version_b": "2023-07-27-bc92a280-1"
+    },
+    {
+      "name": "libpthread",
+      "ecosystem": "library",
+      "version_a": "1.2.3-4",
+      "version_b": "1.2.4-4"
+    },
+    {
+      "name": "libuci20130104",
+      "ecosystem": "library",
+      "version_a": "2021-10-22-f84f49f0-6",
+      "version_b": "2023-08-10-5781664d-1"
+    },
+    {
+      "name": "logd",
+      "ecosystem": "library",
+      "version_a": "2021-08-03-205defb5-2",
+      "version_b": "2022-08-13-4c7b720b-2"
+    },
+    {
+      "name": "luci",
+      "ecosystem": "library",
+      "version_a": "git-23.093.42303-d58cd69",
+      "version_b": "git-23.051.66410-a505bb1"
+    },
+    {
+      "name": "luci-app-firewall",
+      "ecosystem": "library",
+      "version_a": "git-23.093.42704-1c01c64",
+      "version_b": "git-24.067.01746-69867db"
+    },
+    {
+      "name": "luci-app-opkg",
+      "ecosystem": "library",
+      "version_a": "git-23.093.42303-e16f620",
+      "version_b": "git-24.043.63812-c89a68b"
+    },
+    {
+      "name": "luci-base",
+      "ecosystem": "library",
+      "version_a": "git-23.093.57104-ce20b4a",
+      "version_b": "git-24.073.29889-cd7e519"
+    },
+    {
+      "name": "luci-mod-network",
+      "ecosystem": "library",
+      "version_a": "git-23.093.42704-52965f4",
+      "version_b": "git-24.075.44893-ac63bea"
+    },
+    {
+      "name": "luci-mod-status",
+      "ecosystem": "library",
+      "version_a": "git-23.093.42411-713f701",
+      "version_b": "git-24.064.82650-3cbf270"
+    },
+    {
+      "name": "luci-mod-system",
+      "ecosystem": "library",
+      "version_a": "git-23.013.73113-588381e",
+      "version_b": "git-24.067.01860-7a82b2f"
+    },
+    {
+      "name": "luci-proto-ipv6",
+      "ecosystem": "library",
+      "version_a": "git-21.148.48881-79947af",
+      "version_b": "git-23.355.78874-80140aa"
+    },
+    {
+      "name": "luci-ssl",
+      "ecosystem": "library",
+      "version_a": "git-20.244.36115-e10f954",
+      "version_b": "git-23.035.26083-7550ad6"
+    },
+    {
+      "name": "luci-theme-bootstrap",
+      "ecosystem": "library",
+      "version_a": "git-23.093.42704-b47268a",
+      "version_b": "git-24.072.69878-ca51167"
+    },
+    {
+      "name": "netifd",
+      "ecosystem": "library",
+      "version_a": "2022-08-25-76d2d41b-1",
+      "version_b": "2024-01-04-c18cc79d-1"
+    },
+    {
+      "name": "nftables-json",
+      "ecosystem": "library",
+      "version_a": "1.0.2-2.1",
+      "version_b": "1.0.8-1"
+    },
+    {
+      "name": "odhcp6c",
+      "ecosystem": "library",
+      "version_a": "2022-08-05-7d21e8d8-18",
+      "version_b": "2023-05-12-bcd28363-20"
+    },
+    {
+      "name": "odhcpd-ipv6only",
+      "ecosystem": "library",
+      "version_a": "2023-01-02-4a673e1c-2",
+      "version_b": "2023-10-24-d8118f6e-1"
+    },
+    {
+      "name": "openwrt-keyring",
+      "ecosystem": "library",
+      "version_a": "2022-03-25-62471e69-3",
+      "version_b": "2022-03-25-62471e69-2"
+    },
+    {
+      "name": "opkg",
+      "ecosystem": "library",
+      "version_a": "2022-02-24-d038e5b6-1",
+      "version_b": "2022-02-24-d038e5b6-2"
+    },
+    {
+      "name": "ppp",
+      "ecosystem": "library",
+      "version_a": "2.4.9.git-2021-01-04-3",
+      "version_b": "2.4.9.git-2021-01-04-4"
+    },
+    {
+      "name": "ppp-mod-pppoe",
+      "ecosystem": "library",
+      "version_a": "2.4.9.git-2021-01-04-3",
+      "version_b": "2.4.9.git-2021-01-04-4"
+    },
+    {
+      "name": "procd",
+      "ecosystem": "library",
+      "version_a": "2022-06-01-7a009685-2",
+      "version_b": "2023-06-25-2db83655-2"
+    },
+    {
+      "name": "procd-seccomp",
+      "ecosystem": "library",
+      "version_a": "2022-06-01-7a009685-2",
+      "version_b": "2023-06-25-2db83655-2"
+    },
+    {
+      "name": "procd-ujail",
+      "ecosystem": "library",
+      "version_a": "2022-06-01-7a009685-2",
+      "version_b": "2023-06-25-2db83655-2"
+    },
+    {
+      "name": "rpcd",
+      "ecosystem": "library",
+      "version_a": "2022-12-15-7de4820c-1",
+      "version_b": "2023-07-01-c07ab2f9-1"
+    },
+    {
+      "name": "rpcd-mod-file",
+      "ecosystem": "library",
+      "version_a": "2022-12-15-7de4820c-1",
+      "version_b": "2023-07-01-c07ab2f9-1"
+    },
+    {
+      "name": "rpcd-mod-iwinfo",
+      "ecosystem": "library",
+      "version_a": "2022-12-15-7de4820c-1",
+      "version_b": "2023-07-01-c07ab2f9-1"
+    },
+    {
+      "name": "rpcd-mod-luci",
+      "ecosystem": "library",
+      "version_a": "20210614",
+      "version_b": "20240305-1"
+    },
+    {
+      "name": "uboot-envtools",
+      "ecosystem": "library",
+      "version_a": "2022.01-38",
+      "version_b": "2023.04-1"
+    },
+    {
+      "name": "ubox",
+      "ecosystem": "library",
+      "version_a": "2021-08-03-205defb5-2",
+      "version_b": "2022-08-13-4c7b720b-2"
+    },
+    {
+      "name": "ubus",
+      "ecosystem": "library",
+      "version_a": "2022-06-01-2bebf93c-1",
+      "version_b": "2023-06-05-f787c97b-1"
+    },
+    {
+      "name": "ubusd",
+      "ecosystem": "library",
+      "version_a": "2022-06-01-2bebf93c-1",
+      "version_b": "2023-06-05-f787c97b-1"
+    },
+    {
+      "name": "uci",
+      "ecosystem": "library",
+      "version_a": "2021-10-22-f84f49f0-6",
+      "version_b": "2023-08-10-5781664d-1"
+    },
+    {
+      "name": "ucode",
+      "ecosystem": "library",
+      "version_a": "2022-12-02-46d93c9c-1",
+      "version_b": "2023-11-07-a6e75e02-1"
+    },
+    {
+      "name": "ucode-mod-fs",
+      "ecosystem": "library",
+      "version_a": "2022-12-02-46d93c9c-1",
+      "version_b": "2023-11-07-a6e75e02-1"
+    },
+    {
+      "name": "ucode-mod-ubus",
+      "ecosystem": "library",
+      "version_a": "2022-12-02-46d93c9c-1",
+      "version_b": "2023-11-07-a6e75e02-1"
+    },
+    {
+      "name": "ucode-mod-uci",
+      "ecosystem": "library",
+      "version_a": "2022-12-02-46d93c9c-1",
+      "version_b": "2023-11-07-a6e75e02-1"
+    },
+    {
+      "name": "uhttpd",
+      "ecosystem": "library",
+      "version_a": "2022-10-31-23977554-1",
+      "version_b": "2023-06-25-34a8a74d-2"
+    },
+    {
+      "name": "uhttpd-mod-ubus",
+      "ecosystem": "library",
+      "version_a": "2022-10-31-23977554-1",
+      "version_b": "2023-06-25-34a8a74d-2"
+    },
+    {
+      "name": "urngd",
+      "ecosystem": "library",
+      "version_a": "2020-01-21-c7f7b6b6-1",
+      "version_b": "2023-11-01-44365eb1-1"
+    },
+    {
+      "name": "wireless-regdb",
+      "ecosystem": "library",
+      "version_a": "2023.02.13-1",
+      "version_b": "2024.01.23-1"
+    }
+  ],
+  "unchanged": [
+    {
+      "name": "/squashfs-root/bin/busybox",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/ath10k-board-qca9887.control",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/ath10k-board-qca9887.list",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/ath10k-board-qca9887.prerm",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/ath10k-firmware-qca9887-ct.control",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/ath10k-firmware-qca9887-ct.list",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/ath10k-firmware-qca9887-ct.prerm",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/base-files.conffiles",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/base-files.control",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/base-files.list",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/base-files.prerm",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/busybox.conffiles",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/busybox.control",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/busybox.list",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/busybox.prerm",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/ca-bundle.control",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/ca-bundle.list",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/ca-bundle.prerm",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/cgi-io.control",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/cgi-io.list",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/cgi-io.prerm",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/dnsmasq.conffiles",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/dnsmasq.control",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/dnsmasq.list",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/dnsmasq.prerm",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/dropbear.conffiles",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/dropbear.control",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/dropbear.list",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/dropbear.prerm",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/firewall4.conffiles",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/firewall4.control",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/firewall4.list",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/firewall4.prerm",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/fstools.control",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/fstools.list",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/fstools.prerm",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/fwtool.control",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/fwtool.list",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/fwtool.prerm",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/getrandom.control",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/getrandom.list",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/getrandom.prerm",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/hostapd-common.control",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/hostapd-common.list",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/hostapd-common.prerm",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/iw.control",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/iw.list",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/iw.prerm",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/iwinfo.control",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/iwinfo.list",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/iwinfo.prerm",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/jansson4.control",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/jansson4.list",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/jansson4.prerm",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/jshn.control",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/jshn.list",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/jshn.prerm",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/jsonfilter.control",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/jsonfilter.list",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/jsonfilter.prerm",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/kernel.control",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/kernel.list",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/kernel.prerm",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/kmod-ath.control",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/kmod-ath.list",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/kmod-ath.prerm",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/kmod-ath10k-ct-smallbuffers.control",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/kmod-ath10k-ct-smallbuffers.list",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/kmod-ath10k-ct-smallbuffers.prerm",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/kmod-ath9k-common.control",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/kmod-ath9k-common.list",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/kmod-ath9k-common.prerm",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/kmod-ath9k.control",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/kmod-ath9k.list",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/kmod-ath9k.prerm",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/kmod-cfg80211.control",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/kmod-cfg80211.list",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/kmod-cfg80211.prerm",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/kmod-crypto-aead.control",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/kmod-crypto-aead.list",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/kmod-crypto-aead.prerm",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/kmod-crypto-ccm.control",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/kmod-crypto-ccm.list",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/kmod-crypto-ccm.prerm",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/kmod-crypto-cmac.control",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/kmod-crypto-cmac.list",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/kmod-crypto-cmac.prerm",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/kmod-crypto-crc32c.control",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/kmod-crypto-crc32c.list",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/kmod-crypto-crc32c.prerm",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/kmod-crypto-ctr.control",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/kmod-crypto-ctr.list",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/kmod-crypto-ctr.prerm",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/kmod-crypto-gcm.control",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/kmod-crypto-gcm.list",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/kmod-crypto-gcm.prerm",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/kmod-crypto-gf128.control",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/kmod-crypto-gf128.list",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/kmod-crypto-gf128.prerm",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/kmod-crypto-ghash.control",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/kmod-crypto-ghash.list",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/kmod-crypto-ghash.prerm",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/kmod-crypto-hash.control",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/kmod-crypto-hash.list",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/kmod-crypto-hash.prerm",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/kmod-crypto-hmac.control",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/kmod-crypto-hmac.list",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/kmod-crypto-hmac.prerm",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/kmod-crypto-manager.control",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/kmod-crypto-manager.list",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/kmod-crypto-manager.prerm",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/kmod-crypto-null.control",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/kmod-crypto-null.list",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/kmod-crypto-null.prerm",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/kmod-crypto-rng.control",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/kmod-crypto-rng.list",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/kmod-crypto-rng.prerm",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/kmod-crypto-seqiv.control",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/kmod-crypto-seqiv.list",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/kmod-crypto-seqiv.prerm",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/kmod-gpio-button-hotplug.control",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/kmod-gpio-button-hotplug.list",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/kmod-gpio-button-hotplug.prerm",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/kmod-hwmon-core.control",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/kmod-hwmon-core.list",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/kmod-hwmon-core.prerm",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/kmod-lib-crc-ccitt.control",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/kmod-lib-crc-ccitt.list",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/kmod-lib-crc-ccitt.prerm",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/kmod-lib-crc32c.control",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/kmod-lib-crc32c.list",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/kmod-lib-crc32c.prerm",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/kmod-mac80211.control",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/kmod-mac80211.list",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/kmod-mac80211.prerm",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/kmod-nf-conntrack.control",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/kmod-nf-conntrack.list",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/kmod-nf-conntrack.prerm",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/kmod-nf-conntrack6.control",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/kmod-nf-conntrack6.list",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/kmod-nf-conntrack6.prerm",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/kmod-nf-flow.control",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/kmod-nf-flow.list",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/kmod-nf-flow.prerm",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/kmod-nf-log.control",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/kmod-nf-log.list",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/kmod-nf-log.prerm",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/kmod-nf-log6.control",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/kmod-nf-log6.list",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/kmod-nf-log6.prerm",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/kmod-nf-nat.control",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/kmod-nf-nat.list",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/kmod-nf-nat.prerm",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/kmod-nf-reject.control",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/kmod-nf-reject.list",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/kmod-nf-reject.prerm",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/kmod-nf-reject6.control",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/kmod-nf-reject6.list",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/kmod-nf-reject6.prerm",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/kmod-nfnetlink.control",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/kmod-nfnetlink.list",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/kmod-nfnetlink.prerm",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/kmod-nft-core.control",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/kmod-nft-core.list",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/kmod-nft-core.prerm",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/kmod-nft-fib.control",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/kmod-nft-fib.list",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/kmod-nft-fib.prerm",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/kmod-nft-nat.control",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/kmod-nft-nat.list",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/kmod-nft-nat.prerm",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/kmod-nft-offload.control",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/kmod-nft-offload.list",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/kmod-nft-offload.prerm",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/kmod-ppp.control",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/kmod-ppp.list",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/kmod-ppp.prerm",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/kmod-pppoe.control",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/kmod-pppoe.list",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/kmod-pppoe.prerm",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/kmod-pppox.control",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/kmod-pppox.list",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/kmod-pppox.prerm",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/kmod-slhc.control",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/kmod-slhc.list",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/kmod-slhc.prerm",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/libc.control",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/libc.list",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/libc.prerm",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/libgcc1.control",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/libgcc1.list",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/libgcc1.prerm",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/libiwinfo-data.control",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/libiwinfo-data.list",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/libiwinfo-data.prerm",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/libjson-c5.control",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/libjson-c5.list",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/libjson-c5.prerm",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/liblucihttp0.control",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/liblucihttp0.list",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/liblucihttp0.prerm",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/libmnl0.control",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/libmnl0.list",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/libmnl0.prerm",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/libnftnl11.control",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/libnftnl11.list",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/libnftnl11.prerm",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/libnl-tiny1.control",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/libnl-tiny1.list",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/libnl-tiny1.prerm",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/libpthread.control",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/libpthread.list",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/libpthread.prerm",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/libuci20130104.control",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/libuci20130104.list",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/libuci20130104.prerm",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/libuclient20201210.control",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/libuclient20201210.list",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/libuclient20201210.prerm",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/logd.control",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/logd.list",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/logd.prerm",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/luci-app-firewall.control",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/luci-app-firewall.list",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/luci-app-firewall.prerm",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/luci-app-opkg.control",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/luci-app-opkg.list",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/luci-app-opkg.prerm",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/luci-base.conffiles",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/luci-base.control",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/luci-base.list",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/luci-base.prerm",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/luci-mod-admin-full.control",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/luci-mod-admin-full.list",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/luci-mod-admin-full.prerm",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/luci-mod-network.control",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/luci-mod-network.list",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/luci-mod-network.prerm",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/luci-mod-status.control",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/luci-mod-status.list",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/luci-mod-status.prerm",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/luci-mod-system.control",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/luci-mod-system.list",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/luci-mod-system.prerm",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/luci-proto-ipv6.control",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/luci-proto-ipv6.list",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/luci-proto-ipv6.prerm",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/luci-proto-ppp.control",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/luci-proto-ppp.list",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/luci-proto-ppp.prerm",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/luci-ssl.control",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/luci-ssl.list",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/luci-ssl.prerm",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/luci-theme-bootstrap.control",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/luci-theme-bootstrap.list",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/luci-theme-bootstrap.postrm",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/luci-theme-bootstrap.prerm",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/luci.control",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/luci.list",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/luci.prerm",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/mtd.control",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/mtd.list",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/mtd.prerm",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/netifd.conffiles",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/netifd.control",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/netifd.list",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/netifd.prerm",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/nftables-json.control",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/nftables-json.list",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/nftables-json.prerm",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/odhcp6c.conffiles",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/odhcp6c.control",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/odhcp6c.list",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/odhcp6c.prerm",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/odhcpd-ipv6only.control",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/odhcpd-ipv6only.list",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/odhcpd-ipv6only.prerm",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/openwrt-keyring.control",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/openwrt-keyring.list",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/openwrt-keyring.prerm",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/opkg.conffiles",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/opkg.control",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/opkg.list",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/opkg.prerm",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/ppp-mod-pppoe.control",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/ppp-mod-pppoe.list",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/ppp-mod-pppoe.prerm",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/ppp.conffiles",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/ppp.control",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/ppp.list",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/ppp.prerm",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/procd-seccomp.control",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/procd-seccomp.list",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/procd-seccomp.prerm",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/procd-ujail.control",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/procd-ujail.list",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/procd-ujail.prerm",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/procd.control",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/procd.list",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/procd.prerm",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/rpcd-mod-file.control",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/rpcd-mod-file.list",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/rpcd-mod-file.prerm",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/rpcd-mod-iwinfo.control",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/rpcd-mod-iwinfo.list",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/rpcd-mod-iwinfo.prerm",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/rpcd-mod-luci.control",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/rpcd-mod-luci.list",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/rpcd-mod-luci.prerm",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/rpcd-mod-rrdns.control",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/rpcd-mod-rrdns.list",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/rpcd-mod-rrdns.prerm",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/rpcd.conffiles",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/rpcd.control",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/rpcd.list",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/rpcd.prerm",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/swconfig.control",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/swconfig.list",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/swconfig.prerm",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/uboot-envtools.control",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/uboot-envtools.list",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/uboot-envtools.prerm",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/ubox.control",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/ubox.list",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/ubox.prerm",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/ubus.control",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/ubus.list",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/ubus.prerm",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/ubusd.control",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/ubusd.list",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/ubusd.prerm",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/uci.control",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/uci.list",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/uci.prerm",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/uclient-fetch.control",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/uclient-fetch.list",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/uclient-fetch.prerm",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/ucode-mod-fs.control",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/ucode-mod-fs.list",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/ucode-mod-fs.prerm",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/ucode-mod-ubus.control",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/ucode-mod-ubus.list",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/ucode-mod-ubus.prerm",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/ucode-mod-uci.control",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/ucode-mod-uci.list",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/ucode-mod-uci.prerm",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/ucode.control",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/ucode.list",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/ucode.prerm",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/uhttpd-mod-ubus.control",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/uhttpd-mod-ubus.list",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/uhttpd-mod-ubus.prerm",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/uhttpd.conffiles",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/uhttpd.control",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/uhttpd.list",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/uhttpd.prerm",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/urandom-seed.control",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/urandom-seed.list",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/urandom-seed.prerm",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/urngd.control",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/urngd.list",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/urngd.prerm",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/usign.control",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/usign.list",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/usign.prerm",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/wireless-regdb.control",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/wireless-regdb.list",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/info/wireless-regdb.prerm",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "/squashfs-root/usr/lib/opkg/status",
+      "ecosystem": "file",
+      "version": "unknown"
+    },
+    {
+      "name": "ath",
+      "ecosystem": "generic",
+      "version": "UNKNOWN"
+    },
+    {
+      "name": "ath10k-firmware-qca9887-ct",
+      "ecosystem": "library",
+      "version": "2020-11-08-1"
+    },
+    {
+      "name": "ath10k_core",
+      "ecosystem": "generic",
+      "version": "UNKNOWN"
+    },
+    {
+      "name": "ath10k_pci",
+      "ecosystem": "generic",
+      "version": "UNKNOWN"
+    },
+    {
+      "name": "ath9k",
+      "ecosystem": "generic",
+      "version": "UNKNOWN"
+    },
+    {
+      "name": "ath9k_common",
+      "ecosystem": "generic",
+      "version": "UNKNOWN"
+    },
+    {
+      "name": "ath9k_hw",
+      "ecosystem": "generic",
+      "version": "UNKNOWN"
+    },
+    {
+      "name": "cfg80211",
+      "ecosystem": "generic",
+      "version": "UNKNOWN"
+    },
+    {
+      "name": "cgi-io",
+      "ecosystem": "library",
+      "version": "2022-08-10-901b0f04-21"
+    },
+    {
+      "name": "cmac",
+      "ecosystem": "generic",
+      "version": "UNKNOWN"
+    },
+    {
+      "name": "compat",
+      "ecosystem": "generic",
+      "version": "UNKNOWN"
+    },
+    {
+      "name": "crc32c_generic",
+      "ecosystem": "generic",
+      "version": "UNKNOWN"
+    },
+    {
+      "name": "crc_ccitt",
+      "ecosystem": "generic",
+      "version": "UNKNOWN"
+    },
+    {
+      "name": "drbg",
+      "ecosystem": "generic",
+      "version": "UNKNOWN"
+    },
+    {
+      "name": "fwtool",
+      "ecosystem": "library",
+      "version": "2019-11-12-8f7fe925-1"
+    },
+    {
+      "name": "gpio_button_hotplug",
+      "ecosystem": "generic",
+      "version": "UNKNOWN"
+    },
+    {
+      "name": "hmac",
+      "ecosystem": "generic",
+      "version": "UNKNOWN"
+    },
+    {
+      "name": "hwmon",
+      "ecosystem": "generic",
+      "version": "UNKNOWN"
+    },
+    {
+      "name": "jitterentropy_rng",
+      "ecosystem": "generic",
+      "version": "UNKNOWN"
+    },
+    {
+      "name": "libcrc32c",
+      "ecosystem": "generic",
+      "version": "UNKNOWN"
+    },
+    {
+      "name": "liblucihttp0",
+      "ecosystem": "library",
+      "version": "2023-03-15-9b5b683f-1"
+    },
+    {
+      "name": "libmnl0",
+      "ecosystem": "library",
+      "version": "1.0.5-1"
+    },
+    {
+      "name": "libuclient20201210",
+      "ecosystem": "library",
+      "version": "2023-04-13-007d9454-1"
+    },
+    {
+      "name": "luci-mod-admin-full",
+      "ecosystem": "library",
+      "version": "git-19.253.48496-3f93650"
+    },
+    {
+      "name": "luci-proto-ppp",
+      "ecosystem": "library",
+      "version": "git-21.158.38888-88b9d84"
+    },
+    {
+      "name": "mac80211",
+      "ecosystem": "generic",
+      "version": "UNKNOWN"
+    },
+    {
+      "name": "mtd",
+      "ecosystem": "library",
+      "version": "26"
+    },
+    {
+      "name": "nf_conntrack",
+      "ecosystem": "generic",
+      "version": "UNKNOWN"
+    },
+    {
+      "name": "nf_defrag_ipv4",
+      "ecosystem": "generic",
+      "version": "UNKNOWN"
+    },
+    {
+      "name": "nf_defrag_ipv6",
+      "ecosystem": "generic",
+      "version": "UNKNOWN"
+    },
+    {
+      "name": "nf_flow_table",
+      "ecosystem": "generic",
+      "version": "UNKNOWN"
+    },
+    {
+      "name": "nf_flow_table_inet",
+      "ecosystem": "generic",
+      "version": "UNKNOWN"
+    },
+    {
+      "name": "nf_flow_table_ipv4",
+      "ecosystem": "generic",
+      "version": "UNKNOWN"
+    },
+    {
+      "name": "nf_flow_table_ipv6",
+      "ecosystem": "generic",
+      "version": "UNKNOWN"
+    },
+    {
+      "name": "nf_nat",
+      "ecosystem": "generic",
+      "version": "UNKNOWN"
+    },
+    {
+      "name": "nf_reject_ipv4",
+      "ecosystem": "generic",
+      "version": "UNKNOWN"
+    },
+    {
+      "name": "nf_reject_ipv6",
+      "ecosystem": "generic",
+      "version": "UNKNOWN"
+    },
+    {
+      "name": "nf_tables",
+      "ecosystem": "generic",
+      "version": "UNKNOWN"
+    },
+    {
+      "name": "nfnetlink",
+      "ecosystem": "generic",
+      "version": "UNKNOWN"
+    },
+    {
+      "name": "nft_chain_nat",
+      "ecosystem": "generic",
+      "version": "UNKNOWN"
+    },
+    {
+      "name": "nft_counter",
+      "ecosystem": "generic",
+      "version": "UNKNOWN"
+    },
+    {
+      "name": "nft_ct",
+      "ecosystem": "generic",
+      "version": "UNKNOWN"
+    },
+    {
+      "name": "nft_fib",
+      "ecosystem": "generic",
+      "version": "UNKNOWN"
+    },
+    {
+      "name": "nft_fib_inet",
+      "ecosystem": "generic",
+      "version": "UNKNOWN"
+    },
+    {
+      "name": "nft_fib_ipv4",
+      "ecosystem": "generic",
+      "version": "UNKNOWN"
+    },
+    {
+      "name": "nft_fib_ipv6",
+      "ecosystem": "generic",
+      "version": "UNKNOWN"
+    },
+    {
+      "name": "nft_flow_offload",
+      "ecosystem": "generic",
+      "version": "UNKNOWN"
+    },
+    {
+      "name": "nft_hash",
+      "ecosystem": "generic",
+      "version": "UNKNOWN"
+    },
+    {
+      "name": "nft_limit",
+      "ecosystem": "generic",
+      "version": "UNKNOWN"
+    },
+    {
+      "name": "nft_log",
+      "ecosystem": "generic",
+      "version": "UNKNOWN"
+    },
+    {
+      "name": "nft_masq",
+      "ecosystem": "generic",
+      "version": "UNKNOWN"
+    },
+    {
+      "name": "nft_nat",
+      "ecosystem": "generic",
+      "version": "UNKNOWN"
+    },
+    {
+      "name": "nft_numgen",
+      "ecosystem": "generic",
+      "version": "UNKNOWN"
+    },
+    {
+      "name": "nft_objref",
+      "ecosystem": "generic",
+      "version": "UNKNOWN"
+    },
+    {
+      "name": "nft_quota",
+      "ecosystem": "generic",
+      "version": "UNKNOWN"
+    },
+    {
+      "name": "nft_redir",
+      "ecosystem": "generic",
+      "version": "UNKNOWN"
+    },
+    {
+      "name": "nft_reject",
+      "ecosystem": "generic",
+      "version": "UNKNOWN"
+    },
+    {
+      "name": "nft_reject_inet",
+      "ecosystem": "generic",
+      "version": "UNKNOWN"
+    },
+    {
+      "name": "nft_reject_ipv4",
+      "ecosystem": "generic",
+      "version": "UNKNOWN"
+    },
+    {
+      "name": "nft_reject_ipv6",
+      "ecosystem": "generic",
+      "version": "UNKNOWN"
+    },
+    {
+      "name": "ppp_async",
+      "ecosystem": "generic",
+      "version": "UNKNOWN"
+    },
+    {
+      "name": "ppp_generic",
+      "ecosystem": "generic",
+      "version": "UNKNOWN"
+    },
+    {
+      "name": "pppoe",
+      "ecosystem": "generic",
+      "version": "UNKNOWN"
+    },
+    {
+      "name": "pppox",
+      "ecosystem": "generic",
+      "version": "UNKNOWN"
+    },
+    {
+      "name": "rpcd-mod-rrdns",
+      "ecosystem": "library",
+      "version": "20170710"
+    },
+    {
+      "name": "seqiv",
+      "ecosystem": "generic",
+      "version": "UNKNOWN"
+    },
+    {
+      "name": "slhc",
+      "ecosystem": "generic",
+      "version": "UNKNOWN"
+    },
+    {
+      "name": "swconfig",
+      "ecosystem": "library",
+      "version": "12"
+    },
+    {
+      "name": "uclient-fetch",
+      "ecosystem": "library",
+      "version": "2023-04-13-007d9454-1"
+    },
+    {
+      "name": "urandom-seed",
+      "ecosystem": "library",
+      "version": "3"
+    },
+    {
+      "name": "usign",
+      "ecosystem": "library",
+      "version": "2020-05-23-f1f65026-1"
+    }
+  ],
+  "summary": {
+    "n_added": 160,
+    "n_removed": 147,
+    "n_changed": 105,
+    "n_unchanged": 440
+  }
+}

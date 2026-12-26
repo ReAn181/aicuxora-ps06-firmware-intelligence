@@ -1,0 +1,80 @@
+[
+  {
+    "sample_id": "tplink_archer-c2-v3_v1",
+    "component": "busybox",
+    "cve_id": "CVE-2022-48174",
+    "CVSS": 9.8,
+    "severity": "Critical",
+    "source": "grype",
+    "evidence": "busybox@1.35.0 (purl: pkg:generic/busybox@1.35.0)",
+    "confidence": "medium",
+    "in_cisa_kev": false,
+    "epss_score": 0.03158,
+    "epss_percentile": 0.88684
+  },
+  {
+    "sample_id": "tplink_archer-c2-v3_v1",
+    "component": "busybox",
+    "cve_id": "CVE-2022-28391",
+    "CVSS": 8.8,
+    "severity": "High",
+    "source": "grype",
+    "evidence": "busybox@1.35.0 (purl: pkg:generic/busybox@1.35.0)",
+    "confidence": "medium",
+    "in_cisa_kev": false,
+    "epss_score": 0.03521,
+    "epss_percentile": 0.89854
+  },
+  {
+    "sample_id": "tplink_archer-c2-v3_v1",
+    "component": "busybox",
+    "cve_id": "CVE-2022-30065",
+    "CVSS": 7.8,
+    "severity": "High",
+    "source": "grype",
+    "evidence": "busybox@1.35.0 (purl: pkg:generic/busybox@1.35.0)",
+    "confidence": "medium",
+    "in_cisa_kev": false,
+    "epss_score": 0.01244,
+    "epss_percentile": 0.70891
+  },
+  {
+    "sample_id": "tplink_archer-c2-v3_v1",
+    "component": "busybox",
+    "cve_id": "CVE-2025-60876",
+    "CVSS": 6.5,
+    "severity": "Medium",
+    "source": "grype",
+    "evidence": "busybox@1.35.0 (purl: pkg:generic/busybox@1.35.0)",
+    "confidence": "medium",
+    "in_cisa_kev": false,
+    "epss_score": 0.00312,
+    "epss_percentile": 0.25583
+  },
+  {
+    "sample_id": "tplink_archer-c2-v3_v1",
+    "component": "busybox",
+    "cve_id": "CVE-2025-46394",
+    "CVSS": 3.3,
+    "severity": "Low",
+    "source": "grype",
+    "evidence": "busybox@1.35.0 (purl: pkg:generic/busybox@1.35.0)",
+    "confidence": "medium",
+    "in_cisa_kev": false,
+    "epss_score": 0.00186,
+    "epss_percentile": 0.08204
+  },
+  {
+    "sample_id": "tplink_archer-c2-v3_v1",
+    "component": "busybox",
+    "cve_id": "CVE-2024-58251",
+    "CVSS": 2.5,
+    "severity": "Low",
+    "source": "grype",
+    "evidence": "busybox@1.35.0 (purl: pkg:generic/busybox@1.35.0)",
+    "confidence": "medium",
+    "in_cisa_kev": false,
+    "epss_score": 0.00181,
+    "epss_percentile": 0.07665
+  }
+]

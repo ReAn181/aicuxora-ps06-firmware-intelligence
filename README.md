@@ -16,7 +16,7 @@ The selected model missed 29 of 188 KEV positives. KEV membership is not future 
 
 Use Python 3.11+ on Linux. Run `python3 -m unittest discover -s tests -v` and `python3 verify.py`. See the [setup guide](docs/SETUP_GUIDE.md), [architecture](docs/ARCHITECTURE.md) and [active code inventory](dashboard_artifacts/exports/active_code_inventory.csv).
 
-The [archived prototype](dashboard_artifacts/legacy_graphite/PS06_Graphite) includes synthetic examples. The selected Model B source above supplies the active dashboard metrics; older repository artifacts are superseded and must not be used for active inference. Vercel publishes the ten website assets only.
+The selected Model B source above supplies the active dashboard metrics; older repository artifacts are superseded and must not be used for active inference. Vercel publishes the ten website assets only.
 
 ## Submission source folders
 
@@ -32,3 +32,13 @@ These are source references, not a claim that all files have been copied into th
 - [Public dashboard](https://aicuxora-ps06-firmware-intelligence.vercel.app)
 - Technical report: **ADD PUBLIC REPORT URL**
 - Presentation: **ADD PUBLIC PPT URL**
+
+## Repository layout
+
+- [Dataset A](Dataset_A/): firmware pipeline and recorded outputs.
+- [Selected Model B](Dataset_B/): XGBoost and preprocessing artifacts.
+- [Backdoor analysis](Backdoor_Analysis/): notebook and recorded outputs.
+- [Historical experiments](Experiments/): separate targets and cohorts; not active models.
+- [Validation](Validation/): recorded checks and limitations.
+
+Raw extracted filesystem trees and redundant experiment weights are omitted; original archives remain the source of those artifacts. Private source index omitted. No retraining performed.

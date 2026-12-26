@@ -1,0 +1,17 @@
+{
+  "train": {
+    "rows": 203681,
+    "positives": 753
+  },
+  "test": {
+    "rows": 50921,
+    "positives": 188
+  },
+  "overlap": 0,
+  "fit_rows": 60753,
+  "negative_cap": 60000,
+  "seed": 42,
+  "model_rows_checked": 4,
+  "candidate_rows": 14,
+  "mandatory": 4
+}

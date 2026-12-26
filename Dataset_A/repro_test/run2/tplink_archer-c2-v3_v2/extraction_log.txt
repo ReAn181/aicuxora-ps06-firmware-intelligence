@@ -1,0 +1,155 @@
+sample_id: tplink_archer-c2-v3_v2
+firmware: output/firmware_samples/openwrt-23.05.3-ath79-generic-tplink_archer-c2-v3-squashfs-sysupgrade.bin
+extracted_root: repro_test/run2/tplink_archer-c2-v3_v2/_openwrt-23.05.3-ath79-generic-tplink_archer-c2-v3-squashfs-sysupgrade.bin.extracted
+status: full
+
+--- binwalk output ---
+
+DECIMAL       HEXADECIMAL     DESCRIPTION
+--------------------------------------------------------------------------------
+0             0x0             uImage header, header size: 64 bytes, header CRC: 0x20BC473B, created: 2024-03-22 22:09:42, image size: 2330849 bytes, Data Address: 0x80060000, Entry Point: 0x80060000, data CRC: 0xCAFB4029, OS: Linux, CPU: MIPS, image type: OS Kernel Image, compression type: lzma, image name: "MIPS OpenWrt Linux-5.15.150"
+64            0x40            LZMA compressed data, properties: 0x6D, dictionary size: 8388608 bytes, uncompressed size: 7811620 bytes
+33563         0x831B          Zlib compressed data, best compression
+98113         0x17F41         Zlib compressed data, compressed
+122071        0x1DCD7         Zlib compressed data, compressed
+123255        0x1E177         Zlib compressed data, compressed
+152955        0x2557B         Zlib compressed data, default compression
+184469        0x2D095         Zlib compressed data, compressed
+194879        0x2F93F         Zlib compressed data, compressed
+224285        0x36C1D         Zlib compressed data, compressed
+276948        0x439D4         Zlib compressed data, default compression
+289091        0x46943         Zlib compressed data, best compression
+292501        0x47695         Zlib compressed data, best compression
+315626        0x4D0EA         Zlib compressed data, default compression
+323572        0x4EFF4         Zlib compressed data, default compression
+331915        0x5108B         Zlib compressed data, compressed
+376359        0x5BE27         Zlib compressed data, compressed
+400071        0x61AC7         Zlib compressed data, best compression
+408375        0x63B37         Zlib compressed data, compressed
+461119        0x7093F         Zlib compressed data, default compression
+525059        0x80303         Zlib compressed data, default compression
+532762        0x8211A         Zlib compressed data, compressed
+579513        0x8D7B9         Zlib compressed data, best compression
+580334        0x8DAEE         Zlib compressed data, default compression
+592239        0x9096F         Zlib compressed data, best compression
+605281        0x93C61         Zlib compressed data, compressed
+614989        0x9624D         Zlib compressed data, best compression
+652561        0x9F511         Zlib compressed data, best compression
+657876        0xA09D4         Zlib compressed data, best compression
+674368        0xA4A40         Zlib compressed data, compressed
+678206        0xA593E         Zlib compressed data, compressed
+690816        0xA8A80         Zlib compressed data, compressed
+699786        0xAAD8A         Zlib compressed data, default compression
+752771        0xB7C83         Zlib compressed data, best compression
+828431        0xCA40F         Zlib compressed data, compressed
+835661        0xCC04D         Zlib compressed data, best compression
+891627        0xD9AEB         Zlib compressed data, default compression
+954078        0xE8EDE         Zlib compressed data, compressed
+956768        0xE9960         Zlib compressed data, default compression
+985980        0xF0B7C         Zlib compressed data, best compression
+1021842       0xF9792         Zlib compressed data, default compression
+1059869       0x102C1D        Zlib compressed data, compressed
+1074893       0x1066CD        Zlib compressed data, compressed
+1095411       0x10B6F3        Zlib compressed data, best compression
+1113972       0x10FF74        Zlib compressed data, default compression
+1114965       0x110355        Zlib compressed data, compressed
+1115340       0x1104CC        Zlib compressed data, default compression
+1127975       0x113627        Zlib compressed data, default compression
+1162150       0x11BBA6        Zlib compressed data, best compression
+1171147       0x11DECB        Zlib compressed data, compressed
+1184333       0x12124D        Zlib compressed data, default compression
+1199989       0x124F75        Zlib compressed data, default compression
+1201504       0x125560        Zlib compressed data, compressed
+1204380       0x12609C        Zlib compressed data, default compression
+1207410       0x126C72        Zlib compressed data, compressed
+1225390       0x12B2AE        Zlib compressed data, best compression
+1241204       0x12F074        Zlib compressed data, compressed
+1261936       0x134170        Zlib compressed data, compressed
+1275431       0x137627        Zlib compressed data, best compression
+1277259       0x137D4B        Zlib compressed data, best compression
+1282773       0x1392D5        Zlib compressed data, compressed
+1297192       0x13CB28        Zlib compressed data, default compression
+1318867       0x141FD3        Zlib compressed data, compressed
+1321139       0x1428B3        Zlib compressed data, compressed
+1391489       0x153B81        Zlib compressed data, best compression
+1438999       0x15F517        Zlib compressed data, compressed
+1444219       0x16097B        Zlib compressed data, compressed
+1475031       0x1681D7        Zlib compressed data, compressed
+1481167       0x1699CF        Zlib compressed data, default compression
+1487738       0x16B37A        Zlib compressed data, best compression
+1541627       0x1785FB        Zlib compressed data, compressed
+1558115       0x17C663        Zlib compressed data, best compression
+1575181       0x18090D        Zlib compressed data, default compression
+1577424       0x1811D0        Zlib compressed data, best compression
+1578716       0x1816DC        Zlib compressed data, best compression
+1584577       0x182DC1        Zlib compressed data, default compression
+1592765       0x184DBD        Zlib compressed data, compressed
+1616801       0x18ABA1        Zlib compressed data, default compression
+1620467       0x18B9F3        Zlib compressed data, best compression
+1646908       0x19213C        Zlib compressed data, best compression
+1669211       0x19785B        Zlib compressed data, default compression
+1692149       0x19D1F5        Zlib compressed data, compressed
+1721766       0x1A45A6        Zlib compressed data, best compression
+1745466       0x1AA23A        Zlib compressed data, compressed
+1749044       0x1AB034        Zlib compressed data, best compression
+1763351       0x1AE817        Zlib compressed data, compressed
+1783192       0x1B3598        Zlib compressed data, default compression
+1824786       0x1BD812        Zlib compressed data, best compression
+1899471       0x1CFBCF        Zlib compressed data, compressed
+1926799       0x1D668F        Zlib compressed data, best compression
+1938320       0x1D9390        Zlib compressed data, compressed
+1939167       0x1D96DF        Zlib compressed data, compressed
+1968628       0x1E09F4        Zlib compressed data, compressed
+1974103       0x1E1F57        Zlib compressed data, best compression
+1982689       0x1E40E1        Zlib compressed data, default compression
+2010554       0x1EADBA        Zlib compressed data, default compression
+2023940       0x1EE204        Zlib compressed data, best compression
+2054852       0x1F5AC4        Zlib compressed data, best compression
+2092234       0x1FECCA        Zlib compressed data, best compression
+2098424       0x2004F8        Zlib compressed data, best compression
+2102618       0x20155A        Zlib compressed data, best compression
+2104995       0x201EA3        Zlib compressed data, best compression
+2114526       0x2043DE        Zlib compressed data, compressed
+2139529       0x20A589        Zlib compressed data, default compression
+2164966       0x2108E6        Zlib compressed data, default compression
+2207604       0x21AF74        Zlib compressed data, default compression
+2243279       0x223ACF        Zlib compressed data, best compression
+2245576       0x2243C8        Zlib compressed data, best compression
+2295088       0x230530        Zlib compressed data, compressed
+2303909       0x2327A5        Zlib compressed data, default compression
+2324269       0x23772D        Zlib compressed data, default compression
+2328175       0x23866F        Zlib compressed data, default compression
+2330913       0x239121        Squashfs filesystem, little endian, version 4.0, compression:xz, size: 3951640 bytes, 1338 inodes, blocksize: 262144 bytes, created: 2024-03-22 22:09:42
+
+
+WARNING: Extractor.execute failed to run external extractor 'sasquatch -p 1 -le -d 'squashfs-root-0' '%e'': [Errno 2] No such file or directory: 'sasquatch', 'sasquatch -p 1 -le -d 'squashfs-root-0' '%e'' might not be installed correctly
+
+WARNING: Extractor.execute failed to run external extractor 'sasquatch -p 1 -be -d 'squashfs-root-0' '%e'': [Errno 2] No such file or directory: 'sasquatch', 'sasquatch -p 1 -be -d 'squashfs-root-0' '%e'' might not be installed correctly
+
+WARNING: Symlink points outside of the extraction directory: /content/drive/MyDrive/FIRM-TRACE/firmware-pipeline/repro_test/run2/tplink_archer-c2-v3_v2/_openwrt-23.05.3-ath79-generic-tplink_archer-c2-v3-squashfs-sysupgrade.bin.extracted/squashfs-root/etc/TZ -> /tmp/TZ; changing link target to /dev/null for security purposes.
+
+WARNING: Symlink points outside of the extraction directory: /content/drive/MyDrive/FIRM-TRACE/firmware-pipeline/repro_test/run2/tplink_archer-c2-v3_v2/_openwrt-23.05.3-ath79-generic-tplink_archer-c2-v3-squashfs-sysupgrade.bin.extracted/squashfs-root/etc/localtime -> /tmp/localtime; changing link target to /dev/null for security purposes.
+
+WARNING: Symlink points outside of the extraction directory: /content/drive/MyDrive/FIRM-TRACE/firmware-pipeline/repro_test/run2/tplink_archer-c2-v3_v2/_openwrt-23.05.3-ath79-generic-tplink_archer-c2-v3-squashfs-sysupgrade.bin.extracted/squashfs-root/etc/mtab -> /proc/25676/mounts; changing link target to /dev/null for security purposes.
+
+WARNING: Symlink points outside of the extraction directory: /content/drive/MyDrive/FIRM-TRACE/firmware-pipeline/repro_test/run2/tplink_archer-c2-v3_v2/_openwrt-23.05.3-ath79-generic-tplink_archer-c2-v3-squashfs-sysupgrade.bin.extracted/squashfs-root/etc/resolv.conf -> /tmp/resolv.conf; changing link target to /dev/null for security purposes.
+
+WARNING: Symlink points outside of the extraction directory: /content/drive/MyDrive/FIRM-TRACE/firmware-pipeline/repro_test/run2/tplink_archer-c2-v3_v2/_openwrt-23.05.3-ath79-generic-tplink_archer-c2-v3-squashfs-sysupgrade.bin.extracted/squashfs-root/etc/ppp/resolv.conf -> /tmp/resolv.conf.ppp; changing link target to /dev/null for security purposes.
+
+WARNING: Symlink points outside of the extraction directory: /content/drive/MyDrive/FIRM-TRACE/firmware-pipeline/repro_test/run2/tplink_archer-c2-v3_v2/_openwrt-23.05.3-ath79-generic-tplink_archer-c2-v3-squashfs-sysupgrade.bin.extracted/squashfs-root/etc/ssl/cert.pem -> /etc/ssl/certs/ca-certificates.crt; changing link target to /dev/null for security purposes.
+
+WARNING: Symlink points outside of the extraction directory: /content/drive/MyDrive/FIRM-TRACE/firmware-pipeline/repro_test/run2/tplink_archer-c2-v3_v2/_openwrt-23.05.3-ath79-generic-tplink_archer-c2-v3-squashfs-sysupgrade.bin.extracted/squashfs-root/sbin/insmod -> /usr/sbin/kmodloader; changing link target to /dev/null for security purposes.
+
+WARNING: Symlink points outside of the extraction directory: /content/drive/MyDrive/FIRM-TRACE/firmware-pipeline/repro_test/run2/tplink_archer-c2-v3_v2/_openwrt-23.05.3-ath79-generic-tplink_archer-c2-v3-squashfs-sysupgrade.bin.extracted/squashfs-root/sbin/lsmod -> /usr/sbin/kmodloader; changing link target to /dev/null for security purposes.
+
+WARNING: Symlink points outside of the extraction directory: /content/drive/MyDrive/FIRM-TRACE/firmware-pipeline/repro_test/run2/tplink_archer-c2-v3_v2/_openwrt-23.05.3-ath79-generic-tplink_archer-c2-v3-squashfs-sysupgrade.bin.extracted/squashfs-root/sbin/modinfo -> /usr/sbin/kmodloader; changing link target to /dev/null for security purposes.
+
+WARNING: Symlink points outside of the extraction directory: /content/drive/MyDrive/FIRM-TRACE/firmware-pipeline/repro_test/run2/tplink_archer-c2-v3_v2/_openwrt-23.05.3-ath79-generic-tplink_archer-c2-v3-squashfs-sysupgrade.bin.extracted/squashfs-root/sbin/modprobe -> /usr/sbin/kmodloader; changing link target to /dev/null for security purposes.
+
+WARNING: Symlink points outside of the extraction directory: /content/drive/MyDrive/FIRM-TRACE/firmware-pipeline/repro_test/run2/tplink_archer-c2-v3_v2/_openwrt-23.05.3-ath79-generic-tplink_archer-c2-v3-squashfs-sysupgrade.bin.extracted/squashfs-root/sbin/rmmod -> /usr/sbin/kmodloader; changing link target to /dev/null for security purposes.
+
+WARNING: Symlink points outside of the extraction directory: /content/drive/MyDrive/FIRM-TRACE/firmware-pipeline/repro_test/run2/tplink_archer-c2-v3_v2/_openwrt-23.05.3-ath79-generic-tplink_archer-c2-v3-squashfs-sysupgrade.bin.extracted/squashfs-root/usr/bin/scp -> /usr/sbin/dropbear; changing link target to /dev/null for security purposes.
+
+WARNING: Symlink points outside of the extraction directory: /content/drive/MyDrive/FIRM-TRACE/firmware-pipeline/repro_test/run2/tplink_archer-c2-v3_v2/_openwrt-23.05.3-ath79-generic-tplink_archer-c2-v3-squashfs-sysupgrade.bin.extracted/squashfs-root/usr/bin/ssh -> /usr/sbin/dropbear; changing link target to /dev/null for security purposes.
+
+WARNING: Symlink points outside of the extraction directory: /content/drive/MyDrive/FIRM-TRACE/firmware-pipeline/repro_test/run2/tplink_archer-c2-v3_v2/_openwrt-23.05.3-ath79-generic-tplink_archer-c2-v3-squashfs-sysupgrade.bin.extracted/squashfs-root/usr/bin/wget -> /usr/bin/uclient-fetch; changing link target to /dev/null for security purposes.

@@ -1,0 +1,220 @@
+{
+  "selected": "XGB unweighted",
+  "features": [
+    "cvss",
+    "age_days",
+    "cwe",
+    "cvss_version",
+    "AV",
+    "AC",
+    "PR",
+    "UI",
+    "S",
+    "C",
+    "I",
+    "A",
+    "Au",
+    "AT",
+    "VC",
+    "VI",
+    "VA",
+    "SC",
+    "SI",
+    "SA"
+  ],
+  "seed": 42,
+  "snapshot": "2026-12-21 12:00:20+00:00",
+  "raw_sha256": {
+    "nvd-2023.gz": "7c209c420ff4c150c350f2685355be355302255a13e5d89c3a6f2142b24f13ee",
+    "epss-2026-12-21.gz": "54db4d450fefd4fa1441e2cfa7a868bbf1648413daa1957d243752a57c7ab560",
+    "nvd-2022.gz": "413962bc2b362cdcd32781690856c3f637aa7d4275af9a09a82d1ecab7f0c22f",
+    "nvd-2024.gz": "82984ab698048e0e9caa347a918155322f069b7578727d390fe4c5a339029c54",
+    "nvd-2025.gz": "3fd7d588a3ce35ed70dd77450395dcc4350752bee053b15de9c1cf7d5d53c97c"
+  },
+  "parsed": 138524,
+  "eligible_excluding_router_cves": 138299,
+  "excluded_router_ids": 10,
+  "split": {
+    "train": {
+      "rows": 75941,
+      "positive": 3714
+    },
+    "validation": {
+      "rows": 18986,
+      "positive": 928
+    },
+    "test": {
+      "rows": 43372,
+      "positive": 1222
+    }
+  },
+  "validation": {
+    "CVSS ranking": {
+      "AP": 0.10483733705224456,
+      "ROC_AUC": 0.720260637657968,
+      "precision": 0.1361737677527151,
+      "recall": 0.35129310344827586,
+      "F1": 0.1962673088500903,
+      "threshold": 0.9400000000000001,
+      "confusion_matrix": [
+        [
+          15990,
+          2068
+        ],
+        [
+          602,
+          326
+        ]
+      ]
+    },
+    "LR baseline": {
+      "AP": 0.17163448341356435,
+      "ROC_AUC": 0.7882644548600106,
+      "precision": 0.20317899101589496,
+      "recall": 0.3168103448275862,
+      "F1": 0.24757894736842107,
+      "threshold": 0.777582189574757,
+      "confusion_matrix": [
+        [
+          16905,
+          1153
+        ],
+        [
+          634,
+          294
+        ]
+      ]
+    },
+    "XGB baseline": {
+      "AP": 0.192329690812114,
+      "ROC_AUC": 0.8022671380246027,
+      "precision": 0.21275291232372778,
+      "recall": 0.3739224137931034,
+      "F1": 0.27119968737788197,
+      "threshold": 0.7236239314079285,
+      "confusion_matrix": [
+        [
+          16774,
+          1284
+        ],
+        [
+          581,
+          347
+        ]
+      ]
+    },
+    "LR expanded": {
+      "AP": 0.17682145922380627,
+      "ROC_AUC": 0.7943928758292247,
+      "precision": 0.22398729150119143,
+      "recall": 0.30387931034482757,
+      "F1": 0.2578875171467764,
+      "threshold": 0.8010880557763584,
+      "confusion_matrix": [
+        [
+          17081,
+          977
+        ],
+        [
+          646,
+          282
+        ]
+      ]
+    },
+    "XGB expanded": {
+      "AP": 0.1974653730423043,
+      "ROC_AUC": 0.8053411648194897,
+      "precision": 0.24328859060402686,
+      "recall": 0.3125,
+      "F1": 0.27358490566037735,
+      "threshold": 0.7536112666130066,
+      "confusion_matrix": [
+        [
+          17156,
+          902
+        ],
+        [
+          638,
+          290
+        ]
+      ]
+    },
+    "XGB depth 6": {
+      "AP": 0.2070434012654048,
+      "ROC_AUC": 0.8124862452308844,
+      "precision": 0.22584772872680742,
+      "recall": 0.38038793103448276,
+      "F1": 0.2834203131272581,
+      "threshold": 0.7343901991844177,
+      "confusion_matrix": [
+        [
+          16848,
+          1210
+        ],
+        [
+          575,
+          353
+        ]
+      ]
+    },
+    "XGB unweighted": {
+      "AP": 0.20822760813012064,
+      "ROC_AUC": 0.8050819127829485,
+      "precision": 0.25890529973935705,
+      "recall": 0.32112068965517243,
+      "F1": 0.2866762866762867,
+      "threshold": 0.15047365427017212,
+      "confusion_matrix": [
+        [
+          17205,
+          853
+        ],
+        [
+          630,
+          298
+        ]
+      ]
+    }
+  },
+  "test": {
+    "CVSS ranking": {
+      "AP": 0.0721956161283352,
+      "ROC_AUC": 0.7510575588314666,
+      "precision": 0.07619225037257824,
+      "recall": 0.33469721767594107,
+      "F1": 0.12412746585735963,
+      "threshold": 0.9400000000000001,
+      "confusion_matrix": [
+        [
+          37191,
+          4959
+        ],
+        [
+          813,
+          409
+        ]
+      ]
+    },
+    "XGB unweighted": {
+      "AP": 0.11920475662384848,
+      "ROC_AUC": 0.8099680045352794,
+      "precision": 0.20813397129186603,
+      "recall": 0.07119476268412439,
+      "F1": 0.10609756097560975,
+      "threshold": 0.15047365427017212,
+      "confusion_matrix": [
+        [
+          41819,
+          331
+        ],
+        [
+          1135,
+          87
+        ]
+      ]
+    }
+  },
+  "router_model_rows": 14,
+  "router_rows": 14,
+  "limitations": "Cross-sectional EPSS proxy; CVE-ID-year holdout not prospective temporal validation; later NVD revisions excluded. Scan candidates from attached notebook, not rescanned here."
+}
