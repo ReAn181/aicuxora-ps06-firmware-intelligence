@@ -168,5 +168,5 @@
   "test_positive_prevalence": 0.03712357217030114,
   "split": "stratified unique CVE 60/20/20; seed 42",
   "warning": "Cross-sectional proxy, not future exploitation or firmware validation.",
-  "source": "dashboard_artifacts/legacy_graphite/PS06_Graphite/ml_researchexperiment_01/PS06_Real_CVE_ML_Results/results/metrics.json"
+  "source": "archive/PS06_Graphite/ml_researchexperiment_01/PS06_Real_CVE_ML_Results/results/metrics.json"
 }

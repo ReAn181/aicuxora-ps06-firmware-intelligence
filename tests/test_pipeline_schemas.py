@@ -5,8 +5,10 @@ import tempfile
 import unittest
 from pathlib import Path
 
-from src.pipelines import dataset_a_enrich as a, dataset_b_features as b
-from src.pipelines import elf_yara_scanner as c, train_evaluate as model
+from tracks.a_inventory import dataset_a_enrich as a
+from tracks.b_prioritisation import dataset_b_features as b
+from tracks.b_prioritisation import train_evaluate as model
+from tracks.c_screening import elf_yara_scanner as c
 
 ROOT = a.ROOT
 
@@ -17,7 +19,7 @@ class PipelineTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as tmp:
             path = Path(tmp) / 'rows.csv'
             a.write_csv(rows, path)
-            self.assertEqual(path.read_bytes(), (ROOT / 'data/processed/dataset_a_cve_epss.csv').read_bytes())
+            self.assertEqual(path.read_bytes(), (ROOT / 'tracks/a_inventory/data/processed/dataset_a_cve_epss.csv').read_bytes())
             self.assertFalse(a.verify_sha256(path, '22.03.5'))
             records = list(csv.DictReader(path.read_text().splitlines()))
         self.assertEqual((len(records), len({r['cve_id'] for r in records})), (14, 10))
@@ -32,7 +34,7 @@ class PipelineTests(unittest.TestCase):
                 b.assert_no_leakage([name])
 
     def test_xgboost(self):
-        summary = json.loads((ROOT / 'models/metrics/metrics_summary.json').read_text())
+        summary = json.loads((ROOT / 'tracks/b_prioritisation/models/metrics/metrics_summary.json').read_text())
         m = model.compute_binary_metrics([0]*7418 + [1]*286, [0]*6992 + [1]*426 + [0]*180 + [1]*106)
         self.assertEqual(m['confusion_matrix'], [[6992, 426], [180, 106]])
         for key in ('precision', 'recall', 'F1', 'accuracy', 'confusion_matrix'):
@@ -71,4 +73,4 @@ class PipelineTests(unittest.TestCase):
     def test_rules(self):
         for name in ('creds_and_keys', 'debug_and_persistence', 'network_and_obfuscation',
                      'privilege_anomalies'):
-            self.assertTrue((ROOT / 'yara_rules' / (name + '.yar')).is_file())
+            self.assertTrue((ROOT / 'tracks/c_screening/yara_rules' / (name + '.yar')).is_file())

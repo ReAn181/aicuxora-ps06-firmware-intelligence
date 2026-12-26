@@ -3,9 +3,9 @@
 From the repository root on Linux with Python 3.11 or newer, run the following. No pip packages are needed.
 
 ```sh
-python3 src/pipelines/dataset_a_enrich.py
+python3 tracks/a_inventory/dataset_a_enrich.py
 python3 -m unittest discover -s tests -v
-python3 src/pipelines/export_code_inventory.py
+python3 tools/export_code_inventory.py
 python3 verify.py
 git status --short
 ```
@@ -27,13 +27,13 @@ Open http://127.0.0.1:8080/ and check theme switching, release selection and fil
 Use only authorised, offline regular files in a stable directory. Replace the example names with your own paths. Keep raw files out of Git.
 
 ```python
-from src.pipelines.dataset_a_enrich import verify_sha256
-from src.pipelines.elf_yara_scanner import export_csv
+from tracks.a_inventory.dataset_a_enrich import verify_sha256
+from tracks.c_screening.elf_yara_scanner import export_csv
 
-if not verify_sha256("data/raw/release.bin", "22.03.5"):
+if not verify_sha256("tracks/a_inventory/data/raw/release.bin", "22.03.5"):
     raise ValueError("Unexpected firmware digest")
 with open("indicators.csv", "x", newline="") as output:
-    export_csv(["data/raw/sample"], output)
+    export_csv(["tracks/a_inventory/data/raw/sample"], output)
 ```
 
 The Python scanner uses regex directly. The four YARA files are standalone equivalents. Each Python inspection reads at most the first MiB and accepts up to 4,096 program headers. Symlinks and invalid tables raise errors. A file with no matches contributes no rows. Unread bytes and packed content remain unassessed.

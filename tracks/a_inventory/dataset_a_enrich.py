@@ -39,4 +39,4 @@ def write_csv(rows, path):
 
 if __name__ == '__main__':
     data = json.loads((ROOT / 'data.js').read_text().split('=', 1)[1])
-    write_csv(data['findings'], ROOT / 'data/processed/dataset_a_cve_epss.csv')
+    write_csv(data['findings'], ROOT / 'tracks/a_inventory/data/processed/dataset_a_cve_epss.csv')
